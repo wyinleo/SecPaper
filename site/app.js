@@ -221,7 +221,7 @@
 
   function renderDistribution() {
     const distribution = distributionForMode();
-    const isPaperView = ["week", "theme", "foundation"].includes(state.mode);
+    const isPaperView = ["week", "theme"].includes(state.mode);
     const total = distribution.entries.reduce((sum, item) => sum + item.count, 0);
     const percentages = wholePercentages(distribution.entries, total);
     let cursor = 0;
@@ -275,7 +275,6 @@
   function groupsForMode() {
     if (state.mode === "week") return data.weeks;
     if (state.mode === "theme") return data.themes;
-    if (state.mode === "foundation") return [{id: "foundation", label: "基础阅读专题", count: data.papers.filter(p => p.collection === "foundation").length}];
     if (state.mode === "academic") {
       return [
         { id: "all", label: "全部学科领域", count: data.academic?.coverage?.scored_top_venue_papers || 0 },
@@ -343,7 +342,7 @@
           ? "主领域"
           : state.mode === "academic"
             ? "学科领域"
-            : state.mode === "foundation" ? "专题" : "来源类型";
+            : "来源类型";
     elements.filterList.classList.toggle("is-week-calendar", state.mode === "week");
     elements.filterToggle.hidden = state.mode === "week" || groups.length <= 5;
     if (state.mode === "week") {
@@ -372,7 +371,7 @@
     let papers = data.papers.filter((paper) => {
       const inGroup = state.mode === "week"
         ? paper.week === state.group
-        : state.mode === "foundation" ? paper.collection === "foundation" : paper.theme === state.group;
+        : paper.theme === state.group;
       return inGroup && (!query || (searchWeeks.get(paper.week)?.[paper.id] || searchable(paper)).includes(query));
     });
     papers = [...papers].sort((a, b) => {
@@ -422,9 +421,10 @@
     return `
       <article class="paper-card" data-paper="${escapeHtml(paper.id)}">
         <div class="card-meta">
-          <strong>${escapeHtml(paper.collection === "foundation" ? "基础阅读" : paper.week)}</strong>
+          <strong>${escapeHtml(/^\d{4}-W\d{2}$/.test(paper.week) ? paper.week : "论文精读")}</strong>
           <span>${escapeHtml((paper.venues || []).join(" · "))}</span><br>
           <span title="${escapeHtml(paper.card_date?.label || "论文公开时间")}">${dateText(paper.card_date?.value)}</span>
+          ${paper.weekly_selection?.kind === "supplement" ? '<span class="tag">补充阅读</span>' : ""}
         </div>
         <div class="card-body">
           <h3><button class="paper-title-button" type="button" data-open-paper="${escapeHtml(paper.id)}">${escapeHtml(paper.title)}</button></h3>
@@ -685,7 +685,7 @@
   function renderContent() {
     ++contentRequest;
     elements.academicYear.hidden = state.mode !== "academic";
-    elements.paperViewTabs.hidden = !["week", "theme", "foundation"].includes(state.mode);
+    elements.paperViewTabs.hidden = !["week", "theme"].includes(state.mode);
     if (state.mode === "academic") {
       renderAcademic();
       return;
@@ -711,7 +711,7 @@
     }
 
     if (state.query) {
-      const weeks = [...new Set(data.papers.filter(paper => state.mode === "week" ? paper.week === state.group : state.mode === "foundation" ? paper.collection === "foundation" : paper.theme === state.group).map(paper => paper.week))];
+      const weeks = [...new Set(data.papers.filter(paper => state.mode === "week" ? paper.week === state.group : paper.theme === state.group).map(paper => paper.week))];
       const missing = weeks.filter(week => !searchWeeks.has(week));
       if (missing.length) {
         loadContent(Promise.all(missing.map(async week => {
@@ -764,7 +764,7 @@
           url,
         }));
     elements.dialogContent.innerHTML = `
-      <p class="eyebrow">${escapeHtml(paper.theme_label)} · ${escapeHtml(paper.collection === "foundation" ? "基础阅读" : paper.week)}</p>
+      <p class="eyebrow">${escapeHtml(paper.theme_label)} · ${escapeHtml(/^\d{4}-W\d{2}$/.test(paper.week) ? paper.week : "论文精读")}</p>
       <h2 class="dialog-title">${escapeHtml(paper.title)}</h2>
       ${details.author_affiliations ? affiliationSection(details.author_affiliations) : `<p class="dialog-affiliations">${paperAuthorButtons(paper)}</p>`}
       <p class="dialog-byline">

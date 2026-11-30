@@ -763,6 +763,31 @@ def build_payload() -> dict[str, Any]:
         for paper in papers:
             if paper["week"] != week or paper["collection"] == "foundation":
                 continue
+            selection = paper.get("weekly_selection", {})
+            if selection.get("kind") == "supplement":
+                # Reading week and publication date are separate facts. Older
+                # formal papers can fill an issue without inventing a new event.
+                published = selection.get("published_at", "")
+                end = dt.date.fromisoformat(window["end"])
+                try:
+                    earliest = end.replace(year=end.year - 2)
+                except ValueError:  # Leap-day window end.
+                    earliest = end.replace(year=end.year - 2, day=28)
+                try:
+                    date = dt.date.fromisoformat(published if len(published) == 10 else published + "-01")
+                except (ValueError, TypeError):
+                    raise ValueError(f"{paper['id']}: supplement needs a verified publication date")
+                if not (
+                    selection.get("week") == week
+                    and "accepted" in paper.get("status", "")
+                    and earliest <= date < dt.date.fromisoformat(window["start"])
+                    and published == paper["card_date"]["value"]
+                    and paper["card_date"]["label"] == "正式发表"
+                    and selection.get("source", "").startswith("https://")
+                    and selection["source"] in paper.get("urls", [])
+                ):
+                    raise ValueError(f"{paper['id']}: invalid verified supplement for {week}")
+                continue
             events = [e for e in paper.get("discovery_events", []) if e.get("week") == week]
             if not events or not all(window["start"] <= e.get("date", "") <= window["end"] and e.get("source", "").startswith("https://") and e.get("kind") in {"first-public", "accepted", "published", "substantive-update"} for e in events):
                 raise ValueError(f"{paper['id']}: missing verified in-window discovery event for {week}")

@@ -5,6 +5,34 @@ from unittest.mock import patch
 from test_site_assets import build
 
 class WeeklyFreshnessTest(unittest.TestCase):
+    def test_issue_includes_supplements_with_original_dates(self):
+        payload = build.build_payload()
+        for week, supplement_count in [('2026-W48', 5), ('2026-W49', 8)]:
+            papers = [p for p in payload['papers'] if p['week'] == week]
+            self.assertEqual(len(papers), 10)
+            self.assertEqual(next(w['count'] for w in payload['weeks'] if w['id'] == week), 10)
+            supplements = [p for p in papers if p.get('weekly_selection', {}).get('kind') == 'supplement']
+            self.assertEqual(len(supplements), supplement_count)
+            for paper in supplements:
+                self.assertEqual(paper['collection'], 'weekly')
+                self.assertEqual(paper['card_date']['value'], paper['weekly_selection']['published_at'])
+                self.assertEqual(paper['details']['cache_path'], f'weekly/2026/{week}.md')
+
+    def test_supplement_requires_formal_status_date_and_source(self):
+        for field, value in [('status', 'preprint-unreviewed'),
+                             ('published_at', '2020-01-01'),
+                             ('published_at', '2026-11-28'),
+                             ('published_at', '2026-99-99'),
+                             ('source', ''), ('week', '2026-W48')]:
+            with self.subTest(field=field, value=value):
+                papers = copy.deepcopy(build.load_index())
+                paper = next(p for p in papers if p['id'] == 'ccs26-lee-tantrum')
+                target = paper if field == 'status' else paper['weekly_selection']
+                target[field] = value
+                with patch.object(build, 'load_index', return_value=papers):
+                    with self.assertRaisesRegex(ValueError, 'supplement'):
+                        build.build_payload()
+
     def test_foundations_do_not_appear_in_week_calendar(self):
         payload = build.build_payload()
         foundations = [p for p in payload['papers'] if p.get('collection') == 'foundation']

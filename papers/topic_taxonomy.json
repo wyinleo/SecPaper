@@ -1,5 +1,5 @@
 {
-  "version": "1.10.17",
+  "version": "1.10.18",
   "reference_systems": [
     {
       "name": "ACM Computing Classification System",
@@ -384,6 +384,16 @@
     "differential-privacy": {"label": "差分隐私", "facet": "method"}
   },
   "primary_domain_overrides": {
+    "tops26-schiele-attack-tree-distance": "software-application-security",
+    "aiethics26-hafeez-safecalib": "ai-security",
+    "ccs26-lee-tantrum": "software-application-security",
+    "ndss26-weissteiner-dns-monitoring": "network-communication-security",
+    "sp26-luo-oauth-linking": "identity-privacy",
+    "usenix-sec26-li-nfc-forgery": "mobile-iot-security",
+    "fm26-ceragioli-mordente": "mobile-iot-security",
+    "osdi26-lai-janus": "systems-hardware-security",
+    "cvpr26-lu-argus": "ai-security",
+    "acl26-goel-privacy-collapse": "identity-privacy",
     "icml26-hagag-architecture": "ai-security",
     "icml26-hermon-secfid": "ai-security",
     "osdi26-sharma-mohabi": "systems-hardware-security",

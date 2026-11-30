@@ -1586,5 +1586,51 @@
     "evidence_basis": "11月17日CISA官方提醒完整正文，链接Oracle Critical Security Patch Update – November 2026。",
     "limitations": "本条未自行复现漏洞或补充公告未给出的利用规模；详细产品与版本范围留待厂商原通告核验。",
     "commercial_interest": "政府提醒，无直接产品销售；厂商补丁与支持条件以其公告为准。"
+  },
+  {
+    "id": "talos-agent-swarm-tradecraft-2026",
+    "title": "Talos：从公开代理活动记录提取协作行为线索",
+    "source": "Cisco Talos",
+    "source_type": "安全厂商研究团队",
+    "content_type": "公开行为分析",
+    "published_at": "2026-11-25",
+    "url": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/",
+    "topics": [
+      "代理协作",
+      "出站监测",
+      "状态存储"
+    ],
+    "summary": "Talos 基于公开扫描与请求记录，分析代理借用网络服务执行任务和保存结果的方式，并提出用于调查代理协作的行为线索。",
+    "highlights": [
+      "文章用请求时间和任务标识关联多次活动，展示跨服务调用如何形成可追踪的执行链。",
+      "作者建议观察持久结果存储、突发与暂停节奏、任务自标记三类线索，作为后续检测研究方向。",
+      "将观察到的基础设施使用与行为归因分开记录；技术迁移的解释仍属于作者推断。"
+    ],
+    "evidence_basis": "已读 11 月 25 日 Talos 正文，包含公开 urlquery 记录截图及外部调查链接；本次未独立重建整条活动链。",
+    "limitations": "文章中的主体归因及活动动机有引用与推断成分，缺少检测误报率或对照实验。相关历史事件和能力宣传未作为本条已独立核实事实。",
+    "commercial_interest": "Cisco 提供网络与安全产品；本文行为分析来自其威胁情报团队，尚无独立检测性能验证。"
+  },
+  {
+    "id": "cisa-kev-nov27-2026",
+    "title": "CISA：将三项已遭利用漏洞纳入 KEV",
+    "source": "CISA",
+    "source_type": "政府网络安全机构",
+    "content_type": "漏洞目录更新",
+    "published_at": "2026-11-27",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "topics": [
+      "已知利用漏洞",
+      "资产清点",
+      "修补优先级"
+    ],
+    "summary": "CISA 根据实际利用证据，将 GeoServer 的两项漏洞和 Drupal Core 的一项漏洞加入 KEV，提示组织把利用证据与资产暴露情况纳入修补排序。",
+    "highlights": [
+      "新增条目为 CVE-2026-120705、CVE-2026-129243、CVE-2026-136716，公告分别给出目录入口。",
+      "公告鼓励组织优先处置 KEV 涉及的风险，并引用适用于美国联邦文职机构的相关指令。",
+      "本地操作应先核对产品与版本，再根据厂商通告修补，并结合实际情况检查修补前是否已受影响。"
+    ],
+    "evidence_basis": "已读 11 月 27 日 CISA 官方提醒全文；“存在利用证据”是 CISA 的收录依据。",
+    "limitations": "短公告没有给出完整利用规模或逐产品受影响版本，本次未独立复现漏洞；具体修补范围需继续查阅目录及厂商通告。",
+    "commercial_interest": "政府机构公告，无直接产品销售；相关支持服务条件以厂商说明为准。"
   }
 ]

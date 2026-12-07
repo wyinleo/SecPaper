@@ -479,6 +479,14 @@
     "source": "https://arxiv.org/pdf/2509.22830v3",
     "country_code": "KOR"
   }
+,
+  "Google Cloud AI Research": {
+    "id": "google-cloud-ai-research",
+    "display_name": "Google Cloud AI Research",
+    "language": "en",
+    "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bj/kim26bj.pdf",
+    "country_code": ""
+  }
 },
   "scholars": {
     "Nathan Daniel Schiele": {
@@ -2284,6 +2292,73 @@
     "publication_name": "Benet Manzanares-Salor",
     "language": "en",
     "source": "https://arxiv.org/abs/2611.17012v2"
+  }
+,
+  "Bachir Bendrissou": {
+    "id": "bachir-bendrissou",
+    "display_name": "Bachir Bendrissou",
+    "publication_name": "Bachir Bendrissou",
+    "language": "en",
+    "source": "https://srg.doc.ic.ac.uk/people/bachir-bendrisou/",
+    "homepage": "https://srg.doc.ic.ac.uk/people/bachir-bendrisou/"
+  },
+  "Alastair F. Donaldson": {
+    "id": "alastair-f-donaldson",
+    "display_name": "Alastair F. Donaldson",
+    "publication_name": "Alastair F. Donaldson",
+    "language": "en",
+    "source": "https://profiles.imperial.ac.uk/alastair.donaldson",
+    "homepage": "https://profiles.imperial.ac.uk/alastair.donaldson"
+  },
+  "Minbeom Kim": {
+    "id": "minbeom-kim",
+    "display_name": "Minbeom Kim",
+    "publication_name": "Minbeom Kim",
+    "language": "en",
+    "source": "https://minbeomkim.github.io/publications/",
+    "homepage": "https://minbeomkim.github.io/publications/"
+  },
+  "Mihir Parmar": {
+    "id": "mihir-parmar",
+    "display_name": "Mihir Parmar",
+    "publication_name": "Mihir Parmar",
+    "language": "en",
+    "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bj/kim26bj.pdf"
+  },
+  "Phillip Wallis": {
+    "id": "phillip-wallis",
+    "display_name": "Phillip Wallis",
+    "publication_name": "Phillip Wallis",
+    "language": "en",
+    "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bj/kim26bj.pdf"
+  },
+  "Lesly Miculicich": {
+    "id": "lesly-miculicich",
+    "display_name": "Lesly Miculicich",
+    "publication_name": "Lesly Miculicich",
+    "language": "en",
+    "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bj/kim26bj.pdf"
+  },
+  "Kyomin Jung": {
+    "id": "kyomin-jung",
+    "display_name": "Kyomin Jung",
+    "publication_name": "Kyomin Jung",
+    "language": "en",
+    "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bj/kim26bj.pdf"
+  },
+  "Long T. Le": {
+    "id": "long-t-le",
+    "display_name": "Long T. Le",
+    "publication_name": "Long T. Le",
+    "language": "en",
+    "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bj/kim26bj.pdf"
+  },
+  "Tomas Pfister": {
+    "id": "tomas-pfister",
+    "display_name": "Tomas Pfister",
+    "publication_name": "Tomas Pfister",
+    "language": "en",
+    "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bj/kim26bj.pdf"
   }
 },
   "paper_scholar_overrides": {

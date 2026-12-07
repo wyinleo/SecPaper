@@ -1,0 +1,296 @@
+{
+  "edition": "2026",
+  "enforce_from_week": "2026-W50",
+  "official_source": "https://www.ccf.org.cn/Academic_Evaluation/By_category/",
+  "directory_mirror": "https://scdm-shu.github.io/ccf/2026-CCF-Ranking.pdf",
+  "directory_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+  "scope": "项目三组会议及已核验相关A类期刊；目录新增来源需先核验后登记。",
+  "venues": [
+    {
+      "id": "IEEE S&P",
+      "rank": "A",
+      "kind": "conference",
+      "group": "security",
+      "pdf_page": 20,
+      "aliases": [
+        "IEEE S&P",
+        "S&P"
+      ]
+    },
+    {
+      "id": "USENIX Security",
+      "rank": "A",
+      "kind": "conference",
+      "group": "security",
+      "pdf_page": 20,
+      "aliases": [
+        "USENIX Security"
+      ]
+    },
+    {
+      "id": "ACM CCS",
+      "rank": "A",
+      "kind": "conference",
+      "group": "security",
+      "pdf_page": 20,
+      "aliases": [
+        "ACM CCS",
+        "CCS"
+      ]
+    },
+    {
+      "id": "NDSS",
+      "rank": "A",
+      "kind": "conference",
+      "group": "security",
+      "pdf_page": 20,
+      "aliases": [
+        "NDSS"
+      ]
+    },
+    {
+      "id": "PLDI",
+      "rank": "A",
+      "kind": "conference",
+      "group": "software_systems",
+      "pdf_page": 27,
+      "aliases": [
+        "PLDI",
+        "ACM PLDI"
+      ]
+    },
+    {
+      "id": "POPL",
+      "rank": "A",
+      "kind": "conference",
+      "group": "software_systems",
+      "pdf_page": 27,
+      "aliases": [
+        "POPL",
+        "ACM POPL"
+      ]
+    },
+    {
+      "id": "FSE",
+      "rank": "A",
+      "kind": "conference",
+      "group": "software_systems",
+      "pdf_page": 27,
+      "aliases": [
+        "FSE",
+        "ACM FSE"
+      ]
+    },
+    {
+      "id": "SOSP",
+      "rank": "A",
+      "kind": "conference",
+      "group": "software_systems",
+      "pdf_page": 27,
+      "aliases": [
+        "SOSP",
+        "ACM SOSP"
+      ]
+    },
+    {
+      "id": "OOPSLA",
+      "rank": "A",
+      "kind": "conference",
+      "group": "software_systems",
+      "pdf_page": 27,
+      "aliases": [
+        "OOPSLA",
+        "ACM OOPSLA"
+      ]
+    },
+    {
+      "id": "ASE",
+      "rank": "A",
+      "kind": "conference",
+      "group": "software_systems",
+      "pdf_page": 27,
+      "aliases": [
+        "ASE"
+      ]
+    },
+    {
+      "id": "ICSE",
+      "rank": "A",
+      "kind": "conference",
+      "group": "software_systems",
+      "pdf_page": 27,
+      "aliases": [
+        "ICSE"
+      ]
+    },
+    {
+      "id": "ISSTA",
+      "rank": "A",
+      "kind": "conference",
+      "group": "software_systems",
+      "pdf_page": 27,
+      "aliases": [
+        "ISSTA"
+      ]
+    },
+    {
+      "id": "OSDI",
+      "rank": "A",
+      "kind": "conference",
+      "group": "software_systems",
+      "pdf_page": 27,
+      "aliases": [
+        "OSDI"
+      ]
+    },
+    {
+      "id": "FM",
+      "rank": "A",
+      "kind": "conference",
+      "group": "software_systems",
+      "pdf_page": 27,
+      "aliases": [
+        "FM"
+      ]
+    },
+    {
+      "id": "AAAI",
+      "rank": "A",
+      "kind": "conference",
+      "group": "ai",
+      "pdf_page": 57,
+      "aliases": [
+        "AAAI"
+      ]
+    },
+    {
+      "id": "NeurIPS",
+      "rank": "A",
+      "kind": "conference",
+      "group": "ai",
+      "pdf_page": 57,
+      "aliases": [
+        "NeurIPS"
+      ]
+    },
+    {
+      "id": "ACL",
+      "rank": "A",
+      "kind": "conference",
+      "group": "ai",
+      "pdf_page": 57,
+      "aliases": [
+        "ACL"
+      ]
+    },
+    {
+      "id": "CVPR",
+      "rank": "A",
+      "kind": "conference",
+      "group": "ai",
+      "pdf_page": 57,
+      "aliases": [
+        "CVPR"
+      ]
+    },
+    {
+      "id": "ICCV",
+      "rank": "A",
+      "kind": "conference",
+      "group": "ai",
+      "pdf_page": 57,
+      "aliases": [
+        "ICCV"
+      ]
+    },
+    {
+      "id": "ICML",
+      "rank": "A",
+      "kind": "conference",
+      "group": "ai",
+      "pdf_page": 57,
+      "aliases": [
+        "ICML"
+      ]
+    },
+    {
+      "id": "ICLR",
+      "rank": "A",
+      "kind": "conference",
+      "group": "ai",
+      "pdf_page": 57,
+      "aliases": [
+        "ICLR"
+      ]
+    },
+    {
+      "id": "TDSC",
+      "rank": "A",
+      "kind": "journal",
+      "pdf_page": 17,
+      "aliases": [
+        "TDSC",
+        "IEEE Transactions on Dependable and Secure Computing"
+      ]
+    },
+    {
+      "id": "TIFS",
+      "rank": "A",
+      "kind": "journal",
+      "pdf_page": 17,
+      "aliases": [
+        "TIFS",
+        "IEEE Transactions on Information Forensics and Security"
+      ]
+    },
+    {
+      "id": "Journal of Cryptology",
+      "rank": "A",
+      "kind": "journal",
+      "pdf_page": 17,
+      "aliases": [
+        "Journal of Cryptology"
+      ]
+    },
+    {
+      "id": "TOPLAS",
+      "rank": "A",
+      "kind": "journal",
+      "pdf_page": 24,
+      "aliases": [
+        "TOPLAS",
+        "ACM Transactions on Programming Languages and Systems"
+      ]
+    },
+    {
+      "id": "TOSEM",
+      "rank": "A",
+      "kind": "journal",
+      "pdf_page": 24,
+      "aliases": [
+        "TOSEM",
+        "ACM Transactions on Software Engineering and Methodology"
+      ]
+    },
+    {
+      "id": "TSE",
+      "rank": "A",
+      "kind": "journal",
+      "pdf_page": 24,
+      "aliases": [
+        "TSE",
+        "IEEE Transactions on Software Engineering"
+      ]
+    },
+    {
+      "id": "TSC",
+      "rank": "A",
+      "kind": "journal",
+      "pdf_page": 24,
+      "aliases": [
+        "TSC",
+        "IEEE Transactions on Services Computing"
+      ]
+    }
+  ]
+}

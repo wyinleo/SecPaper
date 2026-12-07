@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T09:34:03+08:00",
+  "generated_at": "2026-12-07T10:08:46+08:00",
   "coverage": {
     "basis": "SecPaper 已收录且周报中具有可解析“单位与作者”字段的论文",
     "score_definition": "年度评价分数为库内经正式接收核验的网络与信息安全、软件工程与系统、人工智能领域 CCF-A 会议论文数；当前是已核验下界，不代表单位完整产出。",
     "indexed_papers": 238,
     "papers_with_affiliations": 238,
-    "scored_top_venue_papers": 172
+    "scored_top_venue_papers": 174
   },
   "categories": [
     {
@@ -1049,6 +1049,42 @@
       "verified_score": 4
     },
     {
+      "id": "seoul-national-university",
+      "name": "Seoul National University",
+      "country_code": "KOR",
+      "affiliation_names": [
+        "Seoul National University"
+      ],
+      "papers": [
+        "arxiv-2607-05120-agent-data-injection",
+        "icml26-kim-causalarmor",
+        "ieee-sp26-lee-site-isolation",
+        "ieee-sp26-roh-ghost",
+        "usenix-sec26-kim-agentic"
+      ],
+      "scholars": [
+        "Byoungyoung Lee",
+        "Jaeyoung Chung",
+        "Juhee Kim",
+        "Kyomin Jung",
+        "Minbeom Kim",
+        "Sihyun Roh",
+        "Suhwan Song",
+        "Taehyun Kang",
+        "Woohyuk Choi",
+        "Yoochan Lee"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 3,
+          "software": 0,
+          "ai": 1,
+          "total": 4
+        }
+      },
+      "verified_score": 4
+    },
+    {
       "id": "zhongguancun-laboratory",
       "name": "中关村实验室",
       "country_code": "CHN",
@@ -1159,39 +1195,6 @@
           "software": 0,
           "ai": 0,
           "total": 2
-        }
-      },
-      "verified_score": 3
-    },
-    {
-      "id": "seoul-national-university",
-      "name": "Seoul National University",
-      "country_code": "KOR",
-      "affiliation_names": [
-        "Seoul National University"
-      ],
-      "papers": [
-        "arxiv-2607-05120-agent-data-injection",
-        "ieee-sp26-lee-site-isolation",
-        "ieee-sp26-roh-ghost",
-        "usenix-sec26-kim-agentic"
-      ],
-      "scholars": [
-        "Byoungyoung Lee",
-        "Jaeyoung Chung",
-        "Juhee Kim",
-        "Sihyun Roh",
-        "Suhwan Song",
-        "Taehyun Kang",
-        "Woohyuk Choi",
-        "Yoochan Lee"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 3,
-          "software": 0,
-          "ai": 0,
-          "total": 3
         }
       },
       "verified_score": 3
@@ -1636,6 +1639,46 @@
         }
       },
       "verified_score": 3
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "country_code": "",
+      "affiliation_names": [
+        "Google"
+      ],
+      "papers": [
+        "icml26-kim-causalarmor",
+        "ndss23-gross-fuzzilli",
+        "osdi26-sharma-mohabi",
+        "pldi26-nguyen-analyzing-bytes",
+        "satml26-debenedetti-camel"
+      ],
+      "scholars": [
+        "Christoph Kern",
+        "Daniel Fabian",
+        "Edoardo Debenedetti",
+        "Huan Nguyen",
+        "Phillip Wallis",
+        "Samuel Groß",
+        "Tal Garfinkel",
+        "Tianqi Fan"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        },
+        "2023": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 2
     },
     {
       "id": "pennsylvania-state-university",
@@ -2200,6 +2243,32 @@
         "2026": {
           "security": 2,
           "software": 0,
+          "ai": 0,
+          "total": 2
+        }
+      },
+      "verified_score": 2
+    },
+    {
+      "id": "imperial-college-london",
+      "name": "Imperial College London",
+      "country_code": "GBR",
+      "affiliation_names": [
+        "Imperial College London"
+      ],
+      "papers": [
+        "ieee-sp26-luo-agentic-concolic",
+        "issta26-bendrissou-repairfuzz"
+      ],
+      "scholars": [
+        "Alastair F. Donaldson",
+        "Bachir Bendrissou",
+        "Cristian Cadar"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 1,
           "ai": 0,
           "total": 2
         }
@@ -3037,38 +3106,6 @@
       "verified_score": 2
     },
     {
-      "id": "google",
-      "name": "Google",
-      "country_code": "",
-      "affiliation_names": [
-        "Google"
-      ],
-      "papers": [
-        "ndss23-gross-fuzzilli",
-        "osdi26-sharma-mohabi",
-        "pldi26-nguyen-analyzing-bytes",
-        "satml26-debenedetti-camel"
-      ],
-      "scholars": [
-        "Christoph Kern",
-        "Daniel Fabian",
-        "Edoardo Debenedetti",
-        "Huan Nguyen",
-        "Samuel Groß",
-        "Tal Garfinkel",
-        "Tianqi Fan"
-      ],
-      "annual_scores": {
-        "2023": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1
-    },
-    {
       "id": "north-carolina-state-university",
       "name": "North Carolina State University",
       "country_code": "USA",
@@ -3293,6 +3330,35 @@
       "verified_score": 1
     },
     {
+      "id": "google-deepmind",
+      "name": "Google DeepMind",
+      "country_code": "",
+      "affiliation_names": [
+        "Google DeepMind"
+      ],
+      "papers": [
+        "icml26-kim-causalarmor",
+        "satml26-debenedetti-camel"
+      ],
+      "scholars": [
+        "Andreas Terzis",
+        "Chongyang Shi",
+        "Ilia Shumailov",
+        "Jamie Hayes",
+        "Krishnamurthy Dj Dvijotham",
+        "Nicholas Carlini"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
       "id": "gray-swan-ai",
       "name": "Gray Swan AI",
       "country_code": "",
@@ -3325,31 +3391,6 @@
         "2025": {
           "security": 0,
           "software": 1,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1
-    },
-    {
-      "id": "imperial-college-london",
-      "name": "Imperial College London",
-      "country_code": "GBR",
-      "affiliation_names": [
-        "Imperial College London"
-      ],
-      "papers": [
-        "dlt26-sakib-ownership",
-        "ieee-sp26-luo-agentic-concolic"
-      ],
-      "scholars": [
-        "Cristian Cadar",
-        "Md Sadek Ferdous"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 0,
           "ai": 0,
           "total": 1
         }
@@ -4242,6 +4283,33 @@
           "security": 1,
           "software": 0,
           "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
+      "id": "google-cloud-ai-research",
+      "name": "Google Cloud AI Research",
+      "country_code": "",
+      "affiliation_names": [
+        "Google Cloud AI Research"
+      ],
+      "papers": [
+        "icml26-kim-causalarmor"
+      ],
+      "scholars": [
+        "Lesly Miculicich",
+        "Long T. Le",
+        "Mihir Parmar",
+        "Minbeom Kim",
+        "Tomas Pfister"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
           "total": 1
         }
       },
@@ -6952,26 +7020,6 @@
       "verified_score": 0
     },
     {
-      "id": "brac-university",
-      "name": "BRAC University",
-      "country_code": "BGD",
-      "affiliation_names": [
-        "BRAC University"
-      ],
-      "papers": [
-        "dlt26-sakib-ownership"
-      ],
-      "scholars": [
-        "Marzia Islam Mumu",
-        "Md Sadek Ferdous",
-        "Md Yeasin Ali",
-        "Nazmus Sakib",
-        "Nuran Mubashshira Momo"
-      ],
-      "annual_scores": {},
-      "verified_score": 0
-    },
-    {
       "id": "cttc-cerca",
       "name": "CTTC-CERCA",
       "country_code": "ESP",
@@ -7037,23 +7085,6 @@
         "Billal Mokhtari",
         "Samia Bouzefrane",
         "Yulliwas Ameur"
-      ],
-      "annual_scores": {},
-      "verified_score": 0
-    },
-    {
-      "id": "cryptic-consultancy-limited",
-      "name": "Cryptic Consultancy Limited",
-      "country_code": "GBR",
-      "affiliation_names": [
-        "Cryptic Consultancy Limited"
-      ],
-      "papers": [
-        "dlt26-sakib-ownership"
-      ],
-      "scholars": [
-        "Fairuz Rahaman Chowdhury",
-        "Masum Alam Nahid"
       ],
       "annual_scores": {},
       "verified_score": 0
@@ -7154,26 +7185,6 @@
         "Claudio Segal",
         "Paulo Segal",
         "Raphael Machado"
-      ],
-      "annual_scores": {},
-      "verified_score": 0
-    },
-    {
-      "id": "google-deepmind",
-      "name": "Google DeepMind",
-      "country_code": "",
-      "affiliation_names": [
-        "Google DeepMind"
-      ],
-      "papers": [
-        "satml26-debenedetti-camel"
-      ],
-      "scholars": [
-        "Andreas Terzis",
-        "Chongyang Shi",
-        "Ilia Shumailov",
-        "Jamie Hayes",
-        "Nicholas Carlini"
       ],
       "annual_scores": {},
       "verified_score": 0
@@ -7638,23 +7649,6 @@
       ],
       "scholars": [
         "Zihao Zhan"
-      ],
-      "annual_scores": {},
-      "verified_score": 0
-    },
-    {
-      "id": "the-open-university-of-israel",
-      "name": "The Open University of Israel",
-      "country_code": "ISR",
-      "affiliation_names": [
-        "The Open University of Israel"
-      ],
-      "papers": [
-        "tops26-tassa-distributed-mpc"
-      ],
-      "scholars": [
-        "Aviad Ben Arie",
-        "Tamir Tassa"
       ],
       "annual_scores": {},
       "verified_score": 0
@@ -9981,6 +9975,45 @@
           "year": 2026,
           "venue": "USENIX Security 2026",
           "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/koschel"
+        }
+      ]
+    },
+    {
+      "id": "cristian-cadar-imperial",
+      "name": "Cristian Cadar",
+      "publication_name": "Cristian Cadar",
+      "homepage": "https://srg.doc.ic.ac.uk/people/cristian-cadar/",
+      "profile_source": "https://srg.doc.ic.ac.uk/people/cristian-cadar/",
+      "institutions": [
+        "Imperial College London"
+      ],
+      "papers": [
+        "ieee-sp26-luo-agentic-concolic",
+        "issta26-bendrissou-repairfuzz"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 1,
+          "ai": 0,
+          "total": 2
+        }
+      },
+      "verified_score": 2,
+      "recent_papers": [
+        {
+          "id": "issta26-bendrissou-repairfuzz",
+          "title": "Repair-Driven Greybox Fuzzing",
+          "year": 2026,
+          "venue": "ISSTA 2026",
+          "url": "https://doi.org/10.1145/3832229"
+        },
+        {
+          "id": "ieee-sp26-luo-agentic-concolic",
+          "title": "Agentic Concolic Execution",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://sp2026.ieee-security.org/accepted-papers.html"
         }
       ]
     },
@@ -12954,6 +12987,37 @@
       ]
     },
     {
+      "id": "alastair-f-donaldson",
+      "name": "Alastair F. Donaldson",
+      "publication_name": "Alastair F. Donaldson",
+      "homepage": "https://profiles.imperial.ac.uk/alastair.donaldson",
+      "profile_source": "https://profiles.imperial.ac.uk/alastair.donaldson",
+      "institutions": [
+        "Imperial College London"
+      ],
+      "papers": [
+        "issta26-bendrissou-repairfuzz"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "issta26-bendrissou-repairfuzz",
+          "title": "Repair-Driven Greybox Fuzzing",
+          "year": 2026,
+          "venue": "ISSTA 2026",
+          "url": "https://doi.org/10.1145/3832229"
+        }
+      ]
+    },
+    {
       "id": "alexander-grattan-gray-swan",
       "name": "Alexander Grattan",
       "publication_name": "Alexander Grattan",
@@ -13821,6 +13885,37 @@
           "year": 2025,
           "venue": "NeurIPS 2025 Datasets and Benchmarks",
           "url": "https://doi.org/10.52202/085713-2676"
+        }
+      ]
+    },
+    {
+      "id": "bachir-bendrissou",
+      "name": "Bachir Bendrissou",
+      "publication_name": "Bachir Bendrissou",
+      "homepage": "https://srg.doc.ic.ac.uk/people/bachir-bendrisou/",
+      "profile_source": "https://srg.doc.ic.ac.uk/people/bachir-bendrisou/",
+      "institutions": [
+        "Imperial College London"
+      ],
+      "papers": [
+        "issta26-bendrissou-repairfuzz"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "issta26-bendrissou-repairfuzz",
+          "title": "Repair-Driven Greybox Fuzzing",
+          "year": 2026,
+          "venue": "ISSTA 2026",
+          "url": "https://doi.org/10.1145/3832229"
         }
       ]
     },
@@ -15036,37 +15131,6 @@
           "year": 2026,
           "venue": "ACL 2026",
           "url": "https://doi.org/10.18653/v1/2026.acl-long.400"
-        }
-      ]
-    },
-    {
-      "id": "cristian-cadar-imperial",
-      "name": "Cristian Cadar",
-      "publication_name": "Cristian Cadar",
-      "homepage": "https://srg.doc.ic.ac.uk/people/cristian-cadar/",
-      "profile_source": "https://srg.doc.ic.ac.uk/people/cristian-cadar/",
-      "institutions": [
-        "Imperial College London"
-      ],
-      "papers": [
-        "ieee-sp26-luo-agentic-concolic"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1,
-      "recent_papers": [
-        {
-          "id": "ieee-sp26-luo-agentic-concolic",
-          "title": "Agentic Concolic Execution",
-          "year": 2026,
-          "venue": "IEEE S&P 2026",
-          "url": "https://sp2026.ieee-security.org/accepted-papers.html"
         }
       ]
     },
@@ -21659,6 +21723,37 @@
       ]
     },
     {
+      "id": "scholar:krishnamurthydjdvijotham",
+      "name": "Krishnamurthy Dj Dvijotham",
+      "publication_name": "Krishnamurthy Dj Dvijotham",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2611.25599v1",
+      "institutions": [
+        "Google DeepMind"
+      ],
+      "papers": [
+        "icml26-kim-causalarmor"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-kim-causalarmor",
+          "title": "CausalArmor: Efficient Indirect Prompt Injection Guardrails via Causal Attribution",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/kim26bj.html"
+        }
+      ]
+    },
+    {
       "id": "kun-he-whu",
       "name": "Kun He",
       "publication_name": "Kun He",
@@ -21814,6 +21909,37 @@
       ]
     },
     {
+      "id": "kyomin-jung",
+      "name": "Kyomin Jung",
+      "publication_name": "Kyomin Jung",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bj/kim26bj.pdf",
+      "institutions": [
+        "Seoul National University"
+      ],
+      "papers": [
+        "icml26-kim-causalarmor"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-kim-causalarmor",
+          "title": "CausalArmor: Efficient Indirect Prompt Injection Guardrails via Causal Attribution",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/kim26bj.html"
+        }
+      ]
+    },
+    {
       "id": "le-wang-beihang",
       "name": "Le Wang",
       "publication_name": "Le Wang",
@@ -21965,6 +22091,37 @@
           "year": 2025,
           "venue": "ACM CCS 2025",
           "url": "https://doi.org/10.1145/3719027.3765189"
+        }
+      ]
+    },
+    {
+      "id": "lesly-miculicich",
+      "name": "Lesly Miculicich",
+      "publication_name": "Lesly Miculicich",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bj/kim26bj.pdf",
+      "institutions": [
+        "Google Cloud AI Research"
+      ],
+      "papers": [
+        "icml26-kim-causalarmor"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-kim-causalarmor",
+          "title": "CausalArmor: Efficient Indirect Prompt Injection Guardrails via Causal Attribution",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/kim26bj.html"
         }
       ]
     },
@@ -22368,6 +22525,37 @@
           "year": 2024,
           "venue": "ICML 2024",
           "url": "https://proceedings.mlr.press/v235/mazeika24a.html"
+        }
+      ]
+    },
+    {
+      "id": "long-t-le",
+      "name": "Long T. Le",
+      "publication_name": "Long T. Le",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bj/kim26bj.pdf",
+      "institutions": [
+        "Google Cloud AI Research"
+      ],
+      "papers": [
+        "icml26-kim-causalarmor"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-kim-causalarmor",
+          "title": "CausalArmor: Efficient Indirect Prompt Injection Guardrails via Causal Attribution",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/kim26bj.html"
         }
       ]
     },
@@ -23618,6 +23806,37 @@
       ]
     },
     {
+      "id": "mihir-parmar",
+      "name": "Mihir Parmar",
+      "publication_name": "Mihir Parmar",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bj/kim26bj.pdf",
+      "institutions": [
+        "Google Cloud AI Research"
+      ],
+      "papers": [
+        "icml26-kim-causalarmor"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-kim-causalarmor",
+          "title": "CausalArmor: Efficient Indirect Prompt Injection Guardrails via Causal Attribution",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/kim26bj.html"
+        }
+      ]
+    },
+    {
       "id": "mike-hamburg",
       "name": "Mike Hamburg",
       "publication_name": "Mike Hamburg",
@@ -23738,6 +23957,38 @@
           "year": 2026,
           "venue": "ASE 2026",
           "url": "https://doi.org/10.1145/3832783.3837503"
+        }
+      ]
+    },
+    {
+      "id": "minbeom-kim",
+      "name": "Minbeom Kim",
+      "publication_name": "Minbeom Kim",
+      "homepage": "https://minbeomkim.github.io/publications/",
+      "profile_source": "https://minbeomkim.github.io/publications/",
+      "institutions": [
+        "Google Cloud AI Research",
+        "Seoul National University"
+      ],
+      "papers": [
+        "icml26-kim-causalarmor"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-kim-causalarmor",
+          "title": "CausalArmor: Efficient Indirect Prompt Injection Guardrails via Causal Attribution",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/kim26bj.html"
         }
       ]
     },
@@ -25231,6 +25482,37 @@
           "year": 2026,
           "venue": "NDSS 2026",
           "url": "https://www.ndss-symposium.org/ndss-paper/anota-identifying-business-logic-vulnerabilities-via-annotation-based-sanitization/"
+        }
+      ]
+    },
+    {
+      "id": "phillip-wallis",
+      "name": "Phillip Wallis",
+      "publication_name": "Phillip Wallis",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bj/kim26bj.pdf",
+      "institutions": [
+        "Google"
+      ],
+      "papers": [
+        "icml26-kim-causalarmor"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-kim-causalarmor",
+          "title": "CausalArmor: Efficient Indirect Prompt Injection Guardrails via Causal Attribution",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/kim26bj.html"
         }
       ]
     },
@@ -29517,6 +29799,37 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
+      "id": "tomas-pfister",
+      "name": "Tomas Pfister",
+      "publication_name": "Tomas Pfister",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bj/kim26bj.pdf",
+      "institutions": [
+        "Google Cloud AI Research"
+      ],
+      "papers": [
+        "icml26-kim-causalarmor"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-kim-causalarmor",
+          "title": "CausalArmor: Efficient Indirect Prompt Injection Guardrails via Causal Attribution",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/kim26bj.html"
         }
       ]
     },
@@ -35866,30 +36179,6 @@
       ]
     },
     {
-      "id": "aviad-ben-arie",
-      "name": "Aviad Ben Arie",
-      "publication_name": "Aviad Ben Arie",
-      "homepage": "",
-      "profile_source": "https://www.openu.ac.il/Lists/MediaServer_Documents/Distributed_OT_and_OPE.pdf",
-      "institutions": [
-        "The Open University of Israel"
-      ],
-      "papers": [
-        "tops26-tassa-distributed-mpc"
-      ],
-      "annual_scores": {},
-      "verified_score": 0,
-      "recent_papers": [
-        {
-          "id": "tops26-tassa-distributed-mpc",
-          "title": "Information-Theoretically Secure Distributed Protocols for Two-Party MPC Primitives",
-          "year": 2026,
-          "venue": "TOPS",
-          "url": "https://doi.org/10.1145/3872843"
-        }
-      ]
-    },
-    {
       "id": "aylin-caliskan",
       "name": "Aylin Caliskan",
       "publication_name": "Aylin Caliskan",
@@ -36920,30 +37209,6 @@
           "year": 2026,
           "venue": "AI and Ethics",
           "url": "https://doi.org/10.1007/s43681-026-01561-x"
-        }
-      ]
-    },
-    {
-      "id": "fairuz-rahaman-chowdhury",
-      "name": "Fairuz Rahaman Chowdhury",
-      "publication_name": "Fairuz Rahaman Chowdhury",
-      "homepage": "",
-      "profile_source": "https://arxiv.org/pdf/2408.17184v1",
-      "institutions": [
-        "Cryptic Consultancy Limited"
-      ],
-      "papers": [
-        "dlt26-sakib-ownership"
-      ],
-      "annual_scores": {},
-      "verified_score": 0,
-      "recent_papers": [
-        {
-          "id": "dlt26-sakib-ownership",
-          "title": "Secure Ownership Management and Transfer of Consumer Internet of Things Devices using Self-sovereign Identity",
-          "year": 2026,
-          "venue": "Distributed Ledger Technologies: Research and Practice",
-          "url": "https://doi.org/10.1145/3863945"
         }
       ]
     },
@@ -39169,30 +39434,6 @@
       ]
     },
     {
-      "id": "marzia-islam-mumu",
-      "name": "Marzia Islam Mumu",
-      "publication_name": "Marzia Islam Mumu",
-      "homepage": "",
-      "profile_source": "https://arxiv.org/pdf/2408.17184v1",
-      "institutions": [
-        "BRAC University"
-      ],
-      "papers": [
-        "dlt26-sakib-ownership"
-      ],
-      "annual_scores": {},
-      "verified_score": 0,
-      "recent_papers": [
-        {
-          "id": "dlt26-sakib-ownership",
-          "title": "Secure Ownership Management and Transfer of Consumer Internet of Things Devices using Self-sovereign Identity",
-          "year": 2026,
-          "venue": "Distributed Ledger Technologies: Research and Practice",
-          "url": "https://doi.org/10.1145/3863945"
-        }
-      ]
-    },
-    {
       "id": "mashrur-chowdhury-clemson",
       "name": "Mashrur Chowdhury",
       "publication_name": "Mashrur Chowdhury",
@@ -39217,30 +39458,6 @@
       ]
     },
     {
-      "id": "masum-alam-nahid",
-      "name": "Masum Alam Nahid",
-      "publication_name": "Masum Alam Nahid",
-      "homepage": "",
-      "profile_source": "https://arxiv.org/pdf/2408.17184v1",
-      "institutions": [
-        "Cryptic Consultancy Limited"
-      ],
-      "papers": [
-        "dlt26-sakib-ownership"
-      ],
-      "annual_scores": {},
-      "verified_score": 0,
-      "recent_papers": [
-        {
-          "id": "dlt26-sakib-ownership",
-          "title": "Secure Ownership Management and Transfer of Consumer Internet of Things Devices using Self-sovereign Identity",
-          "year": 2026,
-          "venue": "Distributed Ledger Technologies: Research and Practice",
-          "url": "https://doi.org/10.1145/3863945"
-        }
-      ]
-    },
-    {
       "id": "matthew-gaudet",
       "name": "Matthew Gaudet",
       "publication_name": "Matthew Gaudet",
@@ -39261,55 +39478,6 @@
           "year": 2026,
           "venue": "USENIX OSDI 2026",
           "url": "https://www.usenix.org/conference/osdi26/presentation/sharma"
-        }
-      ]
-    },
-    {
-      "id": "md-sadek-ferdous",
-      "name": "Md Sadek Ferdous",
-      "publication_name": "Md Sadek Ferdous",
-      "homepage": "",
-      "profile_source": "https://arxiv.org/pdf/2408.17184v1",
-      "institutions": [
-        "BRAC University",
-        "Imperial College London"
-      ],
-      "papers": [
-        "dlt26-sakib-ownership"
-      ],
-      "annual_scores": {},
-      "verified_score": 0,
-      "recent_papers": [
-        {
-          "id": "dlt26-sakib-ownership",
-          "title": "Secure Ownership Management and Transfer of Consumer Internet of Things Devices using Self-sovereign Identity",
-          "year": 2026,
-          "venue": "Distributed Ledger Technologies: Research and Practice",
-          "url": "https://doi.org/10.1145/3863945"
-        }
-      ]
-    },
-    {
-      "id": "md-yeasin-ali",
-      "name": "Md Yeasin Ali",
-      "publication_name": "Md Yeasin Ali",
-      "homepage": "",
-      "profile_source": "https://arxiv.org/pdf/2408.17184v1",
-      "institutions": [
-        "BRAC University"
-      ],
-      "papers": [
-        "dlt26-sakib-ownership"
-      ],
-      "annual_scores": {},
-      "verified_score": 0,
-      "recent_papers": [
-        {
-          "id": "dlt26-sakib-ownership",
-          "title": "Secure Ownership Management and Transfer of Consumer Internet of Things Devices using Self-sovereign Identity",
-          "year": 2026,
-          "venue": "Distributed Ledger Technologies: Research and Practice",
-          "url": "https://doi.org/10.1145/3863945"
         }
       ]
     },
@@ -39626,30 +39794,6 @@
       ]
     },
     {
-      "id": "nazmus-sakib",
-      "name": "Nazmus Sakib",
-      "publication_name": "Nazmus Sakib",
-      "homepage": "",
-      "profile_source": "https://arxiv.org/pdf/2408.17184v1",
-      "institutions": [
-        "BRAC University"
-      ],
-      "papers": [
-        "dlt26-sakib-ownership"
-      ],
-      "annual_scores": {},
-      "verified_score": 0,
-      "recent_papers": [
-        {
-          "id": "dlt26-sakib-ownership",
-          "title": "Secure Ownership Management and Transfer of Consumer Internet of Things Devices using Self-sovereign Identity",
-          "year": 2026,
-          "venue": "Distributed Ledger Technologies: Research and Practice",
-          "url": "https://doi.org/10.1145/3863945"
-        }
-      ]
-    },
-    {
       "id": "nikolaos-bartzoudis",
       "name": "Nikolaos Bartzoudis",
       "publication_name": "Nikolaos Bartzoudis",
@@ -39670,30 +39814,6 @@
           "year": 2026,
           "venue": "arXiv",
           "url": "https://arxiv.org/abs/2610.40744v1"
-        }
-      ]
-    },
-    {
-      "id": "nuran-mubashshira-momo",
-      "name": "Nuran Mubashshira Momo",
-      "publication_name": "Nuran Mubashshira Momo",
-      "homepage": "",
-      "profile_source": "https://arxiv.org/pdf/2408.17184v1",
-      "institutions": [
-        "BRAC University"
-      ],
-      "papers": [
-        "dlt26-sakib-ownership"
-      ],
-      "annual_scores": {},
-      "verified_score": 0,
-      "recent_papers": [
-        {
-          "id": "dlt26-sakib-ownership",
-          "title": "Secure Ownership Management and Transfer of Consumer Internet of Things Devices using Self-sovereign Identity",
-          "year": 2026,
-          "venue": "Distributed Ledger Technologies: Research and Practice",
-          "url": "https://doi.org/10.1145/3863945"
         }
       ]
     },
@@ -40969,30 +41089,6 @@
           "year": 2026,
           "venue": "USENIX OSDI 2026",
           "url": "https://www.usenix.org/conference/osdi26/presentation/sharma"
-        }
-      ]
-    },
-    {
-      "id": "tamir-tassa",
-      "name": "Tamir Tassa",
-      "publication_name": "Tamir Tassa",
-      "homepage": "https://www.openu.ac.il/en/personalsites/TamirTassa.aspx",
-      "profile_source": "https://www.openu.ac.il/Lists/MediaServer_Documents/Distributed_OT_and_OPE.pdf",
-      "institutions": [
-        "The Open University of Israel"
-      ],
-      "papers": [
-        "tops26-tassa-distributed-mpc"
-      ],
-      "annual_scores": {},
-      "verified_score": 0,
-      "recent_papers": [
-        {
-          "id": "tops26-tassa-distributed-mpc",
-          "title": "Information-Theoretically Secure Distributed Protocols for Two-Party MPC Primitives",
-          "year": 2026,
-          "venue": "TOPS",
-          "url": "https://doi.org/10.1145/3872843"
         }
       ]
     },
@@ -42962,6 +43058,23 @@
       "weight": 2
     },
     {
+      "source": "google",
+      "target": "google-deepmind",
+      "papers": [
+        {
+          "id": "icml26-kim-causalarmor",
+          "year": 2026,
+          "venue_group": "ai"
+        },
+        {
+          "id": "satml26-debenedetti-camel",
+          "year": 2026,
+          "venue_group": null
+        }
+      ],
+      "weight": 2
+    },
+    {
       "source": "gray-swan-ai",
       "target": "uk-ai-security-institute",
       "papers": [
@@ -43878,30 +43991,6 @@
       "weight": 1
     },
     {
-      "source": "brac-university",
-      "target": "cryptic-consultancy-limited",
-      "papers": [
-        {
-          "id": "dlt26-sakib-ownership",
-          "year": 2026,
-          "venue_group": null
-        }
-      ],
-      "weight": 1
-    },
-    {
-      "source": "brac-university",
-      "target": "imperial-college-london",
-      "papers": [
-        {
-          "id": "dlt26-sakib-ownership",
-          "year": 2026,
-          "venue_group": null
-        }
-      ],
-      "weight": 1
-    },
-    {
       "source": "brown-university",
       "target": "carnegie-mellon-university",
       "papers": [
@@ -44579,18 +44668,6 @@
       "papers": [
         {
           "id": "arxiv-2611-18133-linera",
-          "year": 2026,
-          "venue_group": null
-        }
-      ],
-      "weight": 1
-    },
-    {
-      "source": "cryptic-consultancy-limited",
-      "target": "imperial-college-london",
-      "papers": [
-        {
-          "id": "dlt26-sakib-ownership",
           "year": 2026,
           "venue_group": null
         }
@@ -45835,12 +45912,12 @@
     },
     {
       "source": "google",
-      "target": "google-deepmind",
+      "target": "google-cloud-ai-research",
       "papers": [
         {
-          "id": "satml26-debenedetti-camel",
+          "id": "icml26-kim-causalarmor",
           "year": 2026,
-          "venue_group": null
+          "venue_group": "ai"
         }
       ],
       "weight": 1
@@ -45865,6 +45942,18 @@
           "id": "ndss23-gross-fuzzilli",
           "year": 2023,
           "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "google",
+      "target": "seoul-national-university",
+      "papers": [
+        {
+          "id": "icml26-kim-causalarmor",
+          "year": 2026,
+          "venue_group": "ai"
         }
       ],
       "weight": 1
@@ -45925,6 +46014,42 @@
           "id": "osdi26-sharma-mohabi",
           "year": 2026,
           "venue_group": null
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "google-cloud-ai-research",
+      "target": "google-deepmind",
+      "papers": [
+        {
+          "id": "icml26-kim-causalarmor",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "google-cloud-ai-research",
+      "target": "seoul-national-university",
+      "papers": [
+        {
+          "id": "icml26-kim-causalarmor",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "google-deepmind",
+      "target": "seoul-national-university",
+      "papers": [
+        {
+          "id": "icml26-kim-causalarmor",
+          "year": 2026,
+          "venue_group": "ai"
         }
       ],
       "weight": 1
@@ -49707,27 +49832,21 @@
       ]
     },
     {
-      "id": "dlt26-sakib-ownership",
-      "title": "Secure Ownership Management and Transfer of Consumer Internet of Things Devices using Self-sovereign Identity",
+      "id": "issta26-bendrissou-repairfuzz",
+      "title": "Repair-Driven Greybox Fuzzing",
       "year": 2026,
-      "venue": "Distributed Ledger Technologies: Research and Practice",
-      "venue_group": null,
+      "venue": "ISSTA 2026",
+      "venue_group": "software",
       "status": "accepted",
       "first_seen": "2026-12-07",
-      "url": "https://doi.org/10.1145/3863945",
+      "url": "https://doi.org/10.1145/3832229",
       "institutions": [
-        "brac-university",
-        "cryptic-consultancy-limited",
         "imperial-college-london"
       ],
       "authors": [
-        "nazmus-sakib",
-        "md-yeasin-ali",
-        "nuran-mubashshira-momo",
-        "marzia-islam-mumu",
-        "masum-alam-nahid",
-        "fairuz-rahaman-chowdhury",
-        "md-sadek-ferdous"
+        "bachir-bendrissou",
+        "alastair-f-donaldson",
+        "cristian-cadar-imperial"
       ]
     },
     {
@@ -49790,23 +49909,6 @@
       ]
     },
     {
-      "id": "tops26-tassa-distributed-mpc",
-      "title": "Information-Theoretically Secure Distributed Protocols for Two-Party MPC Primitives",
-      "year": 2026,
-      "venue": "TOPS",
-      "venue_group": null,
-      "status": "accepted",
-      "first_seen": "2026-12-07",
-      "url": "https://doi.org/10.1145/3872843",
-      "institutions": [
-        "the-open-university-of-israel"
-      ],
-      "authors": [
-        "tamir-tassa",
-        "aviad-ben-arie"
-      ]
-    },
-    {
       "id": "oopsla26-ziad-cufuzz",
       "title": "Hunting CUDA Bugs at Scale with cuFuzz",
       "year": 2026,
@@ -49863,6 +49965,32 @@
         "hwan-chang",
         "yonghyun-jun",
         "hwanhee-lee"
+      ]
+    },
+    {
+      "id": "icml26-kim-causalarmor",
+      "title": "CausalArmor: Efficient Indirect Prompt Injection Guardrails via Causal Attribution",
+      "year": 2026,
+      "venue": "ICML 2026",
+      "venue_group": "ai",
+      "status": "accepted",
+      "first_seen": "2026-12-07",
+      "url": "https://proceedings.mlr.press/v306/kim26bj.html",
+      "institutions": [
+        "google-cloud-ai-research",
+        "seoul-national-university",
+        "google",
+        "google-deepmind"
+      ],
+      "authors": [
+        "minbeom-kim",
+        "mihir-parmar",
+        "phillip-wallis",
+        "lesly-miculicich",
+        "kyomin-jung",
+        "scholar:krishnamurthydjdvijotham",
+        "long-t-le",
+        "tomas-pfister"
       ]
     },
     {

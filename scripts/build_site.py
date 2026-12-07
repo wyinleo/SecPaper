@@ -690,8 +690,34 @@ def build_academic_graph(
     }
 
 
+def validate_ccf_selections(papers, catalog=None):
+    catalog = catalog or json.loads((ROOT / "papers" / "ccf_a_sources.json").read_text())
+    aliases = {alias.casefold(): venue for venue in catalog['venues'] for alias in venue['aliases']}
+    for paper in papers:
+        selection = paper.get('weekly_selection', {})
+        if selection.get('week', '') < catalog['enforce_from_week']:
+            continue
+        if paper.get('status') != 'accepted':
+            raise ValueError(f"{paper['id']}: new weekly reading requires formal CCF A publication")
+        matches = []
+        for raw in paper.get('venues', []):
+            # Exact aliases after stripping a trailing year; a workshop or Findings
+            # suffix must never inherit its parent conference's rank.
+            name = re.sub(r'\s+20\d{2}$', '', raw.strip()).casefold()
+            if name in aliases:
+                matches.append(aliases[name])
+        if not matches:
+            raise ValueError(f"{paper['id']}: venue missing from reviewed CCF A catalog; verify rank and full-paper track")
+        if paper.get('ccf_publication_type') not in {'full-paper', 'journal-article'}:
+            raise ValueError(f"{paper['id']}: verify full-paper/journal-article publication type")
+        kind = 'conference' if paper['ccf_publication_type'] == 'full-paper' else 'journal'
+        if not any(v['kind'] == kind for v in matches):
+            raise ValueError(f"{paper['id']}: publication type does not match CCF venue")
+
+
 def build_payload() -> dict[str, Any]:
     papers = load_index()
+    validate_ccf_selections(papers)
     cache = parse_weekly_cache()
     taxonomy = load_json(TAXONOMY_PATH)
     registry = load_json(ENTITY_REGISTRY_PATH)

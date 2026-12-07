@@ -38809,51 +38809,13 @@
   ],
   "selected": [
     {
-      "key": "owner",
-      "file": "owner-pdf",
-      "id": "dlt26-sakib-ownership",
-      "title": "Secure Ownership Management and Transfer of Consumer Internet of Things Devices using Self-sovereign Identity",
-      "venue": "Distributed Ledger Technologies: Research and Practice",
-      "published_at": "2026-12-01",
-      "doi": "10.1145/3863945",
-      "arxiv_id": "2408.17184",
-      "source": "https://doi.org/10.1145/3863945",
-      "body_url": "https://arxiv.org/pdf/2408.17184v1",
-      "group": "journal",
-      "kind": "current",
-      "body_path": "/private/tmp/papernote-w50/candidates/owner-pdf.pdf",
-      "pages": 30,
-      "sha256": "352a0565efa11010ab03ed350fc26f9a2ac710c2f08da5b2aa94920e13a86311",
-      "fulltext": "complete PDF retrieved; identity and byline checked, reading pending",
-      "selection_reason": "保留本窗口正式出版动态；全文使用已对应作者稿并保留版本边界"
-    },
-    {
-      "key": "mpc",
-      "file": "mpc-official-body",
-      "id": "tops26-tassa-distributed-mpc",
-      "title": "Information-Theoretically Secure Distributed Protocols for Two-Party MPC Primitives",
-      "venue": "TOPS",
-      "published_at": "2026-12-02",
-      "doi": "10.1145/3872843",
-      "arxiv_id": null,
-      "source": "https://doi.org/10.1145/3872843",
-      "body_url": "https://www.openu.ac.il/Lists/MediaServer_Documents/Distributed_OT_and_OPE.pdf",
-      "group": "journal",
-      "kind": "current",
-      "body_path": "/private/tmp/papernote-w50/candidates/mpc-official-body.pdf",
-      "pages": 41,
-      "sha256": "6bcd5da47af01cad21707e44183dfa4bb0bd1ca073b47a337c0c337c1476baa4",
-      "fulltext": "complete PDF retrieved; identity and byline checked, reading pending",
-      "selection_reason": "保留本窗口正式出版动态；全文使用已对应作者稿并保留版本边界"
-    },
-    {
       "key": "bacnet",
       "file": "bacnet-pdf",
       "id": "ndss26-zhang-bacnet",
       "title": "BACnet or “BADnet”? On the (In)Security of Implicitly Reserved Fields in BACnet",
       "venue": "NDSS 2026",
       "published_at": "2026-02",
-      "doi": null,
+      "doi": "10.14722/ndss.2026.230794",
       "arxiv_id": null,
       "source": "https://www.ndss-symposium.org/ndss-paper/bacnet-or-badnet-on-the-insecurity-of-implicitly-reserved-fields-in-bacnet/",
       "body_url": "https://www.ndss-symposium.org/wp-content/uploads/2026-s794-paper.pdf",
@@ -38997,6 +38959,39 @@
       "sha256": "482bd9a17e8b27925899886cefced1049bb7fe8a7aabc0b1d310d5715c04820a",
       "fulltext": "complete PDF retrieved; identity and byline checked, reading pending",
       "selection_reason": "补齐AI会议来源，分别检查指令来源与发送前隐私最小化"
+    },
+    {
+      "key": "repair",
+      "id": "issta26-bendrissou-repairfuzz",
+      "title": "Repair-Driven Greybox Fuzzing",
+      "venue": "ISSTA 2026",
+      "published_at": "2026-10-01",
+      "doi": "10.1145/3832229",
+      "arxiv_id": null,
+      "source": "https://doi.org/10.1145/3832229",
+      "body_url": "https://srg.doc.ic.ac.uk/files/papers/repairfuzz-issta-26.pdf",
+      "group": "software_systems_conference",
+      "pages": 24,
+      "formal_source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/138/Repair-Driven-Greybox-Fuzzing",
+      "kind": "supplement",
+      "sha256": "d6e060151fd052878742902cdf8e6f5b748dc7b784a2c537b0f2984d43a5f999",
+      "selection_reason": "替换非CCF A条目；近一年正式发表，已读正文并核验实验边界"
+    },
+    {
+      "key": "armor",
+      "id": "icml26-kim-causalarmor",
+      "title": "CausalArmor: Efficient Indirect Prompt Injection Guardrails via Causal Attribution",
+      "venue": "ICML 2026",
+      "published_at": "2026-09-29",
+      "doi": null,
+      "arxiv_id": "2602.07918",
+      "source": "https://proceedings.mlr.press/v306/kim26bj.html",
+      "body_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bj/kim26bj.pdf",
+      "group": "ai_conference",
+      "pages": 23,
+      "kind": "supplement",
+      "sha256": "ab8f476c1f64276d78d46d6f93e000de015a437b70a07d897bc8e7fecb67263a",
+      "selection_reason": "替换非CCF A条目；近一年正式发表，已读正文并核验实验边界"
     }
   ],
   "supplement_range": [
@@ -39006,11 +39001,11 @@
   "second_year_needed": false,
   "source_balance": {
     "security_conference": 4,
-    "software_systems_conference": 2,
-    "ai_conference": 2,
-    "journals": 2,
+    "software_systems_conference": 3,
+    "ai_conference": 3,
+    "journals": 0,
     "preprints": 0,
-    "deviation": "保留2篇本窗口正式期刊动态，软件系统与AI会议各少于3篇软配额。"
+    "deviation": ""
   },
   "known_gaps": [
     "AAAI archive returned browser verification; no zero-paper inference",
@@ -40036,5 +40031,46 @@
       "availability": "HTML available"
     }
   ],
-  "archive_note": "公开审计保留来源、状态、候选元数据和正文摘要哈希；完整页面快照仅保存在本次临时目录，避免复制整个会议与行业网站正文。"
+  "archive_note": "公开审计保留来源、状态、候选元数据和正文摘要哈希；完整页面快照仅保存在本次临时目录，避免复制整个会议与行业网站正文。",
+  "superseded_selection": [
+    {
+      "key": "owner",
+      "file": "owner-pdf",
+      "id": "dlt26-sakib-ownership",
+      "title": "Secure Ownership Management and Transfer of Consumer Internet of Things Devices using Self-sovereign Identity",
+      "venue": "Distributed Ledger Technologies: Research and Practice",
+      "published_at": "2026-12-01",
+      "doi": "10.1145/3863945",
+      "arxiv_id": "2408.17184",
+      "source": "https://doi.org/10.1145/3863945",
+      "body_url": "https://arxiv.org/pdf/2408.17184v1",
+      "group": "journal",
+      "kind": "current",
+      "body_path": "/private/tmp/papernote-w50/candidates/owner-pdf.pdf",
+      "pages": 30,
+      "sha256": "352a0565efa11010ab03ed350fc26f9a2ac710c2f08da5b2aa94920e13a86311",
+      "fulltext": "complete PDF retrieved; identity and byline checked, reading pending",
+      "selection_reason": "保留本窗口正式出版动态；全文使用已对应作者稿并保留版本边界"
+    },
+    {
+      "key": "mpc",
+      "file": "mpc-official-body",
+      "id": "tops26-tassa-distributed-mpc",
+      "title": "Information-Theoretically Secure Distributed Protocols for Two-Party MPC Primitives",
+      "venue": "TOPS",
+      "published_at": "2026-12-02",
+      "doi": "10.1145/3872843",
+      "arxiv_id": null,
+      "source": "https://doi.org/10.1145/3872843",
+      "body_url": "https://www.openu.ac.il/Lists/MediaServer_Documents/Distributed_OT_and_OPE.pdf",
+      "group": "journal",
+      "kind": "current",
+      "body_path": "/private/tmp/papernote-w50/candidates/mpc-official-body.pdf",
+      "pages": 41,
+      "sha256": "6bcd5da47af01cad21707e44183dfa4bb0bd1ca073b47a337c0c337c1476baa4",
+      "fulltext": "complete PDF retrieved; identity and byline checked, reading pending",
+      "selection_reason": "保留本窗口正式出版动态；全文使用已对应作者稿并保留版本边界"
+    }
+  ],
+  "ccf_correction": "2026-12-07: DLT C/TOPS B撤回，ISSTA RepairFuzz与ICML CausalArmor替补；10篇均为补充阅读。"
 }

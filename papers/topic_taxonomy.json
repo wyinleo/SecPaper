@@ -1,5 +1,5 @@
 {
-  "version": "1.10.18",
+  "version": "1.12.18",
   "reference_systems": [
     {
       "name": "ACM Computing Classification System",
@@ -612,5 +612,16 @@
     "arxiv-2611-17115-caplite": "ai-security",
     "arxiv-2611-17520-weakest-agent": "ai-security",
     "arxiv-2611-16493-rea-bench": "ai-security"
-  }
+  ,
+  "dlt26-sakib-ownership": "mobile-iot-security",
+  "tops26-tassa-distributed-mpc": "identity-privacy",
+  "ndss26-zhang-bacnet": "network-communication-security",
+  "ccs26-zhou-porta": "identity-privacy",
+  "sp26-thomas-riscy": "systems-hardware-security",
+  "usenix-sec26-spyridakis-health": "mobile-iot-security",
+  "pldi26-hansen-memory-safety": "software-application-security",
+  "oopsla26-ziad-cufuzz": "software-application-security",
+  "iclr26-chang-chatinject": "ai-security",
+  "icml26-yu-minim": "ai-security"
+}
 }

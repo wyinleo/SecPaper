@@ -1,5 +1,5 @@
 {
-  "version": "1.12.17",
+  "version": "1.12.18",
   "policy": {
     "zh": "中国单位使用官方中文全称；中国学者仅在权威来源可核验中文姓名时使用中文。",
     "other": "非中文单位和学者保留官方拉丁字母名称，不自行翻译。",
@@ -213,7 +213,11 @@
     "University of South Florida": {"id": "university-of-south-florida", "country_code": "USA", "display_name": "University of South Florida", "language": "en", "source": "https://www.usf.edu/"},
     "Ludwig-Maximilians-Universität München": {"id": "lmu-munich", "country_code": "DEU", "display_name": "Ludwig-Maximilians-Universität München", "language": "de", "source": "https://www.lmu.de/"},
     "Fraunhofer AISEC": {"id": "fraunhofer-aisec", "country_code": "DEU", "display_name": "Fraunhofer AISEC", "language": "de", "source": "https://www.aisec.fraunhofer.de/"},
-    "中关村实验室": {"id": "zhongguancun-laboratory", "country_code": "CHN", "display_name": "中关村实验室", "language": "zh", "source": "https://www.usenix.org/conference/usenixsecurity26/presentation/zhao-yizhou"},
+    "中关村实验室": {"id": "zhongguancun-laboratory", "country_code": "CHN", "display_name": "中关村实验室", "language": "zh", "source": "https://openaccess.thecvf.com/content/CVPR2026/html/Ying_AGENTSAFE_Benchmarking_the_Safety_of_Embodied_Agents_on_Hazardous_Instructions_CVPR_2026_paper.html",
+  "aliases": [
+    "Zhongguancun Laboratory"
+  ]
+},
     "National University of Singapore": {"id": "national-university-of-singapore", "country_code": "SGP", "display_name": "National University of Singapore", "language": "en", "source": "https://www.nus.edu.sg/"},
     "Imperial College London": {"id": "imperial-college-london", "country_code": "GBR", "display_name": "Imperial College London", "language": "en", "source": "https://www.imperial.ac.uk/"},
     "Washington University in St. Louis": {"id": "washington-university-st-louis", "country_code": "USA", "display_name": "Washington University in St. Louis", "language": "en", "source": "https://wustl.edu/"},
@@ -397,7 +401,85 @@
     "阿里巴巴人工智能治理与可持续发展实验室": {"id": "alibaba-aaig", "display_name": "阿里巴巴人工智能治理与可持续发展实验室", "language": "zh", "source": "https://s.alibaba.com/mobile/news/detail/1173/security", "parent_id": "alibaba-group", "parent_source": "https://s.alibaba.com/mobile/news/detail/1173/security", "aliases": ["Alibaba AAIG"]},
     "Conservatoire national des arts et métiers": {"id": "conservatoire-national-des-arts-et-metiers", "display_name": "Conservatoire national des arts et métiers", "language": "en", "country_code": "FRA", "source": "https://cedric.cnam.fr/"},
     "Université Paris-Panthéon-Assas": {"id": "universite-paris-pantheon-assas", "display_name": "Université Paris-Panthéon-Assas", "language": "en", "country_code": "FRA", "source": "https://www.assas-universite.fr/fr/frederic-meunier-directeur-general-lefrei"}
+  ,
+  "BRAC University": {
+    "id": "brac-university",
+    "display_name": "BRAC University",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2408.17184v1",
+    "country_code": "BGD"
   },
+  "Cryptic Consultancy Limited": {
+    "id": "cryptic-consultancy-limited",
+    "display_name": "Cryptic Consultancy Limited",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2408.17184v1",
+    "country_code": "GBR"
+  },
+  "The Open University of Israel": {
+    "id": "the-open-university-of-israel",
+    "display_name": "The Open University of Israel",
+    "language": "en",
+    "source": "https://www.openu.ac.il/Lists/MediaServer_Documents/Distributed_OT_and_OPE.pdf",
+    "country_code": "ISR"
+  },
+  "东南大学": {
+    "id": "southeast-university",
+    "display_name": "东南大学",
+    "language": "zh",
+    "source": "https://cse.seu.edu.cn/2019/0102/c23024a257045/page.htm",
+    "country_code": "CHN"
+  },
+  "福建福耀科技大学": {
+    "id": "fuyao-university-science-technology",
+    "display_name": "福建福耀科技大学",
+    "language": "zh",
+    "source": "https://jyt.fujian.gov.cn/jglb/gdjycsxwb/gjdt/202503/t20250314_6779526.htm",
+    "country_code": "CHN"
+  },
+  "University of Massachusetts Lowell": {
+    "id": "university-of-massachusetts-lowell",
+    "display_name": "University of Massachusetts Lowell",
+    "language": "en",
+    "source": "https://www.ndss-symposium.org/wp-content/uploads/2026-s794-paper.pdf",
+    "country_code": "USA"
+  },
+  "Technical University of Crete": {
+    "id": "technical-university-of-crete",
+    "display_name": "Technical University of Crete",
+    "language": "en",
+    "source": "https://www.usenix.org/system/files/usenixsecurity26-spyridakis.pdf",
+    "country_code": "GRC"
+  },
+  "Cyprus University of Technology": {
+    "id": "cyprus-university-of-technology",
+    "display_name": "Cyprus University of Technology",
+    "language": "en",
+    "source": "https://www.usenix.org/system/files/usenixsecurity26-spyridakis.pdf",
+    "country_code": "CYP"
+  },
+  "Aalborg University": {
+    "id": "aalborg-university",
+    "display_name": "Aalborg University",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2507.11282v2",
+    "country_code": "DNK"
+  },
+  "NVIDIA": {
+    "id": "nvidia",
+    "display_name": "NVIDIA",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2603.12485",
+    "country_code": "USA"
+  },
+  "Chung-Ang University": {
+    "id": "chung-ang-university",
+    "display_name": "Chung-Ang University",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2509.22830v3",
+    "country_code": "KOR"
+  }
+},
   "scholars": {
     "Nathan Daniel Schiele": {
       "id": "nathan-daniel-schiele",
@@ -1363,7 +1445,12 @@
     "Kunlin Cai": {"id": "kunlin-cai-ucla", "display_name": "Kunlin Cai", "publication_name": "Kunlin Cai", "language": "en", "source": "https://arxiv.org/abs/2512.22789"},
     "Michelangelo van Dam": {"id": "michelangelo-van-dam-in2it", "display_name": "Michelangelo van Dam", "publication_name": "Michelangelo van Dam", "language": "en", "source": "https://arxiv.org/abs/2512.22789"},
     "Lisa Austin": {"id": "lisa-austin-toronto", "display_name": "Lisa Austin", "publication_name": "Lisa Austin", "language": "en", "source": "https://arxiv.org/abs/2512.22789"},
-    "David Lie": {"id": "david-lie-toronto", "display_name": "David Lie", "publication_name": "David Lie", "language": "en", "source": "https://arxiv.org/abs/2512.22789"},
+    "David Lie": {"id": "david-lie-toronto", "display_name": "李云峰", "publication_name": "David Lie", "language": "zh", "source": "https://security.csl.toronto.edu/students/",
+  "homepage": "https://security.csl.toronto.edu/students/",
+  "aliases": [
+    "David Lie"
+  ]
+},
     "Yuan Tian": {"id": "yuan-tian-ucla", "display_name": "Yuan Tian", "publication_name": "Yuan Tian", "language": "en", "source": "https://arxiv.org/abs/2512.22789"},
     "Terrance Liu": {"id": "terrance-liu-cmu", "display_name": "Terrance Liu", "publication_name": "Terrance Liu", "language": "en", "source": "https://arxiv.org/abs/2504.21199"},
     "Eileen Xiao": {"id": "eileen-xiao-cmu", "display_name": "Eileen Xiao", "publication_name": "Eileen Xiao", "language": "en", "source": "https://arxiv.org/abs/2504.21199"},
@@ -1822,7 +1909,7 @@
     "Kyle Soska": {"id": "kyle-soska", "display_name": "Kyle Soska", "publication_name": "Kyle Soska", "language": "en", "source": "https://doi.org/10.1145/3830454.3846641"},
     "Nicolas Christin": {"id": "nicolas-christin", "display_name": "Nicolas Christin", "publication_name": "Nicolas Christin", "language": "en", "source": "https://www.ece.cmu.edu/directory/bios/christin-nicolas.html", "homepage": "https://www.ece.cmu.edu/directory/bios/christin-nicolas.html"},
     "David Sánchez": {"id": "david-sanchez", "display_name": "David Sánchez", "publication_name": "David Sánchez", "language": "en", "source": "https://arxiv.org/abs/2611.17012v1"},
-    "Benet Manzanares": {"id": "benet-manzanares", "display_name": "Benet Manzanares", "publication_name": "Benet Manzanares", "language": "en", "source": "https://arxiv.org/abs/2611.17012v1"},
+    "Benet Manzanares": {"id": "benet-manzanares", "display_name": "Benet Manzanares-Salor", "publication_name": "Benet Manzanares-Salor", "language": "en", "source": "https://arxiv.org/abs/2611.17012v2"},
     "Josep Domingo-Ferrer": {"id": "josep-domingo-ferrer", "display_name": "Josep Domingo-Ferrer", "publication_name": "Josep Domingo-Ferrer", "language": "en", "source": "https://arxiv.org/abs/2611.17012v1"},
     "Shuai Yang": {"id": "shuai-yang", "display_name": "Shuai Yang", "publication_name": "Shuai Yang", "language": "en", "source": "https://arxiv.org/pdf/2610.40716v1"},
     "Enmeng Lu": {"id": "enmeng-lu", "display_name": "Enmeng Lu", "publication_name": "Enmeng Lu", "language": "en", "source": "https://arxiv.org/pdf/2610.40716v1"},
@@ -1860,7 +1947,7 @@
     "Stefan Schöberl": {"id": "stefan-schoberl", "display_name": "Stefan Schöberl", "publication_name": "Stefan Schöberl", "language": "en", "source": "https://arxiv.org/pdf/2611.06135v1"},
     "Víctor Mayoral Vilches": {"id": "victor-mayoral-vilches", "display_name": "Víctor Mayoral Vilches", "publication_name": "Víctor Mayoral Vilches", "language": "en", "source": "https://arxiv.org/pdf/2611.06135v1"},
     "Zhitao He": {"id": "zhitao-he", "display_name": "Zhitao He", "publication_name": "Zhitao He", "language": "en", "source": "https://arxiv.org/pdf/2611.08281v1"},
-    "Chi Him Zhang": {"id": "chi-him-zhang", "display_name": "Chi Him Zhang", "publication_name": "Chi Him Zhang", "language": "en", "source": "https://arxiv.org/pdf/2611.08281v1"},
+    "Chi Him Zhang": {"id": "chi-him-zhang", "display_name": "Chi Him Zheng", "publication_name": "Chi Him Zheng", "language": "en", "source": "https://arxiv.org/html/2611.08281v2"},
     "Chengru Han": {"id": "chengru-han", "display_name": "Chengru Han", "publication_name": "Chengru Han", "language": "en", "source": "https://arxiv.org/pdf/2611.08281v1"},
     "Yi R. (May) Fung": {"id": "yi-r-may-fung", "display_name": "Yi R. (May) Fung", "publication_name": "Yi R. (May) Fung", "language": "en", "source": "https://arxiv.org/pdf/2611.08281v1", "aliases": ["Yi R Fung", "Yi R. Fung"]},
     "Parth Illendula": {"id": "parth-illendula", "display_name": "Parth Illendula", "publication_name": "Parth Illendula", "language": "en", "source": "https://arxiv.org/pdf/2611.08811v1"},
@@ -1906,7 +1993,299 @@
     "Jiaqi Weng": {"id": "jiaqi-weng", "display_name": "Jiaqi Weng", "publication_name": "Jiaqi Weng", "language": "en", "source": "https://arxiv.org/pdf/2611.16493v1"},
     "Jialing Tao": {"id": "jialing-tao", "display_name": "Jialing Tao", "publication_name": "Jialing Tao", "language": "en", "source": "https://arxiv.org/pdf/2611.16493v1"},
     "Hui Xue": {"id": "hui-xue", "display_name": "Hui Xue", "publication_name": "Hui Xue", "language": "en", "source": "https://arxiv.org/pdf/2611.16493v1"}
+  ,
+  "Nazmus Sakib": {
+    "id": "nazmus-sakib",
+    "display_name": "Nazmus Sakib",
+    "publication_name": "Nazmus Sakib",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2408.17184v1"
   },
+  "Md Yeasin Ali": {
+    "id": "md-yeasin-ali",
+    "display_name": "Md Yeasin Ali",
+    "publication_name": "Md Yeasin Ali",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2408.17184v1"
+  },
+  "Nuran Mubashshira Momo": {
+    "id": "nuran-mubashshira-momo",
+    "display_name": "Nuran Mubashshira Momo",
+    "publication_name": "Nuran Mubashshira Momo",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2408.17184v1"
+  },
+  "Marzia Islam Mumu": {
+    "id": "marzia-islam-mumu",
+    "display_name": "Marzia Islam Mumu",
+    "publication_name": "Marzia Islam Mumu",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2408.17184v1"
+  },
+  "Masum Alam Nahid": {
+    "id": "masum-alam-nahid",
+    "display_name": "Masum Alam Nahid",
+    "publication_name": "Masum Alam Nahid",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2408.17184v1",
+    "aliases": [
+      "Masum Al Nahid"
+    ]
+  },
+  "Fairuz Rahaman Chowdhury": {
+    "id": "fairuz-rahaman-chowdhury",
+    "display_name": "Fairuz Rahaman Chowdhury",
+    "publication_name": "Fairuz Rahaman Chowdhury",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2408.17184v1"
+  },
+  "Md Sadek Ferdous": {
+    "id": "md-sadek-ferdous",
+    "display_name": "Md Sadek Ferdous",
+    "publication_name": "Md Sadek Ferdous",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2408.17184v1"
+  },
+  "Tamir Tassa": {
+    "id": "tamir-tassa",
+    "display_name": "Tamir Tassa",
+    "publication_name": "Tamir Tassa",
+    "language": "en",
+    "source": "https://www.openu.ac.il/Lists/MediaServer_Documents/Distributed_OT_and_OPE.pdf",
+    "homepage": "https://www.openu.ac.il/en/personalsites/TamirTassa.aspx"
+  },
+  "Aviad Ben Arie": {
+    "id": "aviad-ben-arie",
+    "display_name": "Aviad Ben Arie",
+    "publication_name": "Aviad Ben Arie",
+    "language": "en",
+    "source": "https://www.openu.ac.il/Lists/MediaServer_Documents/Distributed_OT_and_OPE.pdf"
+  },
+  "Qiguang Zhang": {
+    "id": "qiguang-zhang",
+    "display_name": "Qiguang Zhang",
+    "publication_name": "Qiguang Zhang",
+    "language": "en",
+    "source": "https://www.ndss-symposium.org/wp-content/uploads/2026-s794-paper.pdf"
+  },
+  "Junzhou Luo": {
+    "id": "junzhou-luo",
+    "display_name": "罗军舟",
+    "publication_name": "Junzhou Luo",
+    "language": "zh",
+    "source": "https://cse.seu.edu.cn/2019/0102/c23024a257045/page.htm",
+    "homepage": "https://cse.seu.edu.cn/2019/0102/c23024a257045/page.htm"
+  },
+  "Zhen Ling": {
+    "id": "zhen-ling",
+    "display_name": "凌振",
+    "publication_name": "Zhen Ling",
+    "language": "zh",
+    "source": "https://cs.seu.edu.cn/2019/0218/c10343a262969/page.htm",
+    "homepage": "https://cs.seu.edu.cn/2019/0218/c10343a262969/page.htm"
+  },
+  "Yue Zhang": {
+    "id": "yue-zhang",
+    "display_name": "张悦",
+    "publication_name": "Yue Zhang",
+    "language": "zh",
+    "source": "https://yue.zyueinfosec.com/",
+    "homepage": "https://yue.zyueinfosec.com/"
+  },
+  "Chongqing Lei": {
+    "id": "chongqing-lei",
+    "display_name": "Chongqing Lei",
+    "publication_name": "Chongqing Lei",
+    "language": "en",
+    "source": "https://www.ndss-symposium.org/wp-content/uploads/2026-s794-paper.pdf"
+  },
+  "Christopher Morales": {
+    "id": "christopher-morales",
+    "display_name": "Christopher Morales",
+    "publication_name": "Christopher Morales",
+    "language": "en",
+    "source": "https://www.ndss-symposium.org/wp-content/uploads/2026-s794-paper.pdf"
+  },
+  "Xinwen Fu": {
+    "id": "xinwen-fu",
+    "display_name": "Xinwen Fu",
+    "publication_name": "Xinwen Fu",
+    "language": "en",
+    "source": "https://www.ndss-symposium.org/wp-content/uploads/2026-s794-paper.pdf"
+  },
+  "Zixu Zhou": {
+    "id": "zixu-zhou",
+    "display_name": "Zixu Zhou",
+    "publication_name": "Zixu Zhou",
+    "language": "en",
+    "source": "https://security.csl.toronto.edu/wp-content/uploads/2026/10/zhouz_ccs2026_porta.pdf"
+  },
+  "Xiangyu Guo": {
+    "id": "xiangyu-guo",
+    "display_name": "Xiangyu Guo",
+    "publication_name": "Xiangyu Guo",
+    "language": "en",
+    "source": "https://security.csl.toronto.edu/wp-content/uploads/2026/10/zhouz_ccs2026_porta.pdf"
+  },
+  "Ilya Grishchenko": {
+    "id": "ilya-grishchenko",
+    "display_name": "Ilya Grishchenko",
+    "publication_name": "Ilya Grishchenko",
+    "language": "en",
+    "source": "https://security.csl.toronto.edu/wp-content/uploads/2026/10/zhouz_ccs2026_porta.pdf"
+  },
+  "Konstantinos Spyridakis": {
+    "id": "konstantinos-spyridakis",
+    "display_name": "Konstantinos Spyridakis",
+    "publication_name": "Konstantinos Spyridakis",
+    "language": "en",
+    "source": "https://www.usenix.org/system/files/usenixsecurity26-spyridakis.pdf"
+  },
+  "Ioannis Arkalakis": {
+    "id": "ioannis-arkalakis",
+    "display_name": "Ioannis Arkalakis",
+    "publication_name": "Ioannis Arkalakis",
+    "language": "en",
+    "source": "https://www.usenix.org/system/files/usenixsecurity26-spyridakis.pdf"
+  },
+  "Michalis Diamantaris": {
+    "id": "michalis-diamantaris",
+    "display_name": "Michalis Diamantaris",
+    "publication_name": "Michalis Diamantaris",
+    "language": "en",
+    "source": "https://www.usenix.org/system/files/usenixsecurity26-spyridakis.pdf"
+  },
+  "Sotiris Ioannidis": {
+    "id": "sotiris-ioannidis",
+    "display_name": "Sotiris Ioannidis",
+    "publication_name": "Sotiris Ioannidis",
+    "language": "en",
+    "source": "https://www.usenix.org/system/files/usenixsecurity26-spyridakis.pdf"
+  },
+  "Panagiotis Ilia": {
+    "id": "panagiotis-ilia",
+    "display_name": "Panagiotis Ilia",
+    "publication_name": "Panagiotis Ilia",
+    "language": "en",
+    "source": "https://www.usenix.org/system/files/usenixsecurity26-spyridakis.pdf"
+  },
+  "René Rydhof Hansen": {
+    "id": "ren-rydhof-hansen",
+    "display_name": "René Rydhof Hansen",
+    "publication_name": "René Rydhof Hansen",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2507.11282v2"
+  },
+  "Andreas Stenbæk Larsen": {
+    "id": "andreas-stenb-k-larsen",
+    "display_name": "Andreas Stenbæk Larsen",
+    "publication_name": "Andreas Stenbæk Larsen",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2507.11282v2"
+  },
+  "Aslan Askarov": {
+    "id": "aslan-askarov",
+    "display_name": "Aslan Askarov",
+    "publication_name": "Aslan Askarov",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2507.11282v2"
+  },
+  "Mohamed Tarek Ibn Ziad": {
+    "id": "mohamed-tarek-ibn-ziad",
+    "display_name": "Mohamed Tarek Ibn Ziad",
+    "publication_name": "Mohamed Tarek Ibn Ziad",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2603.12485"
+  },
+  "Christos Kozyrakis": {
+    "id": "christos-kozyrakis",
+    "display_name": "Christos Kozyrakis",
+    "publication_name": "Christos Kozyrakis",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2603.12485"
+  },
+  "Hwan Chang": {
+    "id": "hwan-chang",
+    "display_name": "Hwan Chang",
+    "publication_name": "Hwan Chang",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2509.22830v3"
+  },
+  "Yonghyun Jun": {
+    "id": "yonghyun-jun",
+    "display_name": "Yonghyun Jun",
+    "publication_name": "Yonghyun Jun",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2509.22830v3"
+  },
+  "Hwanhee Lee": {
+    "id": "hwanhee-lee",
+    "display_name": "Hwanhee Lee",
+    "publication_name": "Hwanhee Lee",
+    "language": "en",
+    "source": "https://arxiv.org/pdf/2509.22830v3"
+  },
+  "Hexuan Yu": {
+    "id": "hexuan-yu",
+    "display_name": "Hexuan Yu",
+    "publication_name": "Hexuan Yu",
+    "language": "en",
+    "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26bq/yu26bq.pdf"
+  },
+  "Chaoyu Zhang": {
+    "id": "chaoyu-zhang",
+    "display_name": "Chaoyu Zhang",
+    "publication_name": "Chaoyu Zhang",
+    "language": "en",
+    "source": "https://chaoyuvt.github.io/",
+    "homepage": "https://chaoyuvt.github.io/"
+  },
+  "Heng Jin": {
+    "id": "heng-jin",
+    "display_name": "Heng Jin",
+    "publication_name": "Heng Jin",
+    "language": "en",
+    "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26bq/yu26bq.pdf"
+  },
+  "Shanghao Shi": {
+    "id": "shanghao-shi",
+    "display_name": "Shanghao Shi",
+    "publication_name": "Shanghao Shi",
+    "language": "en",
+    "source": "https://shishishi123.github.io/",
+    "homepage": "https://shishishi123.github.io/"
+  },
+  "Y. Thomas Hou": {
+    "id": "y-thomas-hou",
+    "display_name": "Y. Thomas Hou",
+    "publication_name": "Y. Thomas Hou",
+    "language": "en",
+    "source": "https://www.cnsr.ictas.vt.edu/THou.html",
+    "homepage": "https://www.cnsr.ictas.vt.edu/THou.html"
+  },
+  "Wenjing Lou": {
+    "id": "wenjing-lou",
+    "display_name": "Wenjing Lou",
+    "publication_name": "Wenjing Lou",
+    "language": "en",
+    "source": "https://www.cnsr.ictas.vt.edu/WJLou.html",
+    "homepage": "https://www.cnsr.ictas.vt.edu/WJLou.html"
+  },
+  "Chi Him Zheng": {
+    "id": "chi-him-zhang",
+    "display_name": "Chi Him Zheng",
+    "publication_name": "Chi Him Zheng",
+    "language": "en",
+    "source": "https://arxiv.org/html/2611.08281v2"
+  },
+  "Benet Manzanares-Salor": {
+    "id": "benet-manzanares",
+    "display_name": "Benet Manzanares-Salor",
+    "publication_name": "Benet Manzanares-Salor",
+    "language": "en",
+    "source": "https://arxiv.org/abs/2611.17012v2"
+  }
+},
   "paper_scholar_overrides": {
     "arxiv-2610-36603-maven-lifecycle": {"Yuan Tian": "Yuan Tian (Queen’s University)"},
     "usenix-sec26-hu-confundo": {

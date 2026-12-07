@@ -1632,5 +1632,51 @@
     "evidence_basis": "已读 11 月 27 日 CISA 官方提醒全文；“存在利用证据”是 CISA 的收录依据。",
     "limitations": "短公告没有给出完整利用规模或逐产品受影响版本，本次未独立复现漏洞；具体修补范围需继续查阅目录及厂商通告。",
     "commercial_interest": "政府机构公告，无直接产品销售；相关支持服务条件以厂商说明为准。"
-  }
+  },
+    {
+      "id": "unit42-20261203-resent-email",
+      "title": "个人邮箱重定向进入企业收件箱：重发链路的可见性缺口",
+      "source": "Palo Alto Networks Unit 42",
+      "source_type": "安全厂商研究团队",
+      "content_type": "威胁研究",
+      "published_at": "2026-12-03",
+      "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
+      "topics": [
+        "邮件安全",
+        "身份生命周期",
+        "自动化输入"
+      ],
+      "summary": "Unit 42 在37家组织的7000余封重发邮件中，识别出380封含钓鱼相关隐藏文本的邮件，其中90%通过企业邮件网关；结果限定于其遥测样本。",
+      "highlights": [
+        "个人账户配置的重定向保留原发件信息，企业侧需要检查 Resent 字段与实际接收链。",
+        "正文同时展示隐藏 HTML 文本与视觉诱饵的差异，建议把渲染结果纳入检查。",
+        "40个接收重发邮件的邮箱处于闲置状态；自动化索引风险属于作者推演。"
+      ],
+      "evidence_basis": "厂商37家组织、270个邮箱的遥测分析，附重发邮件头和隐藏文本案例；底层机制引用 RFC 5322（https://www.rfc-editor.org/rfc/rfc5322）。",
+      "limitations": "抽样覆盖和第三方网关评分细节未公开，90%只适用于380封被识别邮件。作者没有展示智能体因此完成恶意操作的实测；邮件认证通过的因果解释含推断。",
+      "commercial_interest": "文章推广 Cortex 邮件安全及 Unit 42 服务，防护效果属于厂商主张。"
+    },
+    {
+      "id": "unit42-20261202-neural-override",
+      "title": "Neural Override：区分 AI 调度代码、可运行功能与缺失模块",
+      "source": "Palo Alto Networks Unit 42",
+      "source_type": "安全厂商研究团队",
+      "content_type": "恶意软件分析",
+      "published_at": "2026-12-02",
+      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+      "topics": [
+        "恶意软件",
+        "AI 调度",
+        "工控安全"
+      ],
+      "summary": "Unit 42 分析一组 Python 远控样本，发现调用模型生成动作计划的循环，同时指出大量空实现和运行时委托。工控命令依赖尚未找到的独立模块。",
+      "highlights": [
+        "公开代码分析显示约每300秒采集系统状态并请求动作计划，再交给同一命令分发函数。",
+        "作者将部分文件加密与持久化函数判断为可工作；浏览器凭据功能外传的是加密字段。",
+        "正文与样本表列出的构建数量存在差异，功能名数量也需要与已验证行为区分。"
+      ],
+      "evidence_basis": "公开文章列出源码片段、构建时间线与6个样本哈希，分析入口为 Python 源文件及相关编译样本。本次仅阅读公开分析，未获取或执行恶意样本。",
+      "limitations": "scada_commander.py 尚未获得，工控协议执行能力待证实。AI 辅助生成与开发者意图属于基于代码模式的推断；未公开可复核的完整自主攻击运行轨迹。",
+      "commercial_interest": "文章推广 WildFire、Cortex 和工控防护产品，检测能力声明未在本次独立验证。"
+    }
 ]

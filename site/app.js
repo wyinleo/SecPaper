@@ -424,7 +424,6 @@
           <strong>${escapeHtml(/^\d{4}-W\d{2}$/.test(paper.week) ? paper.week : "论文精读")}</strong>
           <span>${escapeHtml((paper.venues || []).join(" · "))}</span><br>
           <span title="${escapeHtml(paper.card_date?.label || "论文公开时间")}">${dateText(paper.card_date?.value)}</span>
-          ${paper.weekly_selection?.kind === "supplement" ? '<span class="tag">补充阅读</span>' : ""}
         </div>
         <div class="card-body">
           <h3><button class="paper-title-button" type="button" data-open-paper="${escapeHtml(paper.id)}">${escapeHtml(paper.title)}</button></h3>

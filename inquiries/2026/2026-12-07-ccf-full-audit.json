@@ -1,0 +1,3589 @@
+{
+  "checked_at": "2026-12-07",
+  "catalog_edition": "2026",
+  "official_source": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
+  "directory_mirror": "https://scdm-shu.github.io/ccf/2026-CCF-Ranking.pdf",
+  "directory_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+  "method": "对238条现有索引的来源与发表类型复核；保留原有接收证据，不宣称重新验证全部论文正文。公开输出只含A类合格记录。",
+  "internal_count": 238,
+  "public_count": 197,
+  "excluded_count": 41,
+  "excluded_reasons": {
+    "awaiting-ccf-a-publication": 31,
+    "workshop": 3,
+    "non-a-venue": 7
+  },
+  "papers": [
+    {
+      "id": "usenix-sec26-kim-agentic",
+      "title": "SoK: Attack and Defense Landscape of Agentic AI Systems",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/kim-juhee-agentic",
+        "https://www.usenix.org/system/files/usenixsecurity26-kim-juhee-agentic.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-wang-masleak",
+      "title": "MASLeak: Investigating and Exposing Intellectual Property Leakage Vulnerabilities in Multi-Agent Systems",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/wang-liwen",
+        "https://www.usenix.org/system/files/usenixsecurity26-wang-liwen.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-jeong-network-agent",
+      "title": "Network-Level Prompt and Trait Leakage in Local Research Agents",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/jeong",
+        "https://www.usenix.org/system/files/usenixsecurity26-jeong.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-vlummens-bridges",
+      "title": "Bridges to Self: Silent Web-to-App Tracking on Mobile via Localhost",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/vlummens",
+        "https://www.usenix.org/system/files/usenixsecurity26-vlummens.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-liu-ios",
+      "title": "Cracks in the Walled Garden: Dissecting the Gray-Market of Unauthorized iOS App Distribution via Ad Hoc Sideloading",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/liu-yijing",
+        "https://www.usenix.org/system/files/usenixsecurity26-liu-yijing.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-jannett-passkeys",
+      "title": "The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/jannett",
+        "https://www.usenix.org/system/files/usenixsecurity26-jannett.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-chen-vulgenie",
+      "title": "Patch-Guided Vulnerability Detection: Extracting Java API Security Rules via Attack–Defense Cross-Analysis",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/chen-bofei",
+        "https://www.usenix.org/system/files/usenixsecurity26-chen-bofei.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-merget-opossum",
+      "title": "Opossum Attack: Application Layer Desynchronization using Opportunistic TLS",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/merget",
+        "https://www.usenix.org/system/files/usenixsecurity26-merget.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-chang-retrieval-barrier",
+      "title": "Overcoming the Retrieval Barrier: Indirect Prompt Injection in the Wild for LLM Systems",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/chang-hongyan",
+        "https://www.usenix.org/system/files/usenixsecurity26-chang-hongyan.pdf",
+        "https://zenodo.org/records/17968523"
+      ]
+    },
+    {
+      "id": "issta26-chen-insecure-memory",
+      "title": "Insecure Coding Preferences in Long-Term Memory: Security Risks for LLM-based Code Generation",
+      "venues": [
+        "ISSTA 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ISSTA",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://arxiv.org/abs/2607.17619",
+        "https://conf.researchr.org/track/issta-2026/issta-2026-research-papers"
+      ]
+    },
+    {
+      "id": "arxiv-2607-05120-agent-data-injection",
+      "title": "Agent Data Injection Attacks are Realistic Threats to AI Agents",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2607.05120",
+        "https://github.com/compsec-snu/adi"
+      ]
+    },
+    {
+      "id": "arxiv-2607-18063-adaptive-adversaries",
+      "title": "Adaptive Adversaries: A Multi-Turn, Multi-LLM Benchmark for LLM Agent Security",
+      "venues": [
+        "Second Workshop on Agents in the Wild: Safety, Security, and Beyond (NeurIPS 2026)"
+      ],
+      "decision": "internal-only",
+      "reason": "workshop",
+      "sources": [
+        "https://neurips.cc/virtual/2026/poster/139377",
+        "https://arxiv.org/abs/2607.18063"
+      ]
+    },
+    {
+      "id": "arxiv-2607-14611-bad-memory",
+      "title": "Bad Memory: Evaluating Prompt Injection Risks from Memory in Agentic Systems",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2607.14611"
+      ]
+    },
+    {
+      "id": "arxiv-2607-17986-self-state-attacks",
+      "title": "Self-State Attacks on Self-Hosted AI Agents: How Far Can OS Defenses Go?",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2607.17986"
+      ]
+    },
+    {
+      "id": "arxiv-2607-16487-fuzz-emup",
+      "title": "Fuzz'EMup: Leveraging EM Side-Channel Emanation to Guide Black-Box Embedded Firmware Fuzzing",
+      "venues": [
+        "IEEE HOST 2026"
+      ],
+      "decision": "internal-only",
+      "reason": "non-a-venue",
+      "sources": [
+        "https://doi.org/10.1109/HOST68814.2026.11604975",
+        "https://arxiv.org/abs/2607.16487"
+      ]
+    },
+    {
+      "id": "usenix-sec25-liu-agentfuzz",
+      "title": "Make Agent Defeat Agent: Automatic Detection of Taint-Style Vulnerabilities in LLM-based Agents",
+      "venues": [
+        "USENIX Security 2025"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/system/files/usenixsecurity25-liu-fengyu.pdf",
+        "https://www.usenix.org/conference/usenixsecurity25/presentation/liu-fengyu"
+      ]
+    },
+    {
+      "id": "usenix-sec25-ayzenshteyn-cheat",
+      "title": "Cloak, Honey, Trap: Proactive Defenses Against LLM Agents",
+      "venues": [
+        "USENIX Security 2025"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/system/files/usenixsecurity25-ayzenshteyn.pdf",
+        "https://www.usenix.org/conference/usenixsecurity25/presentation/ayzenshteyn"
+      ]
+    },
+    {
+      "id": "usenix-sec25-beer-taptrap",
+      "title": "TapTrap: Animation-Driven Tapjacking on Android",
+      "venues": [
+        "USENIX Security 2025"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/system/files/usenixsecurity25-beer.pdf",
+        "https://www.usenix.org/conference/usenixsecurity25/presentation/beer"
+      ]
+    },
+    {
+      "id": "usenix-sec25-shi-xssky",
+      "title": "XSSky: Detecting XSS Vulnerabilities through Local Path-Persistent Fuzzing",
+      "venues": [
+        "USENIX Security 2025"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/system/files/usenixsecurity25-shi-youkun.pdf",
+        "https://www.usenix.org/conference/usenixsecurity25/presentation/shi-youkun"
+      ]
+    },
+    {
+      "id": "arxiv-2607-20759-issuetrojanbench",
+      "title": "IssueTrojanBench: Benchmarking AI Coding Agents Against Malicious Issue Requests",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2607.20759"
+      ]
+    },
+    {
+      "id": "arxiv-2607-18575-receipt",
+      "title": "RECEIPT: Deterministic, Reward-Hacking-Resistant Verification for White-Box Agentic XSS Discovery",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2607.18575"
+      ]
+    },
+    {
+      "id": "usenix-sec26-liu-malicious-skills",
+      "title": "\"Do Not Mention This to the User\": Detecting and Understanding Malicious Agent Skills in the Wild",
+      "venues": [
+        "USENIX Security 2026",
+        "arXiv"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/liu-yi",
+        "https://arxiv.org/abs/2602.06547",
+        "https://www.usenix.org/system/files/usenixsecurity26-liu-yi.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-zhang-resume-injection",
+      "title": "Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening",
+      "venues": [
+        "USENIX Security 2026",
+        "arXiv"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/zhang-mohan",
+        "https://arxiv.org/abs/2605.28999",
+        "https://www.usenix.org/system/files/usenixsecurity26-zhang-mohan.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-huang-conset",
+      "title": "Semantics Over Syntax: Uncovering Pre-Authentication 5G Baseband Vulnerabilities",
+      "venues": [
+        "USENIX Security 2026",
+        "arXiv"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/huang-qiqing",
+        "https://arxiv.org/abs/2604.04283",
+        "https://www.usenix.org/system/files/usenixsecurity26-huang-qiqing.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-guo-pyguard",
+      "title": "Cutting the Gordian Knot: Detecting Malicious PyPI Packages via a Knowledge-Mining Framework",
+      "venues": [
+        "USENIX Security 2026",
+        "arXiv"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/guo-wenbo",
+        "https://arxiv.org/abs/2601.16463",
+        "https://www.usenix.org/system/files/usenixsecurity26-guo-wenbo.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-gegenhuber-transcript",
+      "title": "Send and Pretend: Exploiting Transcript Consistency Issues in End-to-End Encrypted Group Chats",
+      "venues": [
+        "USENIX Security 2026",
+        "arXiv"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/gegenhuber",
+        "https://arxiv.org/abs/2607.27510",
+        "https://github.com/sbaresearch/transcript-consistency",
+        "https://www.usenix.org/system/files/usenixsecurity26-gegenhuber.pdf"
+      ]
+    },
+    {
+      "id": "arxiv-2607-26719-lily",
+      "title": "Not In My Git Yard: Catching Backdoors at Commit and Release Time",
+      "venues": [
+        "ASE 2026",
+        "arXiv"
+      ],
+      "decision": "public",
+      "ccf_venue": "ASE",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3832783.3834352",
+        "https://conf.researchr.org/details/ase-2026/ase-2026-research-track/22/Not-In-My-Git-Yard-Catching-Backdoors-at-Commit-and-Release-Time",
+        "https://arxiv.org/abs/2607.26719",
+        "https://github.com/binsec/rosa/tree/lily",
+        "https://zenodo.org/records/19337349"
+      ]
+    },
+    {
+      "id": "arxiv-2607-27080-memsecbench",
+      "title": "MemSecBench: Tracking Agent Memory Poisoning from Persistence to Consequence and Repair",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2607.27080"
+      ]
+    },
+    {
+      "id": "usenix-sec26-luo-agent-dos",
+      "title": "Autonomy Comes with Costs: Detecting Denial-of-Service Vulnerabilities Caused by Resource Abusing in LLM-based Agents",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/luo",
+        "https://www.usenix.org/system/files/usenixsecurity26-luo.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-pasquini-aiops",
+      "title": "When AIOps Become “AI Oops”: Subverting LLM-driven IT Operations via Telemetry Manipulation",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/pasquini",
+        "https://www.usenix.org/system/files/usenixsecurity26-pasquini.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-jia-pangolin",
+      "title": "PANGOLIN: Fuzzing Multilingual IoT Firmware with LLM-Driven Code Analysis",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/jia-zhipeng",
+        "https://www.usenix.org/system/files/usenixsecurity26-jia-zhipeng.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-duong-firmrebugger",
+      "title": "FirmReBugger: A Benchmark Framework for Monolithic Firmware Fuzzers",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/duong",
+        "https://www.usenix.org/system/files/usenixsecurity26-duong.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-ben-simhon-dns",
+      "title": "DNS Cache Poisoning Like it’s 2006",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/ben-simhon",
+        "https://www.usenix.org/system/files/usenixsecurity26-ben-simhon.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-xu-dalens",
+      "title": "DaLens: Charting DNS Self-Amplification Threats at Large",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/xu-liwen",
+        "https://www.usenix.org/system/files/usenixsecurity26-xu-liwen.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-kim-timeslice-sandwich",
+      "title": "TIMESLICE-SANDWICH: A GPU Side-Channel Attack Exploiting Time-Sliced Scheduling",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/kim-hodong",
+        "https://www.usenix.org/system/files/usenixsecurity26-kim-hodong.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-klix-silicon-heist",
+      "title": "Silicon Heist: (Ransom) Attacks for AMD Cloud FPGAs via Privilege Escalation",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/klix",
+        "https://www.usenix.org/system/files/usenixsecurity26-klix.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-zhang-stackwarp",
+      "title": "StackWarp: Breaking AMD SEV-SNP Integrity via Deterministic Stack-Pointer Manipulation through the CPU’s Stack Engine",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/zhang-ruiyi",
+        "https://www.usenix.org/system/files/usenixsecurity26-zhang-ruiyi.pdf"
+      ]
+    },
+    {
+      "id": "arxiv-2608-08939-not-a11y",
+      "title": "Not an A11y: How Android Accessibility Exposes Mobile AI Agents to Indirect Prompt Injection",
+      "venues": [
+        "AGENT-SEC 2026"
+      ],
+      "decision": "internal-only",
+      "reason": "workshop",
+      "sources": [
+        "https://arxiv.org/abs/2608.08939",
+        "https://github.com/rahuldeiv/Not-An-A11y",
+        "https://doi.org/10.1145/3847320.3847397"
+      ]
+    },
+    {
+      "id": "usenix-sec26-liu-picklecloak",
+      "title": "The Art of Hide and Seek: Making Pickle-Based Model Supply Chain Poisoning Stealthy Again",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/liu-tong",
+        "https://www.usenix.org/system/files/usenixsecurity26-liu-tong.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-bach-webrtc",
+      "title": "Analyzing the WebRTC Ecosystem and Breaking Authentication in DTLS-SRTP",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/bach",
+        "https://www.usenix.org/system/files/usenixsecurity26-bach.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-trujillo-tontou",
+      "title": "TONTOU: On the Exploitability of Time-of-Neutralization to Time-of-Use Windows",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/trujillo",
+        "https://www.usenix.org/system/files/usenixsecurity26-trujillo.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-peng-kintsugi",
+      "title": "Kintsugi: Empowering LLMs to Mitigate Web Vulnerabilities via Runtime Policy Injection",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/peng-yihao",
+        "https://www.usenix.org/system/files/usenixsecurity26-peng-yihao.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-koschel-copykat",
+      "title": "Discovering, Characterizing and Exploiting Controllable-Copy Objects for Kernel Data-Only Attacks with CopyKat",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/koschel",
+        "https://www.usenix.org/system/files/usenixsecurity26-koschel.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-nguyen-menta",
+      "title": "Five Queries Are Enough: Query-Efficient and Surrogate-Free Membership Inference Attacks on RAG via Entailment",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/nguyen-nguyen",
+        "https://www.usenix.org/system/files/usenixsecurity26-nguyen-nguyen.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-kumar-tile",
+      "title": "Security and Privacy Analysis of Tile’s Location Tracking Protocol",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/kumar-akshaya",
+        "https://www.usenix.org/system/files/usenixsecurity26-kumar-akshaya.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-crow-boeing-implant",
+      "title": "Design and Implementation of a Physical Implant Attack on the Boeing 737",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/crow",
+        "https://www.usenix.org/system/files/usenixsecurity26-crow.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-beer-webview-http",
+      "title": "Plain Text, Plain Risks: Measuring HTTP Inclusion in Android WebViews at Scale",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/beer",
+        "https://www.usenix.org/system/files/usenixsecurity26-beer.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-li-aliasleap",
+      "title": "Alias Equals Zone? Large-Scale and Stealthy Takeover of Domain Hosting Service via CNAME-Following Cross-Domain Verification",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/li-ruixuan",
+        "https://www.usenix.org/system/files/usenixsecurity26-li-ruixuan.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-hu-confundo",
+      "title": "Confundo: Learning to Generate Robust Poison for Practical RAG Systems",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/hu-haoyang",
+        "https://www.usenix.org/system/files/usenixsecurity26-hu-haoyang.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-karanjai-loginject",
+      "title": "Context Contamination in LLM Analysis of Network Security Logs: Poison with Passive Prompt Injection and Mitigation Evaluation",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/karanjai",
+        "https://www.usenix.org/system/files/usenixsecurity26-karanjai.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-syros-muzzle",
+      "title": "MUZZLE: Adaptive Agentic Red-Teaming of Web Agents Against Indirect Prompt Injection Attacks",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/syros",
+        "https://www.usenix.org/system/files/usenixsecurity26-syros.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-he-attriguard",
+      "title": "AttriGuard: Defeating Indirect Prompt Injection in LLM Agents via Causal Attribution of Tool Invocations",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/he-yu",
+        "https://www.usenix.org/system/files/usenixsecurity26-he-yu.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-liu-carjacking",
+      "title": "Cloud-Native Carjacking: Fleet-wide Compromise via Telematics Authorization Failures",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/liu-yangyang",
+        "https://www.usenix.org/system/files/usenixsecurity26-liu-yangyang.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-xiao-payments",
+      "title": "When Authorization Loses Its Meaning: Breaking and Fixing Third-Party Online Payments",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/xiao",
+        "https://www.usenix.org/system/files/usenixsecurity26-xiao.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-zhu-wild",
+      "title": "WILD Attack: Stealthy Undermining of Wi-Fi-Based Geolocation Through Remote Crowdsourced Data Injection",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/zhu-changjia",
+        "https://www.usenix.org/system/files/usenixsecurity26-zhu-changjia.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-braunsdorf-safeffi",
+      "title": "SafeFFI: Efficient Sanitization at the Boundary Between Safe and Unsafe Code in Rust and Mixed-Language Applications",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/braunsdorf",
+        "https://www.usenix.org/system/files/usenixsecurity26-braunsdorf.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-pan-fragjam",
+      "title": "FRAGJAM: DoS Attacks Using IP Reassembly Congestion",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/pan",
+        "https://www.usenix.org/system/files/usenixsecurity26-pan.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-zhao-waved",
+      "title": "WAVED: Principled Identification of Off-Path Exploitable Weak Verifications within the TCP/IP Protocol Suite",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/zhao-yizhou",
+        "https://www.usenix.org/system/files/usenixsecurity26-zhao-yizhou.pdf"
+      ]
+    },
+    {
+      "id": "ieee-sp26-luo-agentic-concolic",
+      "title": "Agentic Concolic Execution",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00003",
+        "https://dylanjwolff.com/assets/agentic.pdf"
+      ]
+    },
+    {
+      "id": "ieee-sp26-wu-agent-permissions",
+      "title": "Towards Automating Data Access Permissions in AI Agents",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00018",
+        "https://arxiv.org/abs/2511.17959",
+        "https://homes.cs.washington.edu/~franzi/pdf/wu-agentperms-sp26.pdf"
+      ]
+    },
+    {
+      "id": "ieee-sp26-kaya-web-chatbot",
+      "title": "When AI Meets the Web: Prompt Injection Risks in Third-Party AI Chatbot Plugins",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00062",
+        "https://arxiv.org/abs/2511.05797"
+      ]
+    },
+    {
+      "id": "ieee-sp26-liang-graphrag",
+      "title": "GraphRAG under Fire",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00070",
+        "https://arxiv.org/abs/2501.14050"
+      ]
+    },
+    {
+      "id": "ieee-sp26-hosseyni-audience-injection",
+      "title": "Audience Injection Attacks: A New Class of Attacks on Web-Based Authorization and Authentication Standards",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://eprint.iacr.org/2025/629"
+      ]
+    },
+    {
+      "id": "ieee-sp26-duttagupta-fast-pair",
+      "title": "One Tap to Hijack Them All: A Security Analysis of the Google Fast Pair Protocol",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00210",
+        "https://sayon.me/papers/whisperpair.pdf"
+      ]
+    },
+    {
+      "id": "ieee-sp26-androutsopoulos-deepsurf",
+      "title": "deepSURF: Detecting Memory Safety Vulnerabilities in Rust Through Fuzzing LLM-Augmented Harnesses",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00060",
+        "https://arxiv.org/abs/2506.15648"
+      ]
+    },
+    {
+      "id": "ieee-sp26-tystahl-cosseter",
+      "title": "COSSETER: GitHub Actions Permission Reduction Using Demand-Driven Static Analysis",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00067",
+        "https://enck.org/pubs/tystahl-sp26.pdf"
+      ]
+    },
+    {
+      "id": "ieee-sp26-hertogh-rain",
+      "title": "Rain: Transiently Leaking Data from Public Clouds Using Old Vulnerabilities",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00063",
+        "https://download.vusec.net/papers/rain_sp26.pdf"
+      ]
+    },
+    {
+      "id": "ieee-sp26-xu-resolver-profiler",
+      "title": "Resolve the Unresolved: Systematic Work Profiling for DNS Resolvers",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00261",
+        "https://netsec.ethz.ch/publications/papers/2026_sp_rprofiler.pdf"
+      ]
+    },
+    {
+      "id": "ieee-sp26-espiritu-leafblower",
+      "title": "Leafblower: a Leakage Attack Against TEE-Based Encrypted Databases",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00008",
+        "https://zacharyespiritu.com/papers/leafblower-sp2026.pdf"
+      ]
+    },
+    {
+      "id": "ieee-sp26-li-ip-leasing",
+      "title": "The Threat Landscape of IP Leasing in the RPKI Era",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00012",
+        "https://weitongli.com/publications/papers/li-2026-hijack.pdf"
+      ]
+    },
+    {
+      "id": "ieee-sp26-zhang-appare",
+      "title": "Fine-Grained Kernel Auditing using Augmented Syscall Reference Behavior Analysis and Virtualized Selective Tracing",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00013",
+        "https://www.chuqiz.com/papers/appare_paper.pdf"
+      ]
+    },
+    {
+      "id": "ieee-sp26-trujillo-register-hiding",
+      "title": "Defeating Transient Execution Attacks by Limiting Secret Reachability through Register Hiding and ShadowCFI",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00015",
+        "https://people.csail.mit.edu/mengjia/data/2026.SP.RegisterHiding.pdf"
+      ]
+    },
+    {
+      "id": "ieee-sp26-peng-apiecho",
+      "title": "APIEcho: Training-less Anomaly Detection via Intra-API Behavioral Comparison for Web Applications",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00016",
+        "https://xy20130630.github.io/files/apiecho.pdf"
+      ]
+    },
+    {
+      "id": "ieee-sp26-wang-smufuzz",
+      "title": "SmuFuzz: Enable Deep System Management Mode Fuzzing in Fully Featured UEFI Runtime Environment",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00011",
+        "https://raw.githubusercontent.com/wjqsec/smufuzz/main/smufuzz.pdf",
+        "https://github.com/wjqsec/smufuzz"
+      ]
+    },
+    {
+      "id": "ieee-sp26-li-webcloak",
+      "title": "WebCloak: Characterizing and Mitigating Threats from LLM-Driven Web Agents as Intelligent Scrapers",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00025",
+        "https://letterligo.netlify.app/paper/SP26_WebAgent.pdf",
+        "https://web-cloak.github.io/"
+      ]
+    },
+    {
+      "id": "ieee-sp26-de-meulemeester-battering-ram",
+      "title": "Battering RAM: Low-Cost Interposer Attacks on Confidential Computing via Dynamic Memory Aliasing",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00052",
+        "https://batteringram.eu/batteringram.pdf",
+        "https://batteringram.eu/"
+      ]
+    },
+    {
+      "id": "ieee-sp26-roh-ghost",
+      "title": "GHost in the Shell: A GPU-to-Host Memory Attack and Its Mitigation",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00047",
+        "https://leeyoochan.github.io/assets/pdf/ghost_SP_2026.pdf"
+      ]
+    },
+    {
+      "id": "ieee-sp26-graf-vmscape",
+      "title": "VMSCAPE: Exposing and Exploiting Incomplete Branch Predictor Isolation in Cloud Environments",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00046",
+        "https://comsec-files.ethz.ch/papers/vmscape_sp26.pdf",
+        "https://github.com/comsec-group/vmscape"
+      ]
+    },
+    {
+      "id": "ieee-sp26-arquint-diodon",
+      "title": "The Secrets Must Not Flow: Scaling Security Verification to Large Codebases",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00026",
+        "https://arxiv.org/abs/2507.00595"
+      ]
+    },
+    {
+      "id": "ieee-sp26-takahashi-zkfuzz",
+      "title": "zkFuzz: Foundation and Framework for Effective Fuzzing of Zero-Knowledge Circuits",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00049",
+        "https://arxiv.org/abs/2504.11961",
+        "https://github.com/Koukyosyumei/zkFuzz",
+        "https://arxiv.org/abs/2504.11961v3"
+      ]
+    },
+    {
+      "id": "ieee-sp26-zhang-ragorigin",
+      "title": "Who Taught the Lie? Responsibility Attribution for Poisoned Knowledge in Retrieval-Augmented Generation",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00053",
+        "https://arxiv.org/abs/2509.13772",
+        "https://github.com/zhangbl6618/RAG-Responsibility-Attribution"
+      ]
+    },
+    {
+      "id": "ieee-sp26-wu-enchtable",
+      "title": "EnchTable: Unified Safety Alignment Transfer in Fine-tuned Large Language Models",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00072",
+        "https://arxiv.org/abs/2511.09880",
+        "https://github.com/AntCPLab/EnchTable"
+      ]
+    },
+    {
+      "id": "ieee-sp26-wang-jailbreak-guardrails",
+      "title": "SoK: Evaluating Jailbreak Guardrails for Large Language Models",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00076",
+        "https://arxiv.org/abs/2506.10597",
+        "https://github.com/xunguangwang/SoK4JailbreakGuardrails"
+      ]
+    },
+    {
+      "id": "ieee-sp26-ersoy-dark-patterns",
+      "title": "Investigating the Impact of Dark Patterns on LLM-Based Web Agents",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00042",
+        "https://arxiv.org/abs/2510.18113"
+      ]
+    },
+    {
+      "id": "ieee-sp26-suri-trojanclimb",
+      "title": "Exploiting Leaderboards for Large-Scale Distribution of Malicious Models",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00044",
+        "https://arxiv.org/abs/2507.08983"
+      ]
+    },
+    {
+      "id": "ieee-sp26-chen-compiler-backdoor",
+      "title": "Your Compiler is Backdooring Your Model: Understanding and Exploiting Compilation Inconsistency Vulnerabilities in Deep Learning Compilers",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00097",
+        "https://arxiv.org/abs/2509.11173"
+      ]
+    },
+    {
+      "id": "ieee-sp26-ye-llm-unlearning",
+      "title": "LLM Unlearning Should Be Form-Independent",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00037",
+        "https://arxiv.org/abs/2506.07795"
+      ]
+    },
+    {
+      "id": "ieee-sp26-corrias-maya",
+      "title": "MAYA: Addressing Inconsistencies in Generative Password Guessing through a Unified Benchmark",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00081",
+        "https://arxiv.org/abs/2504.16651",
+        "https://github.com/williamcorrias/MAYA-Password-Benchmarking"
+      ]
+    },
+    {
+      "id": "ieee-sp26-li-portgpt",
+      "title": "PortGPT: Towards Automated Backporting Using Large Language Models",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00034",
+        "https://arxiv.org/abs/2510.22396"
+      ]
+    },
+    {
+      "id": "ieee-sp26-zhai-revelio",
+      "title": "Revelio: Blurred Images Can Still Disclose Your Identity",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00030",
+        "https://arxiv.org/abs/2506.12344"
+      ]
+    },
+    {
+      "id": "ieee-sp26-li-cosmic",
+      "title": "Breaking the Illusion: Automated Reasoning of GDPR Consent Violations",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00040",
+        "https://arxiv.org/abs/2512.22789"
+      ]
+    },
+    {
+      "id": "ieee-sp26-liu-generate-verify",
+      "title": "Generate-then-Verify: Reconstructing Data from Limited Published Statistics",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00038",
+        "https://arxiv.org/abs/2504.21199"
+      ]
+    },
+    {
+      "id": "ieee-sp26-wang-transient-architectural-execution",
+      "title": "Transient Architectural Execution: From Weird Gates to Weird Programs",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00066"
+      ]
+    },
+    {
+      "id": "ieee-sp26-dutly-aex-nstep",
+      "title": "AEX-NStep: Probabilistic Interrupt Counting Attacks on Intel SGX",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00035",
+        "https://arxiv.org/abs/2510.14675"
+      ]
+    },
+    {
+      "id": "ieee-sp26-reittinger-passkey-field-study",
+      "title": "No Password, No Problem? A Large-Scale Field Study of Passkey Adoption and Usage",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00022",
+        "https://www.researchgate.net/publication/399144587_No_Password_No_Problem_A_Large-Scale_Field_Study_of_Passkey_Adoption_and_Usage"
+      ]
+    },
+    {
+      "id": "ieee-sp26-he-chinese-smart-home-privacy",
+      "title": "Privacy Perspectives and Practices of Chinese Smart Home Product Teams",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00014",
+        "https://arxiv.org/abs/2506.06591"
+      ]
+    },
+    {
+      "id": "ieee-sp26-li-sator",
+      "title": "SaTor: Exploring Satellite Routing in Tor to Reduce Latency",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00068",
+        "https://arxiv.org/abs/2406.15055"
+      ]
+    },
+    {
+      "id": "ieee-sp26-pennekamp-hidden-secrets-arxiv",
+      "title": "Hidden Secrets in the arXiv: Discovering, Analyzing, and Preventing Unintentional Information Disclosure in Source Files of Scientific Preprints",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://sp2026.ieee-security.org/accepted-papers.html",
+        "https://doi.org/10.1109/SP63933.2026.00217",
+        "https://arxiv.org/abs/2604.20927"
+      ]
+    },
+    {
+      "id": "ccs25-todt-bfid",
+      "title": "BFId: Identity Inference Attacks Utilizing Beamforming Feedback Information",
+      "venues": [
+        "ACM CCS 2025"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACM CCS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3719027.3765062"
+      ]
+    },
+    {
+      "id": "ccs25-zhang-uabscan",
+      "title": "Be Aware of What You Let Pass: Demystifying URL-based Authentication Bypass Vulnerability in Java Web Applications",
+      "venues": [
+        "ACM CCS 2025"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACM CCS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3719027.3765199"
+      ]
+    },
+    {
+      "id": "ndss26-li-ace",
+      "title": "ACE: A Security Architecture for LLM-Integrated App Systems",
+      "venues": [
+        "NDSS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "NDSS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.14722/ndss.2026.230352"
+      ]
+    },
+    {
+      "id": "ndss26-sacchetti-blerp",
+      "title": "BLERP: BLE Re-Pairing Attacks and Defenses",
+      "venues": [
+        "NDSS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "NDSS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.14722/ndss.2026.240121"
+      ]
+    },
+    {
+      "id": "issta26-wei-linux-config",
+      "title": "Inferring 1-Minimal Trigger Configurations for Assessing Linux Kernel CVE Triggerability",
+      "venues": [
+        "ISSTA 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ISSTA",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3832243",
+        "https://arxiv.org/abs/2608.15225"
+      ]
+    },
+    {
+      "id": "issta26-huang-secretron",
+      "title": "Checked-In Secret Detection: Strings Are All You Need",
+      "venues": [
+        "ISSTA 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ISSTA",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3832207",
+        "https://arxiv.org/abs/2608.04523"
+      ]
+    },
+    {
+      "id": "ase26-ni-triage-nodejs",
+      "title": "Learning to Triage Vulnerability Reports from Program Analysis: An Empirical Study in Node.js",
+      "venues": [
+        "ASE 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ASE",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3832783.3837503",
+        "https://arxiv.org/abs/2510.20739"
+      ]
+    },
+    {
+      "id": "neurips25-zou-agent-red-team-competition",
+      "title": "Security Challenges in AI Agent Deployment: Insights from a Large Scale Public Competition",
+      "venues": [
+        "NeurIPS 2025 Datasets and Benchmarks"
+      ],
+      "decision": "public",
+      "ccf_venue": "NeurIPS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/73368bc7644c054b5bcc6490a8f2fb1c-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://doi.org/10.52202/085713-2676"
+      ]
+    },
+    {
+      "id": "neurips25-nie-secodeplt",
+      "title": "SECODEPLT: A Unified Benchmark for Evaluating the Security Risks and Capabilities of Code GenAI",
+      "venues": [
+        "NeurIPS 2025 Datasets and Benchmarks"
+      ],
+      "decision": "public",
+      "ccf_venue": "NeurIPS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/13d0a982aae786d473f6949b734e2720-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://doi.org/10.52202/085713-0447"
+      ]
+    },
+    {
+      "id": "neurips25-aichberger-mip-agent",
+      "title": "MIP against Agent: Malicious Image Patches Hijacking Multimodal OS Agents",
+      "venues": [
+        "NeurIPS 2025"
+      ],
+      "decision": "public",
+      "ccf_venue": "NeurIPS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.52202/085713-0625",
+        "https://arxiv.org/abs/2503.10809"
+      ]
+    },
+    {
+      "id": "ccs25-hao-syzspec",
+      "title": "SyzSpec: Specification Generation for Linux Kernel Fuzzing via Under-Constrained Symbolic Execution",
+      "venues": [
+        "CCS 2025"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACM CCS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3719027.3744811",
+        "https://www.cs.ucr.edu/~zhiyunq/pub/ccs25_syzspec.pdf"
+      ]
+    },
+    {
+      "id": "ndss26-wu-email-aliases",
+      "title": "One Email, Many Faces: A Deep Dive into Identity Confusion in Email Aliases",
+      "venues": [
+        "NDSS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "NDSS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.14722/ndss.2026.230148",
+        "https://www.ndss-symposium.org/ndss-paper/one-email-many-faces-a-deep-dive-into-identity-confusion-in-email-aliases/"
+      ]
+    },
+    {
+      "id": "ndss26-migliorelli-pcplost",
+      "title": "Cross-Cache Attacks for the Linux Kernel via PCP Massaging",
+      "venues": [
+        "NDSS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "NDSS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.14722/ndss.2026.240862",
+        "https://www.ndss-symposium.org/ndss-paper/cross-cache-attacks-for-the-linux-kernel-via-pcp-massaging/"
+      ]
+    },
+    {
+      "id": "usenix-sec26-liu-wormholes",
+      "title": "Wormholes in the File System: Understanding the Misunderstanding of Symlinks",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/liu-yongheng",
+        "https://www.usenix.org/system/files/usenixsecurity26-liu-yongheng.pdf"
+      ]
+    },
+    {
+      "id": "issta26-tegegn-illusion-success",
+      "title": "The Illusion of Success: Learning-Based Android Malware Detectors (Replicability Study)",
+      "venues": [
+        "ISSTA 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ISSTA",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3832233",
+        "https://people.ece.ubc.ca/mjulia/publications/2026_Android_Malware_Study_ISSTA.pdf"
+      ]
+    },
+    {
+      "id": "issta26-alecci-secrets-unlocked",
+      "title": "Secrets Unlocked: Evaluating LLMs for Secrets Detection in Android Apps",
+      "venues": [
+        "ISSTA 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ISSTA",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/49/Secrets-Unlocked-Evaluating-LLMs-for-Secrets-Detection-in-Android-Apps",
+        "https://jordansamhi.com/static/files/papers/secretloc.pdf"
+      ]
+    },
+    {
+      "id": "ase26-xu-defensive-capability",
+      "title": "Defensive Capability Analysis for JavaScript Libraries",
+      "venues": [
+        "ASE 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ASE",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3832783.3837491",
+        "https://cs.au.dk/~amoeller/papers/capa/paper.pdf"
+      ]
+    },
+    {
+      "id": "acl26-pham-parasite",
+      "title": "PARASITE: Conditional System Prompt Poisoning to Hijack LLMs",
+      "venues": [
+        "ACL 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACL",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.18653/v1/2026.acl-long.668",
+        "https://aclanthology.org/2026.acl-long.668/"
+      ]
+    },
+    {
+      "id": "icml26-ye-role-confusion",
+      "title": "Prompt Injection as Role Confusion",
+      "venues": [
+        "ICML 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ICML",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://proceedings.mlr.press/v306/ye26b.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ye26b/ye26b.pdf"
+      ]
+    },
+    {
+      "id": "cvpr26-chen-dualmirage",
+      "title": "DualMirage: Hunting Stealthy Multimodal LLM Agents via CAPTCHAs with Contour and Adversarial Illusions",
+      "venues": [
+        "CVPR 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "CVPR",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_DualMirage_Hunting_Stealthy_Multimodal_LLM_Agents_via_CAPTCHAs_with_Contour_CVPR_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_DualMirage_Hunting_Stealthy_Multimodal_LLM_Agents_via_CAPTCHAs_with_Contour_CVPR_2026_paper.pdf"
+      ]
+    },
+    {
+      "id": "ccs25-kim-jenga",
+      "title": "Windows Plays Jenga: Uncovering Design Weaknesses in Windows File System Security",
+      "venues": [
+        "ACM CCS 2025"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACM CCS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3719027.3765217"
+      ]
+    },
+    {
+      "id": "ndss26-kubo-action-required",
+      "title": "Action Required: The State of GitHub Actions Security in the Wild",
+      "venues": [
+        "NDSS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "NDSS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.14722/ndss.2026.240483"
+      ]
+    },
+    {
+      "id": "ndss26-xiao-modelspy",
+      "title": "Peering Inside the Black-Box: Long-Range and Scalable Model Architecture Snooping via GPU Electromagnetic Side-Channel",
+      "venues": [
+        "NDSS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "NDSS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.ndss-symposium.org/ndss-paper/peering-inside-the-black-box-long-range-and-scalable-model-architecture-snooping-via-gpu-electromagnetic-side-channel/",
+        "https://doi.org/10.14722/ndss.2026.230141"
+      ]
+    },
+    {
+      "id": "usenix-sec26-lermen-deanonymization",
+      "title": "Large-Scale Online Deanonymization with LLMs",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/lermen"
+      ]
+    },
+    {
+      "id": "fse26-simsek-pocgen",
+      "title": "PoCGen: Generating Proof-of-Concept Exploits for Vulnerable npm Packages",
+      "venues": [
+        "ACM FSE 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "FSE",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3808178",
+        "https://arxiv.org/abs/2506.04962"
+      ]
+    },
+    {
+      "id": "fse26-yuan-secure-logging",
+      "title": "Secure Logging in Practice: A Taxonomy, Benchmark, and LLM-Based Analysis",
+      "venues": [
+        "ACM FSE 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "FSE",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3797129",
+        "https://arxiv.org/abs/2604.20211"
+      ]
+    },
+    {
+      "id": "ase26-guo-npm-detectors",
+      "title": "How Effective Are NPM Malicious Package Detectors? A Large-Scale Empirical Study",
+      "venues": [
+        "ASE 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ASE",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3832783.3837427",
+        "https://arxiv.org/abs/2603.27549",
+        "https://arxiv.org/abs/2603.27549v3"
+      ]
+    },
+    {
+      "id": "neurips25-kuntz-os-harm",
+      "title": "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents",
+      "venues": [
+        "NeurIPS 2025 Datasets and Benchmarks Track"
+      ],
+      "decision": "public",
+      "ccf_venue": "NeurIPS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4009bff0cd87ba2203c8e3a2f082aaec-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://doi.org/10.52202/085713-1502"
+      ]
+    },
+    {
+      "id": "aaai26-shao-offensive-agents",
+      "title": "Towards Effective Offensive Security LLM Agents: Hyperparameter Tuning, LLM as a Judge, and a Lightweight CTF Benchmark",
+      "venues": [
+        "AAAI 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "AAAI",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/40210",
+        "https://doi.org/10.1609/aaai.v40i35.40210",
+        "https://arxiv.org/abs/2508.05674"
+      ]
+    },
+    {
+      "id": "iccv25-dong-vpr-cloak",
+      "title": "VPR-Cloak: A First Look at Privacy Cloak Against Visual Place Recognition",
+      "venues": [
+        "ICCV 2025"
+      ],
+      "decision": "public",
+      "ccf_venue": "ICCV",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Dong_VPR-Cloak_A_First_Look_at_Privacy_Cloak_Against_Visual_Place_ICCV_2025_paper.html"
+      ]
+    },
+    {
+      "id": "ieee-sp26-li-nanotag",
+      "title": "NanoTag: Systems Support for Efficient Byte-Granular Overflow Detection on ARM MTE",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1109/SP63933.2026.00231",
+        "https://arxiv.org/abs/2509.22027"
+      ]
+    },
+    {
+      "id": "ccs25-baumer-ssh-strict-kex",
+      "title": "Finding SSH Strict Key Exchange Violations by State Learning",
+      "venues": [
+        "ACM CCS 2025"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACM CCS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3719027.3765208",
+        "https://arxiv.org/abs/2509.10895"
+      ]
+    },
+    {
+      "id": "ndss26-infantino-vault-raider",
+      "title": "Vault Raider: Stealthy UI-based Attacks Against Password Managers in Desktop Environments",
+      "venues": [
+        "NDSS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "NDSS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.ndss-symposium.org/ndss-paper/vault-raider-stealthy-ui-based-attacks-against-password-managers-in-desktop-environments/",
+        "https://doi.org/10.14722/ndss.2026.231067"
+      ]
+    },
+    {
+      "id": "usenix-sec26-gao-patcher",
+      "title": "Patcher: Post-Hoc Patching of Backdoored Large Language Models",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/gao-anjun"
+      ]
+    },
+    {
+      "id": "pldi26-nguyen-analyzing-bytes",
+      "title": "Analyzing Bytes: Pre-Disassembly Static Binary Analysis",
+      "venues": [
+        "ACM PLDI 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "PLDI",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3808292",
+        "https://pldi26.sigplan.org/details/pldi-2026-papers/49/Analyzing-Bytes-Pre-Disassembly-Static-Binary-Analysis"
+      ]
+    },
+    {
+      "id": "popl26-gouni-security-reasoning",
+      "title": "Security Reasoning via Substructural Dependency Tracking",
+      "venues": [
+        "ACM POPL 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "POPL",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3776669",
+        "https://popl26.sigplan.org/details/POPL-2026-popl-research-papers/29/Security-Reasoning-via-Substructural-Dependency-Tracking"
+      ]
+    },
+    {
+      "id": "osdi26-cottone-acumen",
+      "title": "Acumen: A Platform for Encrypted and Accountable Collaborative Editing",
+      "venues": [
+        "USENIX OSDI 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "OSDI",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/osdi26/presentation/cottone"
+      ]
+    },
+    {
+      "id": "acl26-arif-conjunctive",
+      "title": "Conjunctive Prompt Attacks in Multi-Agent LLM Systems",
+      "venues": [
+        "ACL 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACL",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://aclanthology.org/2026.acl-long.1577/",
+        "https://doi.org/10.18653/v1/2026.acl-long.1577"
+      ]
+    },
+    {
+      "id": "icml26-cheng-privact",
+      "title": "PrivAct: Internalizing Contextual Privacy Preservation via Multi-Agent Preference Training",
+      "venues": [
+        "ICML 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ICML",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://proceedings.mlr.press/v306/cheng26o.html"
+      ]
+    },
+    {
+      "id": "cvpr26-ying-agentsafe",
+      "title": "AGENTSAFE: Benchmarking the Safety of Embodied Agents on Hazardous Instructions",
+      "venues": [
+        "CVPR 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "CVPR",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Ying_AGENTSAFE_Benchmarking_the_Safety_of_Embodied_Agents_on_Hazardous_Instructions_CVPR_2026_paper.html",
+        "https://arxiv.org/abs/2506.14967"
+      ]
+    },
+    {
+      "id": "ieee-sp26-lee-site-isolation",
+      "title": "Site Isolation is Dead: How Site Isolation is Broken in Agentic Browsers and Extensions",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1109/SP63933.2026.00241"
+      ]
+    },
+    {
+      "id": "ccs25-trampert-styled-steal",
+      "title": "Styled to Steal: The Overlooked Attack Surface in Email Clients",
+      "venues": [
+        "ACM CCS 2025"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACM CCS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3719027.3765189"
+      ]
+    },
+    {
+      "id": "ndss26-wang-obliinjection",
+      "title": "ObliInjection: Order-Oblivious Prompt Injection Attack to LLM Agents with Multi-source Data",
+      "venues": [
+        "NDSS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "NDSS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.ndss-symposium.org/ndss-paper/obliinjection-order-oblivious-prompt-injection-attack-to-llm-agents-with-multi-source-data/",
+        "https://doi.org/10.14722/ndss.2026.240702",
+        "https://arxiv.org/abs/2512.09321"
+      ]
+    },
+    {
+      "id": "usenix-sec26-ling-swhisper",
+      "title": "Sirens' Whisper: Inaudible Near-Ultrasonic Jailbreaks of Speech-Driven LLMs",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/ling"
+      ]
+    },
+    {
+      "id": "fse26-guo-bcs",
+      "title": "Understanding Binary Code Similarity for Real-World Vulnerability Detection: A Large-Scale Empirical Study",
+      "venues": [
+        "ACM FSE 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "FSE",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://arxiv.org/abs/2606.28870",
+        "https://conf.researchr.org/track/fse-2026/fse-2026-research-papers"
+      ]
+    },
+    {
+      "id": "oopsla26-cao-sevdf",
+      "title": "Reframing Paths as Logic: Semantic Segmentation for Vulnerability Detection",
+      "venues": [
+        "ACM OOPSLA 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "OOPSLA",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3798272",
+        "https://hdl.handle.net/10356/220233"
+      ]
+    },
+    {
+      "id": "icse26-he-taintp2x",
+      "title": "TaintP2X: Detecting Taint-Style Prompt-to-Anything Injection Vulnerabilities in LLM-Integrated Applications",
+      "venues": [
+        "ICSE 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ICSE",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3744916.3773199",
+        "https://github.com/security-pride/TaintP2X"
+      ]
+    },
+    {
+      "id": "neurips25-lee-sec-bench",
+      "title": "SEC-bench: Automated Benchmarking of LLM Agents on Real-World Software Security Tasks",
+      "venues": [
+        "NeurIPS 2025"
+      ],
+      "decision": "public",
+      "ccf_venue": "NeurIPS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.52202/085713-3878",
+        "https://arxiv.org/abs/2506.11791",
+        "https://github.com/SEC-bench/SEC-bench"
+      ]
+    },
+    {
+      "id": "aaai26-wang-mcptox",
+      "title": "MCPTox: A Benchmark for Tool Poisoning on Real-World MCP Servers",
+      "venues": [
+        "AAAI 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "AAAI",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1609/aaai.v40i42.40895",
+        "https://arxiv.org/abs/2508.14925",
+        "https://github.com/zhiqiangwang4/MCPTox-Benchmark",
+        "https://ojs.aaai.org/index.php/AAAI/article/view/40895"
+      ]
+    },
+    {
+      "id": "neurips25-evtimov-wasp",
+      "title": "WASP: Benchmarking Web Agent Security Against Prompt Injection Attacks",
+      "venues": [
+        "NeurIPS 2025"
+      ],
+      "decision": "public",
+      "ccf_venue": "NeurIPS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1c9818387f5dd0a0bc151214660f059d-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://arxiv.org/abs/2504.18575",
+        "https://github.com/facebookresearch/wasp"
+      ]
+    },
+    {
+      "id": "ndss26-syros-saga",
+      "title": "SAGA: A Security Architecture for Governing AI Agentic Systems",
+      "venues": [
+        "NDSS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "NDSS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.ndss-symposium.org/ndss-paper/saga-a-security-architecture-for-governing-ai-agentic-systems/",
+        "https://www.ndss-symposium.org/wp-content/uploads/2026-s869-paper.pdf",
+        "https://doi.org/10.14722/ndss.2026.230869"
+      ]
+    },
+    {
+      "id": "osdi26-yin-ucsan",
+      "title": "A Compilation-Based Under-Constrained Execution Engine",
+      "venues": [
+        "USENIX OSDI 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "OSDI",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/osdi26/presentation/yin",
+        "https://www.usenix.org/system/files/osdi26-yin.pdf",
+        "https://github.com/R-Fuzz/UCSan"
+      ]
+    },
+    {
+      "id": "neurips24-debenedetti-agentdojo",
+      "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+      "venues": [
+        "NeurIPS 2024"
+      ],
+      "decision": "public",
+      "ccf_venue": "NeurIPS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://doi.org/10.52202/079017-2636",
+        "https://github.com/ethz-spylab/agentdojo"
+      ]
+    },
+    {
+      "id": "ndss26-wang-anota",
+      "title": "Anota: Identifying Business Logic Vulnerabilities via Annotation-Based Sanitization",
+      "venues": [
+        "NDSS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "NDSS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.ndss-symposium.org/ndss-paper/anota-identifying-business-logic-vulnerabilities-via-annotation-based-sanitization/",
+        "https://www.ndss-symposium.org/wp-content/uploads/2026-f938-paper.pdf"
+      ]
+    },
+    {
+      "id": "osdi26-liu-osprey",
+      "title": "Osprey: Transparent and Efficient Virtual Memory for Secure Computation",
+      "venues": [
+        "USENIX OSDI 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "OSDI",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/osdi26/presentation/liu-yicheng",
+        "https://www.usenix.org/system/files/osdi26-liu-yicheng.pdf",
+        "https://github.com/mpc-systems/osprey-project"
+      ]
+    },
+    {
+      "id": "iclr25-andriushchenko-agentharm",
+      "title": "AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents",
+      "venues": [
+        "ICLR 2025"
+      ],
+      "decision": "public",
+      "ccf_venue": "ICLR",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c493d23af93118975cdbc32cbe7323f5-Abstract-Conference.html",
+        "https://huggingface.co/datasets/ai-safety-institute/AgentHarm"
+      ]
+    },
+    {
+      "id": "usenix-sec20-poeplau-symcc",
+      "title": "Symbolic execution with SymCC: Don't interpret, compile!",
+      "venues": [
+        "USENIX Security 2020"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity20/presentation/poeplau",
+        "https://www.usenix.org/system/files/sec20-poeplau.pdf"
+      ]
+    },
+    {
+      "id": "osdi26-xie-iland",
+      "title": "iLand: An Instruction-Level Dynamic Binary Instrumentation Framework for iOS",
+      "venues": [
+        "USENIX OSDI 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "OSDI",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/osdi26/presentation/xie-kaitao",
+        "https://www.usenix.org/system/files/osdi26-xie-kaitao.pdf"
+      ]
+    },
+    {
+      "id": "satml26-debenedetti-camel",
+      "title": "Defeating Prompt Injections by Design",
+      "venues": [
+        "IEEE SaTML 2026"
+      ],
+      "decision": "internal-only",
+      "reason": "non-a-venue",
+      "sources": [
+        "https://satml.org/2026/accepted-papers/",
+        "https://doi.org/10.1109/SaTML68715.2026.00040",
+        "https://arxiv.org/abs/2503.18813",
+        "https://github.com/google-research/camel-prompt-injection"
+      ]
+    },
+    {
+      "id": "sp20-aschermann-ijon",
+      "title": "IJON: Exploring Deep State Spaces via Fuzzing",
+      "venues": [
+        "IEEE S&P 2020"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://cispa.de/en/research/publications/68621-ijon-exploring-deep-state-spaces-via-fuzzing",
+        "https://nyx-fuzz.com/papers/ijon.pdf"
+      ]
+    },
+    {
+      "id": "ccs13-stefanov-path-oram",
+      "title": "Path ORAM: An Extremely Simple Oblivious RAM Protocol",
+      "venues": [
+        "ACM CCS 2013"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACM CCS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/2508859.2516660",
+        "https://www.cs.wm.edu/~smherwig/readings/papers/13-ccs-path_oram.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec18-yun-qsym",
+      "title": "QSYM: A Practical Concolic Execution Engine Tailored for Hybrid Fuzzing",
+      "venues": [
+        "USENIX Security 2018"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity18/presentation/yun",
+        "https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-yun.pdf"
+      ]
+    },
+    {
+      "id": "pldi14-arzt-flowdroid",
+      "title": "FlowDroid: Precise Context, Flow, Field, Object-sensitive and Lifecycle-aware Taint Analysis for Android Apps",
+      "venues": [
+        "ACM PLDI 2014"
+      ],
+      "decision": "public",
+      "ccf_venue": "PLDI",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://ris.uni-paderborn.de/record/5189",
+        "https://www.bodden.de/pubs/far+14flowdroid.pdf"
+      ]
+    },
+    {
+      "id": "issta16-li-droidra",
+      "title": "DroidRA: Taming Reflection to Support Whole-Program Analysis of Android Apps",
+      "venues": [
+        "ACM ISSTA 2016"
+      ],
+      "decision": "public",
+      "ccf_venue": "ISSTA",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://orbilu.uni.lu/handle/10993/27761",
+        "https://lilicoding.github.io/papers/li2016droidra.pdf",
+        "https://github.com/lilicoding/DroidRA"
+      ]
+    },
+    {
+      "id": "iclr24-liu-autodan",
+      "title": "AutoDAN: Generating Stealthy Jailbreak Prompts on Aligned Large Language Models",
+      "venues": [
+        "ICLR 2024"
+      ],
+      "decision": "public",
+      "ccf_venue": "ICLR",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://proceedings.iclr.cc/paper_files/paper/2024/hash/f83cb637e159e789f5576ff6848874de-Abstract-Conference.html",
+        "https://proceedings.iclr.cc/paper_files/paper/2024/file/f83cb637e159e789f5576ff6848874de-Paper-Conference.pdf"
+      ]
+    },
+    {
+      "id": "icml24-mazeika-harmbench",
+      "title": "HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal",
+      "venues": [
+        "ICML 2024"
+      ],
+      "decision": "public",
+      "ccf_venue": "ICML",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://proceedings.mlr.press/v235/mazeika24a.html",
+        "https://arxiv.org/abs/2402.04249",
+        "https://arxiv.org/pdf/2402.04249",
+        "https://github.com/centerforaisafety/HarmBench"
+      ]
+    },
+    {
+      "id": "sp18-chen-angora",
+      "title": "Angora: Efficient Fuzzing by Principled Search",
+      "venues": [
+        "IEEE S&P 2018"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.ieee-security.org/TC/SP2018/program.html",
+        "https://www.cs.ucdavis.edu/~hchen/paper/chen2018angora.pdf"
+      ]
+    },
+    {
+      "id": "ccs11-felt-permissions",
+      "title": "Android Permissions Demystified",
+      "venues": [
+        "ACM CCS 2011"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACM CCS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/2046707.2046779",
+        "https://www.cs.umd.edu/class/fall2022/cmsc614/papers/android-permissions-demystified.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec24-baumer-terrapin",
+      "title": "Terrapin Attack: Breaking SSH Channel Integrity By Sequence Number Manipulation",
+      "venues": [
+        "USENIX Security 2024"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity24/presentation/b%C3%A4umer",
+        "https://www.usenix.org/system/files/usenixsecurity24-baumer.pdf",
+        "https://terrapin-attack.com/"
+      ]
+    },
+    {
+      "id": "icse19-wang-superion",
+      "title": "Superion: Grammar-Aware Greybox Fuzzing",
+      "venues": [
+        "ICSE 2019"
+      ],
+      "decision": "public",
+      "ccf_venue": "ICSE",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://2019.icse-conferences.org/details/icse-2019-Technical-Papers/52/Superion-Grammar-Aware-Greybox-Fuzzing",
+        "https://chenbihuan.github.io/paper/icse19-wang-superion.pdf"
+      ]
+    },
+    {
+      "id": "icse20-hong-saver",
+      "title": "SAVER: Scalable, Precise, and Safe Memory-Error Repair",
+      "venues": [
+        "ICSE 2020"
+      ],
+      "decision": "public",
+      "ccf_venue": "ICSE",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://conf.researchr.org/details/icse-2020/icse-2020-papers/116/SAVER-Scalable-Precise-and-Safe-Memory-Error-Repair",
+        "https://prl.korea.ac.kr/papers/icse20.pdf"
+      ]
+    },
+    {
+      "id": "acl24-xu-safedecoding",
+      "title": "SafeDecoding: Defending against Jailbreak Attacks via Safety-Aware Decoding",
+      "venues": [
+        "ACL 2024"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACL",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://aclanthology.org/2024.acl-long.303/",
+        "https://aclanthology.org/2024.acl-long.303.pdf"
+      ]
+    },
+    {
+      "id": "aaai25-gong-figstep",
+      "title": "FigStep: Jailbreaking Large Vision-Language Models via Typographic Visual Prompts",
+      "venues": [
+        "AAAI 2025"
+      ],
+      "decision": "public",
+      "ccf_venue": "AAAI",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/34568",
+        "https://arxiv.org/abs/2311.05608",
+        "https://arxiv.org/pdf/2311.05608"
+      ]
+    },
+    {
+      "id": "sp19-kocher-spectre",
+      "title": "Spectre Attacks: Exploiting Speculative Execution",
+      "venues": [
+        "IEEE S&P 2019"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.ieee-security.org/TC/SP2019/program.html",
+        "https://spectreattack.com/spectre.pdf"
+      ]
+    },
+    {
+      "id": "ccs17-boehme-aflgo",
+      "title": "Directed Greybox Fuzzing",
+      "venues": [
+        "ACM CCS 2017"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACM CCS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://acmccs.github.io/papers/p2329-bohmeAemb.pdf",
+        "https://mboehme.github.io/paper/CCS17.pdf"
+      ]
+    },
+    {
+      "id": "ndss23-gross-fuzzilli",
+      "title": "FUZZILLI: Fuzzing for JavaScript JIT Compiler Vulnerabilities",
+      "venues": [
+        "NDSS 2023"
+      ],
+      "decision": "public",
+      "ccf_venue": "NDSS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.ndss-symposium.org/ndss-paper/fuzzilli-fuzzing-for-javascript-jit-compiler-vulnerabilities/",
+        "https://www.ndss-symposium.org/wp-content/uploads/2023/02/ndss2023_f290_paper.pdf"
+      ]
+    },
+    {
+      "id": "osdi10-enck-taintdroid",
+      "title": "TaintDroid: An Information-Flow Tracking System for Realtime Privacy Monitoring on Smartphones",
+      "venues": [
+        "USENIX OSDI 2010"
+      ],
+      "decision": "public",
+      "ccf_venue": "OSDI",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/osdi10/taintdroid-information-flow-tracking-system-realtime-privacy-monitoring",
+        "https://www.usenix.org/legacy/events/osdi10/tech/full_papers/Enck.pdf"
+      ]
+    },
+    {
+      "id": "popl99-myers-jflow",
+      "title": "JFlow: Practical Mostly-Static Information Flow Control",
+      "venues": [
+        "ACM POPL 1999"
+      ],
+      "decision": "public",
+      "ccf_venue": "POPL",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.cs.cornell.edu/andru/papers/popl99/popl99.pdf",
+        "https://research.cs.cornell.edu/jif/"
+      ]
+    },
+    {
+      "id": "neurips23-wei-jailbroken",
+      "title": "Jailbroken: How Does LLM Safety Training Fail?",
+      "venues": [
+        "NeurIPS 2023"
+      ],
+      "decision": "public",
+      "ccf_venue": "NeurIPS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://papers.nips.cc/paper/2023/hash/fd6613131889a4b656206c50a8bd7790-Abstract-Conference.html",
+        "https://proceedings.neurips.cc/paper_files/paper/2023/file/fd6613131889a4b656206c50a8bd7790-Paper-Conference.pdf"
+      ]
+    },
+    {
+      "id": "icml24-bailey-image-hijacks",
+      "title": "Image Hijacks: Adversarial Images can Control Generative Models at Runtime",
+      "venues": [
+        "ICML 2024"
+      ],
+      "decision": "public",
+      "ccf_venue": "ICML",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://proceedings.mlr.press/v235/bailey24a.html",
+        "https://arxiv.org/pdf/2309.00236"
+      ]
+    },
+    {
+      "id": "arxiv-2610-38438-rolefuzzer",
+      "title": "RoleFUZZER: User-Behaviour Fuzzing for Role-Specification Adherence in Large Language Models",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2610.38438v1",
+        "https://arxiv.org/pdf/2610.38438v1"
+      ]
+    },
+    {
+      "id": "arxiv-2610-36603-maven-lifecycle",
+      "title": "A Fine-Grained Empirical Study of Upstream Security Events and Downstream Mitigation in Maven",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2610.36603v1",
+        "https://arxiv.org/pdf/2610.36603v1"
+      ]
+    },
+    {
+      "id": "arxiv-2610-36612-silent-blindness",
+      "title": "Silent Blindness: Fault Vulnerability of Hardware Malware Detectors",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2610.36612v1",
+        "https://arxiv.org/pdf/2610.36612v1"
+      ]
+    },
+    {
+      "id": "arxiv-2610-41642-tadp",
+      "title": "TADP: Dual-Branch Temporally Adaptive Differential Privacy for Expression-Aware Video Anonymization",
+      "venues": [
+        "WACV 2027"
+      ],
+      "decision": "internal-only",
+      "reason": "non-a-venue",
+      "sources": [
+        "https://wacv.thecvf.com/Conferences/2027/AcceptedPapers",
+        "https://arxiv.org/abs/2610.41642v1",
+        "https://arxiv.org/pdf/2610.41642v1"
+      ]
+    },
+    {
+      "id": "arxiv-2611-09808-agent-patch-path",
+      "title": "Agents on the Patch Path: Mining AI-Associated Security Remediation in GitHub Security Advisories",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2611.09808v1",
+        "https://arxiv.org/pdf/2611.09808v1"
+      ]
+    },
+    {
+      "id": "arxiv-2611-09026-harpoon",
+      "title": "Beyond a Single Commit: Anchor-Guided Reconstruction of Multi-Commit Patches",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2611.09026v1",
+        "https://arxiv.org/pdf/2611.09026v1"
+      ]
+    },
+    {
+      "id": "arxiv-2611-10099-enmo-safety",
+      "title": "Enmo Safety: External, Non-invasive, Model-agnostic Oversight for Off-the-Shelf Language Models",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2611.10099v1",
+        "https://arxiv.org/pdf/2611.10099v1"
+      ]
+    },
+    {
+      "id": "arxiv-2611-04672-context-dimensions",
+      "title": "The Devil is in the Context: Nine Dimensions of Prompt Injection Attacks",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2611.04672v1",
+        "https://arxiv.org/pdf/2611.04672v1"
+      ]
+    },
+    {
+      "id": "ccs26-szwajcok-meme-coin-factories",
+      "title": "Meme Coin Factories: Uncovering Large-Scale Manipulations on pump.fun",
+      "venues": [
+        "ACM CCS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACM CCS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3830454.3846641",
+        "https://nebelwelt.net/files/26CCS.pdf",
+        "https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html"
+      ]
+    },
+    {
+      "id": "arxiv-2611-17012-search-anonymization",
+      "title": "Anonymous in Name Only: A Critical Review and a Reidentification Exercise on the European Commission's Anonymization Measures for Google Search Data under Article 6(11) of the DMA",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2611.17012v1",
+        "https://arxiv.org/pdf/2611.17012v1",
+        "https://arxiv.org/abs/2611.17012v2"
+      ]
+    },
+    {
+      "id": "arxiv-2610-40716-module-shadowing",
+      "title": "Characterizing LLM Agent Behaviors in Module Shadowing Environments",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2610.40716v1",
+        "https://arxiv.org/pdf/2610.40716v1"
+      ]
+    },
+    {
+      "id": "arxiv-2610-40744-clic",
+      "title": "CLIC: Closed-Loop Intent Consistency for Securing LLM-Driven Control in Open RAN",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2610.40744v1",
+        "https://arxiv.org/pdf/2610.40744v1"
+      ]
+    },
+    {
+      "id": "arxiv-2610-41307-erase",
+      "title": "Erase the Injected Region: Multimodal Prompt-Injection Defense with On-Policy Self-Distillation",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2610.41307v1",
+        "https://arxiv.org/pdf/2610.41307v1"
+      ]
+    },
+    {
+      "id": "arxiv-2610-38789-federated-selection",
+      "title": "Complexity of Differentially Private Selection via Federated APIs",
+      "venues": [
+        "NeurIPS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "NeurIPS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://arxiv.org/abs/2610.38789v1",
+        "https://arxiv.org/pdf/2610.38789v1",
+        "https://neurips.cc/Downloads/2026"
+      ]
+    },
+    {
+      "id": "arxiv-2610-38595-risk-landscape",
+      "title": "Rethinking LLM Jailbreak Evaluation: Continuous Risk Landscapes Beyond Binary Outcomes",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2610.38595v1",
+        "https://arxiv.org/pdf/2610.38595v1"
+      ]
+    },
+    {
+      "id": "arxiv-2610-38543-privacy-assessment",
+      "title": "The State of the Practice in Privacy Impact Assessments: Understanding the Professionals' Perspectives, Experiences, and Current Procedures",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2610.38543v1",
+        "https://arxiv.org/pdf/2610.38543v1"
+      ]
+    },
+    {
+      "id": "arxiv-2611-06135-sbvul",
+      "title": "SBVUL: Statement-Based Vulnerability Detection",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2611.06135v1",
+        "https://arxiv.org/pdf/2611.06135v1"
+      ]
+    },
+    {
+      "id": "arxiv-2611-08281-multimodal-sea",
+      "title": "Multimodal-SEA: Benchmarking AI Agent Security under Multimodal Social Engineering Attacks",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2611.08281v1",
+        "https://arxiv.org/pdf/2611.08281v1",
+        "https://arxiv.org/abs/2611.08281v2"
+      ]
+    },
+    {
+      "id": "arxiv-2611-08811-thought-injection",
+      "title": "I Think, Therefore I Attack: Evaluating Thought Injection Attacks on Reasoning Agents",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2611.08811v1",
+        "https://arxiv.org/pdf/2611.08811v1"
+      ]
+    },
+    {
+      "id": "arxiv-2611-08884-audience-privacy",
+      "title": "Who's Asking? Audience-Conditioned Privatization",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2611.08884v1",
+        "https://arxiv.org/pdf/2611.08884v1"
+      ]
+    },
+    {
+      "id": "arxiv-2611-11305-intent-auditing",
+      "title": "Least-Privilege Auditing of Agent Tool Calls with Intent Graphs and Reasoning-Guided Escalation",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2611.11305v1",
+        "https://arxiv.org/pdf/2611.11305v1"
+      ]
+    },
+    {
+      "id": "arxiv-2611-06629-glasswing-evidence",
+      "title": "Does Frontier AI Strengthen Cyber Defense? Evidence from Project Glasswing",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2611.06629v1",
+        "https://arxiv.org/pdf/2611.06629v1"
+      ]
+    },
+    {
+      "id": "arxiv-2611-18442-cantraj",
+      "title": "CANTraj: Recovering Vehicle Trajectories from CAN Signals in Naturalistic Driving",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2611.18442v1",
+        "https://arxiv.org/pdf/2611.18442v1"
+      ]
+    },
+    {
+      "id": "arxiv-2611-18312-magnetic-rail",
+      "title": "On the Same Track: Privacy Leaks in Electric Rail Transport via Magnetic Fields",
+      "venues": [
+        "ACM CCS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACM CCS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://arxiv.org/abs/2611.18312v1",
+        "https://arxiv.org/pdf/2611.18312v1",
+        "https://doi.org/10.1145/3830454.3846554",
+        "https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html"
+      ]
+    },
+    {
+      "id": "arxiv-2611-18293-privacypr",
+      "title": "PrivacyPR: A Dataset of Real-World Privacy Fixes for Benchmarking Privacy-Aware Code Review",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2611.18293v1",
+        "https://arxiv.org/pdf/2611.18293v1"
+      ]
+    },
+    {
+      "id": "arxiv-2611-17123-codeql-rewrites",
+      "title": "Preserve the Vulnerability, Break the Alert: Testing the Robustness of CodeQL Taint Tracking with Natural Rewrites",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2611.17123v1",
+        "https://arxiv.org/pdf/2611.17123v1"
+      ]
+    },
+    {
+      "id": "arxiv-2611-18133-linera",
+      "title": "Forget the Lineage: Forward-Secure, Lineage-Complete Cryptographic Erasure for LLM-Agent Memory",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2611.18133v1",
+        "https://arxiv.org/pdf/2611.18133v1"
+      ]
+    },
+    {
+      "id": "arxiv-2611-17115-caplite",
+      "title": "CapLite: Prompt-Injection Defense for Small Language Model Agents without Model-Written Security Artifacts",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2611.17115v1",
+        "https://arxiv.org/pdf/2611.17115v1"
+      ]
+    },
+    {
+      "id": "arxiv-2611-17520-weakest-agent",
+      "title": "Only as Safe as the Weakest Agent: A Break That Appears Only When the System Is Multi-Agent",
+      "venues": [
+        "Meta-Agents Workshop 2026"
+      ],
+      "decision": "internal-only",
+      "reason": "workshop",
+      "sources": [
+        "https://arxiv.org/abs/2611.17520v1",
+        "https://arxiv.org/pdf/2611.17520v1",
+        "https://meta-agents-workshop.github.io/"
+      ]
+    },
+    {
+      "id": "arxiv-2611-16493-rea-bench",
+      "title": "ReA-Bench: Benchmarking Responsible Agent Auditing",
+      "venues": [
+        "arXiv"
+      ],
+      "decision": "internal-only",
+      "reason": "awaiting-ccf-a-publication",
+      "sources": [
+        "https://arxiv.org/abs/2611.16493v1",
+        "https://arxiv.org/pdf/2611.16493v1",
+        "https://arxiv.org/pdf/2611.16493v2",
+        "https://huggingface.co/datasets/Alibaba-AAIG/ReA-Bench"
+      ]
+    },
+    {
+      "id": "tosem26-sajadi-ai-patches",
+      "title": "How Safe Are AI-Generated Patches? A Large-scale Study on Security Risks in LLM and Agentic Automated Program Repair on SWE-bench",
+      "venues": [
+        "TOSEM"
+      ],
+      "decision": "public",
+      "ccf_venue": "TOSEM",
+      "ccf_rank": "A",
+      "publication_type": "journal-article",
+      "sources": [
+        "https://doi.org/10.1145/3861341",
+        "https://amiralisajadi.github.io/assets/papers/Are_LLM_Patches_Secure.pdf",
+        "https://arxiv.org/abs/2507.02976"
+      ]
+    },
+    {
+      "id": "conext26-stoeger-authenticated-browsing",
+      "title": "Authenticated Browsing: Reconciling Application-Layer Flooding Defense with Data Confidentiality",
+      "venues": [
+        "CoNEXT 2026 / PACMNET"
+      ],
+      "decision": "internal-only",
+      "reason": "non-a-venue",
+      "sources": [
+        "https://doi.org/10.1145/3856957",
+        "https://netsec.ethz.ch/publications/papers/2026_conext_authenticated_browsing_fstoeger.pdf"
+      ]
+    },
+    {
+      "id": "ozchi26-nansen-age-verification",
+      "title": "From Phreaking to Sneaking: Children’s circumvention of social media age verification systems",
+      "venues": [
+        "OzCHI 2026"
+      ],
+      "decision": "internal-only",
+      "reason": "non-a-venue",
+      "sources": [
+        "https://doi.org/10.1145/3847401.3847421",
+        "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/cc14ee01-6ff4-4708-a68d-0aa29ca59723/content",
+        "https://www.ozchi.org/2026/accepted-papers"
+      ]
+    },
+    {
+      "id": "tosem26-mccormack-unsafe-rust",
+      "title": "A Mixed Methods Study on the Implications of Unsafe Rust for Interoperation, Encapsulation, and Tooling",
+      "venues": [
+        "TOSEM"
+      ],
+      "decision": "public",
+      "ccf_venue": "TOSEM",
+      "ccf_rank": "A",
+      "publication_type": "journal-article",
+      "sources": [
+        "https://doi.org/10.1145/3798277",
+        "https://arxiv.org/pdf/2404.02230v4",
+        "https://par.nsf.gov/biblio/10671280"
+      ]
+    },
+    {
+      "id": "tosem26-li-state-update",
+      "title": "Understanding Inconsistent State Update Vulnerabilities in Smart Contracts",
+      "venues": [
+        "TOSEM"
+      ],
+      "decision": "public",
+      "ccf_venue": "TOSEM",
+      "ccf_rank": "A",
+      "publication_type": "journal-article",
+      "sources": [
+        "https://doi.org/10.1145/3798052",
+        "https://arxiv.org/pdf/2508.06192v2",
+        "https://github.com/logicseek/StateStudy"
+      ]
+    },
+    {
+      "id": "ccs26-guo-tapspy",
+      "title": "TapSpy: Semantic Usage Analysis and Triangulated Risk Assessment of Session Replay in Mobile Apps",
+      "venues": [
+        "ACM CCS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACM CCS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3830454.3832570",
+        "https://chapering.github.io/pubs/ccs26jiaweia.pdf",
+        "https://github.com/SRestLabUB/TapSpy"
+      ]
+    },
+    {
+      "id": "ccs26-liu-drip",
+      "title": "DRIP: Defending Prompt Injection via Token-wise Representation Editing and Residual Fusion",
+      "venues": [
+        "ACM CCS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACM CCS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3830454.3832577",
+        "https://lindsey98.github.io/liuruofan//files/DRIP_paper.pdf",
+        "https://github.com/lindsey98/DRIP"
+      ]
+    },
+    {
+      "id": "icml26-hagag-architecture",
+      "title": "Architecture Matters for Multi-Agent Security",
+      "venues": [
+        "ICML 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ICML",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://proceedings.mlr.press/v306/hagag26a.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/hagag26a/hagag26a.pdf"
+      ]
+    },
+    {
+      "id": "icml26-hermon-secfid",
+      "title": "Security–Fidelity Tradeoffs: The Hidden Cost of Prompt Injection Defense",
+      "venues": [
+        "ICML 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ICML",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://proceedings.mlr.press/v306/hermon26a.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/hermon26a/hermon26a.pdf"
+      ]
+    },
+    {
+      "id": "osdi26-sharma-mohabi",
+      "title": "Mohabi: Disaggregating and Sandboxing the Firefox JavaScript Engine",
+      "venues": [
+        "USENIX OSDI 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "OSDI",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/osdi26/presentation/sharma",
+        "https://www.usenix.org/system/files/osdi26-sharma.pdf",
+        "https://github.com/UT-Security/jitsbx-root"
+      ]
+    },
+    {
+      "id": "tops26-schiele-attack-tree-distance",
+      "title": "Attack Tree Distance: A Practical Examination of Tree Similarity Measurement within Cybersecurity",
+      "venues": [
+        "TOPS"
+      ],
+      "decision": "internal-only",
+      "reason": "non-a-venue",
+      "sources": [
+        "https://doi.org/10.1145/3850236",
+        "https://arxiv.org/pdf/2503.02499v2"
+      ]
+    },
+    {
+      "id": "aiethics26-hafeez-safecalib",
+      "title": "SafeCalib: benchmarking security-critical refusal calibration in instruction-tuned language models",
+      "venues": [
+        "AI and Ethics"
+      ],
+      "decision": "internal-only",
+      "reason": "non-a-venue",
+      "sources": [
+        "https://doi.org/10.1007/s43681-026-01561-x",
+        "https://link.springer.com/content/pdf/10.1007/s43681-026-01561-x.pdf"
+      ]
+    },
+    {
+      "id": "ccs26-lee-tantrum",
+      "title": "Tantrum: Breaking the Heap Sandbox in JavaScript Engines via Protection Domain Fuzzing",
+      "venues": [
+        "ACM CCS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACM CCS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3830454.3832647",
+        "https://raw.githubusercontent.com/leesh3288/tantrum/main/paper/tantrum-ccs26-full.pdf"
+      ]
+    },
+    {
+      "id": "ndss26-weissteiner-dns-monitoring",
+      "title": "Continuous User Behavior Monitoring using DNS Cache Timing Attacks",
+      "venues": [
+        "NDSS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "NDSS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.ndss-symposium.org/ndss-paper/continuous-user-behavior-monitoring-using-dns-cache-timing-attacks/",
+        "https://www.ndss-symposium.org/wp-content/uploads/2026-f2287-paper.pdf"
+      ]
+    },
+    {
+      "id": "sp26-luo-oauth-linking",
+      "title": "Demystifying the (In)Security of OAuth-based Account Linking in Connector Ecosystems",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1109/SP63933.2026.00128",
+        "https://mobitec.ie.cuhk.edu.hk/connector-oauth-security/paper.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-li-nfc-forgery",
+      "title": "“Tap” Without Tapping: A Tag Discovery Forgery Attack on Android NFC",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/li-yilin",
+        "https://www.usenix.org/system/files/usenixsecurity26-li-yilin.pdf"
+      ]
+    },
+    {
+      "id": "fm26-ceragioli-mordente",
+      "title": "Differential Verification of Information Flow in SEAndroid Policies",
+      "venues": [
+        "FM 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "FM",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1007/978-3-032-26204-2_24",
+        "https://link.springer.com/content/pdf/10.1007/978-3-032-26204-2_24.pdf"
+      ]
+    },
+    {
+      "id": "osdi26-lai-janus",
+      "title": "JANUS: Cross-World, Cooperative Nested Virtualization for Secure Containers",
+      "venues": [
+        "USENIX OSDI 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "OSDI",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/osdi26/presentation/lai",
+        "https://www.usenix.org/system/files/osdi26-lai.pdf"
+      ]
+    },
+    {
+      "id": "cvpr26-lu-argus",
+      "title": "ARGUS: Defending Against Multimodal Indirect Prompt Injection via Steering Instruction-Following Behavior",
+      "venues": [
+        "CVPR 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "CVPR",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Lu_ARGUS_Defending_Against_Multimodal_Indirect_Prompt_Injection_via_Steering_Instruction-Following_CVPR_2026_paper.html",
+        "https://openaccess.thecvf.com/content/CVPR2026/papers/Lu_ARGUS_Defending_Against_Multimodal_Indirect_Prompt_Injection_via_Steering_Instruction-Following_CVPR_2026_paper.pdf"
+      ]
+    },
+    {
+      "id": "acl26-goel-privacy-collapse",
+      "title": "Privacy Collapse: Benign Fine-Tuning Can Break Contextual Privacy in Language Models",
+      "venues": [
+        "ACL 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACL",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.18653/v1/2026.acl-long.400",
+        "https://aclanthology.org/2026.acl-long.400.pdf"
+      ]
+    },
+    {
+      "id": "ndss26-zhang-bacnet",
+      "title": "BACnet or “BADnet”? On the (In)Security of Implicitly Reserved Fields in BACnet",
+      "venues": [
+        "NDSS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "NDSS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.ndss-symposium.org/ndss-paper/bacnet-or-badnet-on-the-insecurity-of-implicitly-reserved-fields-in-bacnet/",
+        "https://www.ndss-symposium.org/wp-content/uploads/2026-s794-paper.pdf"
+      ]
+    },
+    {
+      "id": "ccs26-zhou-porta",
+      "title": "PORTA: Systematic Discovery of Vulnerabilities in Identity Brokers",
+      "venues": [
+        "ACM CCS 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ACM CCS",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3830454.3846557",
+        "https://security.csl.toronto.edu/wp-content/uploads/2026/10/zhouz_ccs2026_porta.pdf"
+      ]
+    },
+    {
+      "id": "sp26-thomas-riscy",
+      "title": "RISCy Cache Coherence: Timer-Free Architectural Cache Attacks via Instruction/Data Cache Incoherence",
+      "venues": [
+        "IEEE S&P 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "IEEE S&P",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1109/SP63933.2026.00192",
+        "https://misc0110.net/files/i2sc_sp26.pdf"
+      ]
+    },
+    {
+      "id": "usenix-sec26-spyridakis-health",
+      "title": "Health Hazard, Handle with Care: Investigating the Privacy Risks of Android’s Health Connect",
+      "venues": [
+        "USENIX Security 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "USENIX Security",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://www.usenix.org/conference/usenixsecurity26/presentation/spyridakis",
+        "https://www.usenix.org/system/files/usenixsecurity26-spyridakis.pdf"
+      ]
+    },
+    {
+      "id": "pldi26-hansen-memory-safety",
+      "title": "The Downgrading Semantics of Memory Safety",
+      "venues": [
+        "ACM PLDI 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "PLDI",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3808260",
+        "https://arxiv.org/pdf/2507.11282v2"
+      ]
+    },
+    {
+      "id": "oopsla26-ziad-cufuzz",
+      "title": "Hunting CUDA Bugs at Scale with cuFuzz",
+      "venues": [
+        "ACM OOPSLA 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "OOPSLA",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3798231",
+        "https://arxiv.org/pdf/2603.12485"
+      ]
+    },
+    {
+      "id": "iclr26-chang-chatinject",
+      "title": "ChatInject: Abusing Chat Templates for Prompt Injection in LLM Agents",
+      "venues": [
+        "ICLR 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ICLR",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://iclr.cc/virtual/2026/poster/10009048",
+        "https://arxiv.org/pdf/2509.22830v3"
+      ]
+    },
+    {
+      "id": "icml26-yu-minim",
+      "title": "MINIM: Privacy-Aware Minimal View for Agents via Trusted Local Sanitization",
+      "venues": [
+        "ICML 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ICML",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://proceedings.mlr.press/v306/yu26bq.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26bq/yu26bq.pdf"
+      ]
+    },
+    {
+      "id": "issta26-bendrissou-repairfuzz",
+      "title": "Repair-Driven Greybox Fuzzing",
+      "venues": [
+        "ISSTA 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ISSTA",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://doi.org/10.1145/3832229",
+        "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/138/Repair-Driven-Greybox-Fuzzing",
+        "https://srg.doc.ic.ac.uk/files/papers/repairfuzz-issta-26.pdf"
+      ]
+    },
+    {
+      "id": "icml26-kim-causalarmor",
+      "title": "CausalArmor: Efficient Indirect Prompt Injection Guardrails via Causal Attribution",
+      "venues": [
+        "ICML 2026"
+      ],
+      "decision": "public",
+      "ccf_venue": "ICML",
+      "ccf_rank": "A",
+      "publication_type": "full-paper",
+      "sources": [
+        "https://proceedings.mlr.press/v306/kim26bj.html",
+        "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bj/kim26bj.pdf"
+      ]
+    }
+  ]
+}

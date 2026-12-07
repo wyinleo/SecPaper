@@ -10,7 +10,7 @@ class VenueSeriesTest(unittest.TestCase):
             "CCS 2025": "CCS",
             "NeurIPS 2025": "NeurIPS",
             "NeurIPS 2025 Datasets and Benchmarks": "NeurIPS",
-            "Second Workshop on Agents in the Wild: Safety, Security, and Beyond (NeurIPS 2026)": "NeurIPS",
+            "Second Workshop on Agents in the Wild: Safety, Security, and Beyond (NeurIPS 2026)": "Second Workshop on Agents in the Wild: Safety, Security, and Beyond (NeurIPS)",
             "IEEE Symposium on Security and Privacy 2026": "IEEE S&P",
             "USENIX Security 2026": "USENIX Security",
         }
@@ -40,7 +40,7 @@ class VenueSeriesTest(unittest.TestCase):
         self.assertEqual(labels["neurips25-zou-agent-red-team-competition"], "NeurIPS")
         self.assertEqual(labels["neurips25-nie-secodeplt"], "NeurIPS")
         self.assertEqual(labels["neurips25-aichberger-mip-agent"], "NeurIPS")
-        self.assertEqual(labels["arxiv-2607-18063-adaptive-adversaries"], "NeurIPS")
+        self.assertNotIn("arxiv-2607-18063-adaptive-adversaries", labels)
         self.assertEqual(labels["ccs25-hao-syzspec"], "CCS")
 
 

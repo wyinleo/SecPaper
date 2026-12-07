@@ -7,10 +7,10 @@ from test_site_assets import build
 class WeeklyFreshnessTest(unittest.TestCase):
     def test_issue_includes_supplements_with_original_dates(self):
         payload = build.build_payload()
-        for week, supplement_count in [('2026-W48', 5), ('2026-W49', 8)]:
+        for week, count, supplement_count in [('2026-W48', 8, 5), ('2026-W49', 8, 8), ('2026-W50', 10, 10)]:
             papers = [p for p in payload['papers'] if p['week'] == week]
-            self.assertEqual(len(papers), 10)
-            self.assertEqual(next(w['count'] for w in payload['weeks'] if w['id'] == week), 10)
+            self.assertEqual(len(papers), count)
+            self.assertEqual(next(w['count'] for w in payload['weeks'] if w['id'] == week), count)
             supplements = [p for p in papers if p.get('weekly_selection', {}).get('kind') == 'supplement']
             self.assertEqual(len(supplements), supplement_count)
             for paper in supplements:
@@ -30,7 +30,7 @@ class WeeklyFreshnessTest(unittest.TestCase):
                 target = paper if field == 'status' else paper['weekly_selection']
                 target[field] = value
                 with patch.object(build, 'load_index', return_value=papers):
-                    with self.assertRaisesRegex(ValueError, 'supplement'):
+                    with self.assertRaisesRegex(ValueError, 'supplement|formal CCF A'):
                         build.build_payload()
 
     def test_foundations_do_not_appear_in_week_calendar(self):

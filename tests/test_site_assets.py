@@ -57,7 +57,7 @@ class SiteAssetsTest(unittest.TestCase):
             block,
         )
         for label, group in [('安全四大', 'security'), ('软件工程', 'software'),
-                             ('人工智能', 'ai'), ('预印 / 其他', 'other')]:
+                             ('人工智能', 'ai'), ('A类期刊', 'other')]:
             self.assertIn(f'**{label}**：{counts[group]} 篇', block)
 
 

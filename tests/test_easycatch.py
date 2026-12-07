@@ -10,7 +10,8 @@ class EasycatchTest(unittest.TestCase):
         cls.entries = build.load_json(build.EASYCATCH_PATH)['papers']
 
     def test_every_paper_has_complete_lazy_explanation(self):
-        self.assertEqual(set(self.entries), {p['id'] for p in self.payload['papers']})
+        self.assertEqual(set(self.entries), {p['id'] for p in build.load_index()})
+        self.assertTrue({p['id'] for p in self.payload['papers']} <= set(self.entries))
         for paper in self.payload['papers']:
             with self.subTest(paper=paper['id']):
                 paragraphs = paper['details']['easycatch']

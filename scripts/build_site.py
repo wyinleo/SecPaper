@@ -89,8 +89,8 @@ TOP_VENUE_GROUPS = {
 }
 
 # Canonical conference-series labels used by the visitor-facing source chart.
-# Track and workshop qualifiers remain in ``venues`` for paper details and do
-# not affect the stricter accepted-paper scoring performed above.
+# Eligible full-paper track qualifiers remain in ``venues`` for paper details.
+# Workshop records remain internal and never inherit the parent conference label.
 VENUE_SERIES_PATTERNS = (
     ("USENIX Security", (r"\busenix security\b",)),
     ("IEEE S&P", (r"\bieee s&p\b", r"\bieee symposium on security and privacy\b")),
@@ -118,6 +118,8 @@ def venue_series_name(venues: list[str]) -> str:
     """Collapse tracks and aliases into one conference-series display label."""
     primary = str((venues or ["其他 / 未标注"])[0] or "其他 / 未标注").strip()
     normalized = primary.casefold()
+    if re.search(r"\b(?:workshop|findings|short paper|demo)\b", normalized):
+        return re.sub(r"\s+(?:19|20)\d{2}\b", "", primary).strip()
     for label, patterns in VENUE_SERIES_PATTERNS:
         if any(re.search(pattern, normalized) for pattern in patterns):
             return label
@@ -470,13 +472,12 @@ def format_affiliations(rows: list[dict[str, Any]]) -> str:
 
 
 def accepted_venue_group(paper: dict[str, Any]) -> str | None:
-    status = str(paper.get("status", "")).casefold()
-    if "accepted" not in status:
+    if paper.get("status") != "accepted" or paper.get("ccf_exclusion"):
         return None
-    venue_text = " ".join(paper.get("venues") or []).casefold()
-    for group_id, group in TOP_VENUE_GROUPS.items():
-        if any(signal in venue_text for signal in group["signals"]):
-            return group_id
+    catalog = load_json(ROOT / "papers" / "ccf_a_sources.json")
+    for venue in matching_ccf_venues(paper, catalog):
+        if venue['kind'] == 'conference':
+            return {'software_systems': 'software'}.get(venue.get('group'), venue.get('group'))
     return None
 
 
@@ -690,22 +691,44 @@ def build_academic_graph(
     }
 
 
+def matching_ccf_venues(paper, catalog):
+    aliases = {
+        alias.casefold(): venue
+        for venue in catalog['venues'] if venue['rank'] == 'A'
+        for alias in venue['aliases']
+    }
+    matches = []
+    for raw in paper.get('venues', []):
+        # Remove the year, but retain all track qualifiers for exact matching.
+        name = re.sub(r"\b(?:19|20)\d{2}\b\s*", "", raw.strip()).strip().casefold()
+        if name in aliases:
+            matches.append(aliases[name])
+    return matches
+
+
 def validate_ccf_selections(papers, catalog=None):
-    catalog = catalog or json.loads((ROOT / "papers" / "ccf_a_sources.json").read_text())
-    aliases = {alias.casefold(): venue for venue in catalog['venues'] for alias in venue['aliases']}
+    """Return eligible public IDs; historical records receive the same gate."""
+    catalog = catalog or load_json(ROOT / "papers" / "ccf_a_sources.json")
+    eligible_ids = set()
     for paper in papers:
-        selection = paper.get('weekly_selection', {})
-        if selection.get('week', '') < catalog['enforce_from_week']:
+        exclusion = paper.get('ccf_exclusion')
+        if exclusion is not None:
+            if not (
+                isinstance(exclusion, dict)
+                and exclusion.get('edition') == catalog['edition']
+                and exclusion.get('reason') in {
+                    'awaiting-ccf-a-publication', 'workshop', 'non-a-venue'
+                }
+                and exclusion.get('note', '').strip()
+                and exclusion.get('source', '').startswith('https://')
+                and exclusion.get('venues') == paper.get('venues')
+                and exclusion.get('status') == paper.get('status')
+            ):
+                raise ValueError(f"{paper['id']}: stale or incomplete CCF exclusion; review source/status")
             continue
         if paper.get('status') != 'accepted':
-            raise ValueError(f"{paper['id']}: new weekly reading requires formal CCF A publication")
-        matches = []
-        for raw in paper.get('venues', []):
-            # Exact aliases after stripping a trailing year; a workshop or Findings
-            # suffix must never inherit its parent conference's rank.
-            name = re.sub(r'\s+20\d{2}$', '', raw.strip()).casefold()
-            if name in aliases:
-                matches.append(aliases[name])
+            raise ValueError(f"{paper['id']}: public reading requires formal CCF A publication")
+        matches = matching_ccf_venues(paper, catalog)
         if not matches:
             raise ValueError(f"{paper['id']}: venue missing from reviewed CCF A catalog; verify rank and full-paper track")
         if paper.get('ccf_publication_type') not in {'full-paper', 'journal-article'}:
@@ -713,11 +736,13 @@ def validate_ccf_selections(papers, catalog=None):
         kind = 'conference' if paper['ccf_publication_type'] == 'full-paper' else 'journal'
         if not any(v['kind'] == kind for v in matches):
             raise ValueError(f"{paper['id']}: publication type does not match CCF venue")
+        eligible_ids.add(paper['id'])
+    return eligible_ids
 
 
 def build_payload() -> dict[str, Any]:
     papers = load_index()
-    validate_ccf_selections(papers)
+    eligible_ids = validate_ccf_selections(papers)
     cache = parse_weekly_cache()
     taxonomy = load_json(TAXONOMY_PATH)
     registry = load_json(ENTITY_REGISTRY_PATH)
@@ -773,6 +798,8 @@ def build_payload() -> dict[str, Any]:
         )
         paper["venue_series"] = venue_series_name(paper.get("venues") or [])
 
+        if paper["id"] not in eligible_ids:
+            continue
         if paper["collection"] != "foundation":
             week_counts[week] = week_counts.get(week, 0) + 1
         theme = theme_counts.setdefault(theme_id, {"id": theme_id, "label": theme_label, "count": 0})
@@ -822,9 +849,11 @@ def build_payload() -> dict[str, Any]:
                     raise ValueError(f"{paper['id']}: substantive update needs a version and concrete change")
                 if event["kind"] in {"accepted", "published"} and "accepted" not in paper.get("status", ""):
                     raise ValueError(f"{paper['id']}: formal event requires verified accepted status")
+    # Validate retained historical evidence above, then export only eligible papers.
+    papers = [paper for paper in papers if paper["id"] in eligible_ids]
     weeks = [
         {"id": week, "label": week, "count": count}
-        for week, count in sorted(week_counts.items(), reverse=True)
+        for week, count in sorted(week_counts.items(), reverse=True) if count
     ]
     themes = sorted(theme_counts.values(), key=lambda item: (-item["count"], item["label"]))
     viewpoints = load_json(VIEWPOINTS_PATH)
@@ -931,7 +960,7 @@ def readme_distribution_block(payload: dict[str, Any]) -> str:
         f'- **安全四大**：{counts["security"]} 篇',
         f'- **软件工程**：{counts["software"]} 篇',
         f'- **人工智能**：{counts["ai"]} 篇',
-        f'- **预印 / 其他**：{counts["other"]} 篇',
+        f'- **A类期刊**：{counts["other"]} 篇',
         README_DISTRIBUTION_END,
     ])
 

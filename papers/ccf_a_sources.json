@@ -1,10 +1,9 @@
 {
   "edition": "2026",
-  "enforce_from_week": "2026-W50",
-  "official_source": "https://www.ccf.org.cn/Academic_Evaluation/By_category/",
+  "official_source": "https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml",
   "directory_mirror": "https://scdm-shu.github.io/ccf/2026-CCF-Ranking.pdf",
   "directory_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
-  "scope": "项目三组会议及已核验相关A类期刊；目录新增来源需先核验后登记。",
+  "scope": "全库公开论文统一使用当前CCF A目录；历史记录同样校验。排除条目仅留内部追踪。",
   "venues": [
     {
       "id": "IEEE S&P",
@@ -130,7 +129,8 @@
       "group": "software_systems",
       "pdf_page": 27,
       "aliases": [
-        "ISSTA"
+        "ISSTA",
+        "ACM ISSTA"
       ]
     },
     {
@@ -140,7 +140,8 @@
       "group": "software_systems",
       "pdf_page": 27,
       "aliases": [
-        "OSDI"
+        "OSDI",
+        "USENIX OSDI"
       ]
     },
     {
@@ -170,8 +171,12 @@
       "group": "ai",
       "pdf_page": 57,
       "aliases": [
-        "NeurIPS"
-      ]
+        "NeurIPS",
+        "NeurIPS Datasets and Benchmarks",
+        "NeurIPS Datasets and Benchmarks Track"
+      ],
+      "track_source": "https://neurips.cc/Conferences/2025/CallForDatasetsBenchmarks",
+      "track_note": "2025 Datasets and Benchmarks发表在同一NeurIPS主会论文集中，按完整论文核验；伴随workshop排除。"
     },
     {
       "id": "ACL",

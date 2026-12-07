@@ -208,7 +208,7 @@
         kicker: "论文领域",
         summary: `${data.academic?.coverage?.scored_top_venue_papers || 0} 篇纳入顶会统计`,
         unit: "篇",
-        entries: countBy(publications, (paper) => categoryLabels[paper.venue_group] || "预印 / 其他"),
+        entries: countBy(publications, (paper) => categoryLabels[paper.venue_group] || "A类期刊"),
       };
     }
     return {
@@ -277,7 +277,7 @@
     if (state.mode === "theme") return data.themes;
     if (state.mode === "academic") {
       return [
-        { id: "all", label: "全部学科领域", count: data.academic?.coverage?.scored_top_venue_papers || 0 },
+        { id: "all", label: "全部学科领域", count: data.academic?.coverage?.indexed_papers || 0 },
         ...(data.academic?.categories || []).map((item) => ({
           ...item,
           count: (data.academic?.publications || []).filter((paper) => paper.venue_group === item.id).length,

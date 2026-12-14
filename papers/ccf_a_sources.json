@@ -296,6 +296,19 @@
         "TSC",
         "IEEE Transactions on Services Computing"
       ]
+    },
+    {
+      "id": "SIGMOD",
+      "rank": "A",
+      "kind": "conference",
+      "group": null,
+      "pdf_page": 35,
+      "aliases": [
+        "SIGMOD",
+        "ACM SIGMOD"
+      ],
+      "track_source": "https://2027.sigmodconf.hosting.acm.org/sigmod_papers.shtml",
+      "track_note": "仅核验为SIGMOD完整研究论文的PACMMOD条目可按此来源收录；2026-12-10发表的VPJoin对应2027会议。group为空，保持既有三组计分范围。"
     }
   ]
 }

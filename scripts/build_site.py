@@ -445,9 +445,19 @@ def parse_affiliations(
             )
             publication_name = record.get("publication_name") or source_author
             if paper_author_keys and normalize_person_name(publication_name) not in paper_author_keys:
-                raise ValueError(
-                    f"Affiliation author {source_author!r} does not match the paper author list"
-                )
+                # A canonical display name can resolve to another verified spelling
+                # of the same stable entity after affiliation text is normalized.
+                matched_name = next((
+                    item["publication_name"]
+                    for item in registry.get("scholars", {}).values()
+                    if record.get("id") and item.get("id") == record["id"]
+                    and normalize_person_name(item["publication_name"]) in paper_author_keys
+                ), None)
+                if not matched_name:
+                    raise ValueError(
+                        f"Affiliation author {source_author!r} does not match the paper author list"
+                    )
+                publication_name = matched_name
             authors.append({
                 "id": record.get("id") or f"scholar:{normalize_person_name(source_author)}",
                 "name": record.get("display_name") or source_author,
@@ -960,7 +970,7 @@ def readme_distribution_block(payload: dict[str, Any]) -> str:
         f'- **安全四大**：{counts["security"]} 篇',
         f'- **软件工程**：{counts["software"]} 篇',
         f'- **人工智能**：{counts["ai"]} 篇',
-        f'- **A类期刊**：{counts["other"]} 篇',
+        f'- **其他 CCF-A 来源**：{counts["other"]} 篇',
         README_DISTRIBUTION_END,
     ])
 

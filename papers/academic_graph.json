@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T10:18:10+08:00",
+  "generated_at": "2026-12-14T09:40:40+08:00",
   "coverage": {
     "basis": "SecPaper 已收录且周报中具有可解析“单位与作者”字段的论文",
     "score_definition": "年度评价分数为库内经正式接收核验的网络与信息安全、软件工程与系统、人工智能领域 CCF-A 会议论文数；当前是已核验下界，不代表单位完整产出。",
-    "indexed_papers": 197,
-    "papers_with_affiliations": 197,
-    "scored_top_venue_papers": 194
+    "indexed_papers": 207,
+    "papers_with_affiliations": 207,
+    "scored_top_venue_papers": 202
   },
   "categories": [
     {
@@ -22,6 +22,7 @@
     }
   ],
   "years": [
+    "2027",
     "2026",
     "2025",
     "2024",
@@ -73,7 +74,6 @@
         "Hanan Hibshi",
         "Hemant Gouni",
         "Ian McCormack",
-        "J. Zico Kolter",
         "Jonathan Aldrich",
         "Joshua Sunshine",
         "Limin Jia",
@@ -218,6 +218,7 @@
         "iccv25-dong-vpr-cloak",
         "ieee-sp26-peng-apiecho",
         "ndss26-wu-email-aliases",
+        "sp26-ma-camveil",
         "usenix-sec26-jia-pangolin",
         "usenix-sec26-li-aliasleap",
         "usenix-sec26-ling-swhisper",
@@ -248,32 +249,166 @@
         "Xiaoyun Wang",
         "Xibin Zhao",
         "Xuewei Feng",
+        "Yanyang Zhao",
         "Yichen Gong",
         "Yihao Peng",
         "Yijing Liu",
         "Yiming Wu",
         "Yiming Zhang",
         "Yizhou Zhao",
+        "Yu Jiang",
+        "Yuanliang Chen",
         "Yunyi Zhang",
         "Zijian Ling",
         "Zizhen Zhu",
-        "段斯斯"
+        "段斯斯",
+        "马福辰"
       ],
       "annual_scores": {
+        "2026": {
+          "security": 9,
+          "software": 0,
+          "ai": 0,
+          "total": 9
+        },
         "2025": {
           "security": 0,
           "software": 0,
           "ai": 2,
           "total": 2
-        },
-        "2026": {
-          "security": 8,
-          "software": 0,
-          "ai": 0,
-          "total": 8
         }
       },
-      "verified_score": 10
+      "verified_score": 11
+    },
+    {
+      "id": "nanyang-technological-university",
+      "name": "Nanyang Technological University",
+      "country_code": "SGP",
+      "affiliation_names": [
+        "Nanyang Technological University"
+      ],
+      "papers": [
+        "ase26-guo-npm-detectors",
+        "icml26-yu-bkdattr",
+        "icse19-wang-superion",
+        "ieee-sp26-li-webcloak",
+        "ieee-sp26-wu-enchtable",
+        "oopsla26-cao-sevdf",
+        "sigmod27-gu-vpjoin",
+        "usenix-sec26-guo-pyguard",
+        "usenix-sec26-he-attriguard",
+        "usenix-sec26-liu-malicious-skills"
+      ],
+      "scholars": [
+        "Binbin Gu",
+        "Chengyue Liu",
+        "Gelei Deng",
+        "Jiahui Wu",
+        "Junjie Wang",
+        "Kaixuan Li",
+        "Kun Wang",
+        "Lei Wei",
+        "Lixu Wang",
+        "Tianze Qiu",
+        "Vinay Sachidananda",
+        "Wei Dong",
+        "Weisong Sun",
+        "Wenbo Guo",
+        "XiaoFeng Wang",
+        "Xiaojun Jia",
+        "Xinfeng Li",
+        "Yang Liu",
+        "Yihua Hu",
+        "Yiming Li",
+        "Yiran Zhang",
+        "Yuqiang Sun",
+        "Zhenhong Zhou",
+        "Ziqiao Kong",
+        "Zong Cao"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 5,
+          "software": 2,
+          "ai": 1,
+          "total": 8
+        },
+        "2019": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 9
+    },
+    {
+      "id": "ruhr-university-bochum",
+      "name": "Ruhr University Bochum",
+      "country_code": "DEU",
+      "affiliation_names": [
+        "Ruhr University Bochum"
+      ],
+      "papers": [
+        "ccs25-baumer-ssh-strict-kex",
+        "ieee-sp26-wang-transient-architectural-execution",
+        "ndss23-gross-fuzzilli",
+        "sp20-aschermann-ijon",
+        "usenix-sec24-baumer-terrapin",
+        "usenix-sec26-bach-webrtc",
+        "usenix-sec26-erinola-quic",
+        "usenix-sec26-jannett-passkeys",
+        "usenix-sec26-merget-opossum"
+      ],
+      "scholars": [
+        "Ali Abbasi",
+        "Cornelius Aschermann",
+        "Fabian Bäumer",
+        "Jörg Schwenk",
+        "Louis Jannett",
+        "Lukas Bernhard",
+        "Lukas Knittel",
+        "Marcel Maehren",
+        "Marcus Brinkmann",
+        "Nurullah Erinola",
+        "Sergej Schumilo",
+        "Thorsten Holz",
+        "Vladislav Mladenov",
+        "Yuval Yarom"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 5,
+          "software": 0,
+          "ai": 0,
+          "total": 5
+        },
+        "2024": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        },
+        "2020": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        },
+        "2023": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        },
+        "2025": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 9
     },
     {
       "id": "cispa",
@@ -393,129 +528,6 @@
       "verified_score": 8
     },
     {
-      "id": "nanyang-technological-university",
-      "name": "Nanyang Technological University",
-      "country_code": "SGP",
-      "affiliation_names": [
-        "Nanyang Technological University"
-      ],
-      "papers": [
-        "ase26-guo-npm-detectors",
-        "icse19-wang-superion",
-        "ieee-sp26-li-webcloak",
-        "ieee-sp26-wu-enchtable",
-        "oopsla26-cao-sevdf",
-        "usenix-sec26-guo-pyguard",
-        "usenix-sec26-he-attriguard",
-        "usenix-sec26-liu-malicious-skills"
-      ],
-      "scholars": [
-        "Chengyue Liu",
-        "Gelei Deng",
-        "Jiahui Wu",
-        "Junjie Wang",
-        "Kaixuan Li",
-        "Lei Wei",
-        "Lixu Wang",
-        "Tianze Qiu",
-        "Vinay Sachidananda",
-        "Wei Dong",
-        "Weisong Sun",
-        "Wenbo Guo",
-        "XiaoFeng Wang",
-        "Xiaojun Jia",
-        "Xinfeng Li",
-        "Yang Liu",
-        "Yiming Li",
-        "Yiran Zhang",
-        "Yuqiang Sun",
-        "Ziqiao Kong",
-        "Zong Cao"
-      ],
-      "annual_scores": {
-        "2019": {
-          "security": 0,
-          "software": 1,
-          "ai": 0,
-          "total": 1
-        },
-        "2026": {
-          "security": 5,
-          "software": 2,
-          "ai": 0,
-          "total": 7
-        }
-      },
-      "verified_score": 8
-    },
-    {
-      "id": "ruhr-university-bochum",
-      "name": "Ruhr University Bochum",
-      "country_code": "DEU",
-      "affiliation_names": [
-        "Ruhr University Bochum"
-      ],
-      "papers": [
-        "ccs25-baumer-ssh-strict-kex",
-        "ieee-sp26-wang-transient-architectural-execution",
-        "ndss23-gross-fuzzilli",
-        "sp20-aschermann-ijon",
-        "usenix-sec24-baumer-terrapin",
-        "usenix-sec26-bach-webrtc",
-        "usenix-sec26-jannett-passkeys",
-        "usenix-sec26-merget-opossum"
-      ],
-      "scholars": [
-        "Ali Abbasi",
-        "Cornelius Aschermann",
-        "Fabian Bäumer",
-        "Jörg Schwenk",
-        "Louis Jannett",
-        "Lukas Bernhard",
-        "Lukas Knittel",
-        "Marcel Maehren",
-        "Marcus Brinkmann",
-        "Nurullah Erinola",
-        "Sergej Schumilo",
-        "Thorsten Holz",
-        "Vladislav Mladenov",
-        "Yuval Yarom"
-      ],
-      "annual_scores": {
-        "2024": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        },
-        "2020": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        },
-        "2023": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        },
-        "2026": {
-          "security": 4,
-          "software": 0,
-          "ai": 0,
-          "total": 4
-        },
-        "2025": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 8
-    },
-    {
       "id": "fudan-university",
       "name": "复旦大学",
       "country_code": "CHN",
@@ -585,6 +597,55 @@
       "verified_score": 8
     },
     {
+      "id": "national-university-of-singapore",
+      "name": "National University of Singapore",
+      "country_code": "SGP",
+      "affiliation_names": [
+        "National University of Singapore"
+      ],
+      "papers": [
+        "ccs17-boehme-aflgo",
+        "ccs26-liu-drip",
+        "icml26-yu-bkdattr",
+        "ieee-sp26-luo-agentic-concolic",
+        "ieee-sp26-zhang-appare",
+        "ndss26-xiao-modelspy",
+        "oopsla26-cao-sevdf"
+      ],
+      "scholars": [
+        "Abhik Roychoudhury",
+        "Chuqi Zhang",
+        "Dylan Wolff",
+        "Huan Zhao",
+        "Jin Song Dong",
+        "Manh-Dung Nguyen",
+        "Marcel Böhme",
+        "Soundarya Ramesh",
+        "Van-Thuan Pham",
+        "Yeqi Fu",
+        "Yueming Jin",
+        "Zhengxiong Luo",
+        "Zhenkai Liang",
+        "Zhiyong Huang",
+        "刘若凡"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 4,
+          "software": 1,
+          "ai": 1,
+          "total": 6
+        },
+        "2017": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 7
+    },
+    {
       "id": "shandong-university",
       "name": "山东大学",
       "country_code": "CHN",
@@ -629,53 +690,6 @@
           "security": 0,
           "software": 0,
           "ai": 1,
-          "total": 1
-        }
-      },
-      "verified_score": 6
-    },
-    {
-      "id": "national-university-of-singapore",
-      "name": "National University of Singapore",
-      "country_code": "SGP",
-      "affiliation_names": [
-        "National University of Singapore"
-      ],
-      "papers": [
-        "ccs17-boehme-aflgo",
-        "ccs26-liu-drip",
-        "ieee-sp26-luo-agentic-concolic",
-        "ieee-sp26-zhang-appare",
-        "ndss26-xiao-modelspy",
-        "oopsla26-cao-sevdf"
-      ],
-      "scholars": [
-        "Abhik Roychoudhury",
-        "Chuqi Zhang",
-        "Dylan Wolff",
-        "Huan Zhao",
-        "Jin Song Dong",
-        "Manh-Dung Nguyen",
-        "Marcel Böhme",
-        "Soundarya Ramesh",
-        "Van-Thuan Pham",
-        "Yeqi Fu",
-        "Zhengxiong Luo",
-        "Zhenkai Liang",
-        "Zhiyong Huang",
-        "刘若凡"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 4,
-          "software": 1,
-          "ai": 0,
-          "total": 5
-        },
-        "2017": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
           "total": 1
         }
       },
@@ -1020,6 +1034,43 @@
           "software": 0,
           "ai": 0,
           "total": 1
+        }
+      },
+      "verified_score": 4
+    },
+    {
+      "id": "ku-leuven",
+      "name": "KU Leuven",
+      "country_code": "BEL",
+      "affiliation_names": [
+        "COSIC, KU Leuven",
+        "DistriNet, KU Leuven",
+        "KU Leuven"
+      ],
+      "papers": [
+        "ieee-sp26-de-meulemeester-battering-ram",
+        "ieee-sp26-duttagupta-fast-pair",
+        "ndss26-zhou-airsnitch",
+        "usenix-sec26-vlummens-bridges"
+      ],
+      "scholars": [
+        "Bart Preneel",
+        "Dave Singelée",
+        "Ingrid Verbauwhede",
+        "Jesse De Meulemeester",
+        "Jo Van Bulck",
+        "Mathy Vanhoef",
+        "Nikola Antonijević",
+        "Sayon Duttagupta",
+        "Seppe Wyns",
+        "Tim Vlummens"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 4,
+          "software": 0,
+          "ai": 0,
+          "total": 4
         }
       },
       "verified_score": 4
@@ -1474,40 +1525,6 @@
       "verified_score": 3
     },
     {
-      "id": "ku-leuven",
-      "name": "KU Leuven",
-      "country_code": "BEL",
-      "affiliation_names": [
-        "COSIC, KU Leuven",
-        "DistriNet, KU Leuven"
-      ],
-      "papers": [
-        "ieee-sp26-de-meulemeester-battering-ram",
-        "ieee-sp26-duttagupta-fast-pair",
-        "usenix-sec26-vlummens-bridges"
-      ],
-      "scholars": [
-        "Bart Preneel",
-        "Dave Singelée",
-        "Ingrid Verbauwhede",
-        "Jesse De Meulemeester",
-        "Jo Van Bulck",
-        "Nikola Antonijević",
-        "Sayon Duttagupta",
-        "Seppe Wyns",
-        "Tim Vlummens"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 3,
-          "software": 0,
-          "ai": 0,
-          "total": 3
-        }
-      },
-      "verified_score": 3
-    },
-    {
       "id": "mpi-security-privacy",
       "name": "Max Planck Institute for Security and Privacy",
       "country_code": "DEU",
@@ -1631,6 +1648,38 @@
       "verified_score": 3
     },
     {
+      "id": "uc-san-diego",
+      "name": "University of California San Diego",
+      "country_code": "USA",
+      "affiliation_names": [
+        "University of California San Diego"
+      ],
+      "papers": [
+        "icml26-yu-bkdattr",
+        "osdi26-sharma-mohabi",
+        "usenix-sec26-crow-boeing-implant"
+      ],
+      "scholars": [
+        "Aaron Schulman",
+        "Biwei Huang",
+        "Deian Stefan",
+        "Hovav Shacham",
+        "Pat Pannuto",
+        "Patrick Mercier",
+        "Sam Crow",
+        "Stefan Savage"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 1,
+          "ai": 1,
+          "total": 3
+        }
+      },
+      "verified_score": 3
+    },
+    {
       "id": "uc-davis",
       "name": "University of California, Davis",
       "country_code": "USA",
@@ -1658,6 +1707,49 @@
           "software": 0,
           "ai": 0,
           "total": 1
+        },
+        "2025": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 3
+    },
+    {
+      "id": "university-california-riverside",
+      "name": "University of California, Riverside",
+      "country_code": "USA",
+      "affiliation_names": [
+        "University of California, Riverside"
+      ],
+      "papers": [
+        "ccs25-hao-syzspec",
+        "ndss26-zhou-airsnitch",
+        "osdi26-yin-ucsan"
+      ],
+      "scholars": [
+        "Chengyu Song",
+        "Haochen Zeng",
+        "Ju Chen",
+        "Juefei Pu",
+        "Mingjun Yin",
+        "Srikanth V. Krishnamurthy",
+        "Xingyu Li",
+        "Xin’an Zhou",
+        "Yu Hao",
+        "Zhaorui Li",
+        "Zhaowei Tan",
+        "Zhiyun Qian",
+        "Zhutian Liu"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 1,
+          "ai": 0,
+          "total": 2
         },
         "2025": {
           "security": 1,
@@ -2097,7 +2189,6 @@
         "Dan Hendrycks",
         "Derek Duenas",
         "Eliot Jones",
-        "J. Zico Kolter",
         "Justin Wang",
         "Maksym Andriushchenko",
         "Mateusz Dziemian",
@@ -2178,6 +2269,32 @@
         "2026": {
           "security": 2,
           "software": 0,
+          "ai": 0,
+          "total": 2
+        }
+      },
+      "verified_score": 2
+    },
+    {
+      "id": "imt-school-lucca",
+      "name": "IMT School for Advanced Studies Lucca",
+      "country_code": "ITA",
+      "affiliation_names": [
+        "IMT School for Advanced Studies Lucca"
+      ],
+      "papers": [
+        "ccs26-galletta-bpfence",
+        "fm26-ceragioli-mordente"
+      ],
+      "scholars": [
+        "Edoardo Lunati",
+        "Letterio Galletta",
+        "Lorenzo Ceragioli"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 1,
           "ai": 0,
           "total": 2
         }
@@ -2597,36 +2714,6 @@
       "verified_score": 2
     },
     {
-      "id": "uc-san-diego",
-      "name": "University of California San Diego",
-      "country_code": "USA",
-      "affiliation_names": [
-        "University of California San Diego"
-      ],
-      "papers": [
-        "osdi26-sharma-mohabi",
-        "usenix-sec26-crow-boeing-implant"
-      ],
-      "scholars": [
-        "Aaron Schulman",
-        "Deian Stefan",
-        "Hovav Shacham",
-        "Pat Pannuto",
-        "Patrick Mercier",
-        "Sam Crow",
-        "Stefan Savage"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 1,
-          "ai": 0,
-          "total": 2
-        }
-      },
-      "verified_score": 2
-    },
-    {
       "id": "university-california-irvine",
       "name": "University of California, Irvine",
       "country_code": "USA",
@@ -2688,38 +2775,34 @@
       "verified_score": 2
     },
     {
-      "id": "university-california-riverside",
-      "name": "University of California, Riverside",
-      "country_code": "USA",
+      "id": "university-of-cambridge",
+      "name": "University of Cambridge",
+      "country_code": "GBR",
       "affiliation_names": [
-        "University of California, Riverside"
+        "University of Cambridge"
       ],
       "papers": [
-        "ccs25-hao-syzspec",
-        "osdi26-yin-ucsan"
+        "acl26-hui-privacyr1",
+        "icml24-bailey-image-hijacks"
       ],
       "scholars": [
-        "Chengyu Song",
-        "Haochen Zeng",
-        "Ju Chen",
-        "Juefei Pu",
-        "Mingjun Yin",
-        "Xingyu Li",
-        "Yu Hao",
-        "Zhaorui Li",
-        "Zhiyun Qian"
+        "Euan Ong",
+        "Nigel Collier",
+        "Sanhanat Sivapiromrat",
+        "Yijiang River Dong",
+        "Zheng Hui"
       ],
       "annual_scores": {
         "2026": {
           "security": 0,
-          "software": 1,
-          "ai": 0,
+          "software": 0,
+          "ai": 1,
           "total": 1
         },
-        "2025": {
-          "security": 1,
+        "2024": {
+          "security": 0,
           "software": 0,
-          "ai": 0,
+          "ai": 1,
           "total": 1
         }
       },
@@ -3211,6 +3294,36 @@
       "verified_score": 2
     },
     {
+      "id": "ustc",
+      "name": "中国科学技术大学",
+      "country_code": "CHN",
+      "affiliation_names": [
+        "中国科学技术大学"
+      ],
+      "papers": [
+        "aaai26-wang-mcptox",
+        "icml26-yu-bkdattr"
+      ],
+      "scholars": [
+        "Haifeng Sun",
+        "Haoran Cheng",
+        "Suyuan Liu",
+        "Xiang-Yang Li",
+        "Yichao Gao",
+        "Zhiqiang Wang",
+        "余淼"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 2,
+          "total": 2
+        }
+      },
+      "verified_score": 2
+    },
+    {
       "id": "iie-cas",
       "name": "中国科学院信息工程研究所",
       "country_code": "CHN",
@@ -3421,6 +3534,32 @@
       "verified_score": 2
     },
     {
+      "id": "uestc",
+      "name": "电子科技大学",
+      "country_code": "CHN",
+      "affiliation_names": [
+        "电子科技大学"
+      ],
+      "papers": [
+        "ndss26-wang-anota",
+        "sp26-ma-camveil"
+      ],
+      "scholars": [
+        "Liwei Guo",
+        "Yuqiao Yang",
+        "陈厅"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 2,
+          "software": 0,
+          "ai": 0,
+          "total": 2
+        }
+      },
+      "verified_score": 2
+    },
+    {
       "id": "hkust",
       "name": "香港科技大學",
       "country_code": "CHN",
@@ -3464,6 +3603,36 @@
       "scholars": [
         "Seny Kamara",
         "Tomás Dougan"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
+      "id": "north-carolina-state-university",
+      "name": "North Carolina State University",
+      "country_code": "USA",
+      "affiliation_names": [
+        "North Carolina State University"
+      ],
+      "papers": [
+        "ieee-sp26-tystahl-cosseter",
+        "tosem26-yang-training-privacy"
+      ],
+      "scholars": [
+        "Alexandros Kapravelos",
+        "Bowen Xu",
+        "Greg Tystahl",
+        "Hua Yang",
+        "Jonah Ghebremichael",
+        "Sen Fang",
+        "William Enck"
       ],
       "annual_scores": {
         "2026": {
@@ -3541,6 +3710,29 @@
           "security": 0,
           "software": 1,
           "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
+      "id": "abel-ai",
+      "name": "Abel AI",
+      "country_code": "",
+      "affiliation_names": [
+        "Abel AI"
+      ],
+      "papers": [
+        "icml26-yu-bkdattr"
+      ],
+      "scholars": [
+        "Stephen Wang"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
           "total": 1
         }
       },
@@ -4289,31 +4481,6 @@
       "verified_score": 1
     },
     {
-      "id": "imt-school-lucca",
-      "name": "IMT School for Advanced Studies Lucca",
-      "country_code": "ITA",
-      "affiliation_names": [
-        "IMT School for Advanced Studies Lucca"
-      ],
-      "papers": [
-        "fm26-ceragioli-mordente"
-      ],
-      "scholars": [
-        "Edoardo Lunati",
-        "Letterio Galletta",
-        "Lorenzo Ceragioli"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 0,
-          "software": 1,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1
-    },
-    {
       "id": "ingenio-csic-upv",
       "name": "INGENIO (CSIC-UPV)",
       "country_code": "ESP",
@@ -4992,32 +5159,6 @@
       "verified_score": 1
     },
     {
-      "id": "north-carolina-state-university",
-      "name": "North Carolina State University",
-      "country_code": "USA",
-      "affiliation_names": [
-        "North Carolina State University"
-      ],
-      "papers": [
-        "ieee-sp26-tystahl-cosseter"
-      ],
-      "scholars": [
-        "Alexandros Kapravelos",
-        "Greg Tystahl",
-        "Jonah Ghebremichael",
-        "William Enck"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1
-    },
-    {
       "id": "northwestern-university",
       "name": "Northwestern University",
       "country_code": "USA",
@@ -5379,6 +5520,29 @@
       "verified_score": 1
     },
     {
+      "id": "squirrel-ai-learning",
+      "name": "Squirrel Ai Learning",
+      "country_code": "",
+      "affiliation_names": [
+        "Squirrel Ai Learning"
+      ],
+      "papers": [
+        "icml26-yu-bkdattr"
+      ],
+      "scholars": [
+        "Qingsong Wen"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
       "id": "suny-binghamton",
       "name": "State University of New York at Binghamton",
       "country_code": "USA",
@@ -5622,6 +5786,52 @@
       "verified_score": 1
     },
     {
+      "id": "united-arab-emirates-university",
+      "name": "United Arab Emirates University",
+      "country_code": "ARE",
+      "affiliation_names": [
+        "United Arab Emirates University"
+      ],
+      "papers": [
+        "icml26-yu-bkdattr"
+      ],
+      "scholars": [
+        "Moayad Aloqaily"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
+      "id": "university-college-london",
+      "name": "University College London",
+      "country_code": "GBR",
+      "affiliation_names": [
+        "University College London"
+      ],
+      "papers": [
+        "acl26-hui-privacyr1"
+      ],
+      "scholars": [
+        "Ehsan Shareghi"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
       "id": "university-of-alberta",
       "name": "University of Alberta",
       "country_code": "CAN",
@@ -5662,29 +5872,6 @@
           "security": 0,
           "software": 1,
           "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1
-    },
-    {
-      "id": "university-of-cambridge",
-      "name": "University of Cambridge",
-      "country_code": "GBR",
-      "affiliation_names": [
-        "University of Cambridge"
-      ],
-      "papers": [
-        "icml24-bailey-image-hijacks"
-      ],
-      "scholars": [
-        "Euan Ong"
-      ],
-      "annual_scores": {
-        "2024": {
-          "security": 0,
-          "software": 0,
-          "ai": 1,
           "total": 1
         }
       },
@@ -6026,6 +6213,32 @@
       "verified_score": 1
     },
     {
+      "id": "university-of-st-gallen",
+      "name": "University of St. Gallen",
+      "country_code": "CHE",
+      "affiliation_names": [
+        "University of St. Gallen"
+      ],
+      "papers": [
+        "fse26-buhler-agentbound"
+      ],
+      "scholars": [
+        "Christoph Bühler",
+        "Guido Salvaneschi",
+        "Luca Di Grazia",
+        "Matteo Biagiola"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
       "id": "university-of-texas-at-austin",
       "name": "University of Texas at Austin",
       "country_code": "USA",
@@ -6158,6 +6371,29 @@
       "scholars": [
         "He Yang Yuan",
         "Zhenhao Li"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
+      "id": "universita-della-svizzera-italiana",
+      "name": "Università della Svizzera italiana",
+      "country_code": "CHE",
+      "affiliation_names": [
+        "Università della Svizzera italiana"
+      ],
+      "papers": [
+        "fse26-buhler-agentbound"
+      ],
+      "scholars": [
+        "Matteo Biagiola"
       ],
       "annual_scores": {
         "2026": {
@@ -6412,34 +6648,6 @@
       "verified_score": 1
     },
     {
-      "id": "ustc",
-      "name": "中国科学技术大学",
-      "country_code": "CHN",
-      "affiliation_names": [
-        "中国科学技术大学"
-      ],
-      "papers": [
-        "aaai26-wang-mcptox"
-      ],
-      "scholars": [
-        "Haifeng Sun",
-        "Haoran Cheng",
-        "Suyuan Liu",
-        "Xiang-Yang Li",
-        "Yichao Gao",
-        "Zhiqiang Wang"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 0,
-          "software": 0,
-          "ai": 1,
-          "total": 1
-        }
-      },
-      "verified_score": 1
-    },
-    {
       "id": "institute-automation-cas",
       "name": "中国科学院自动化研究所",
       "country_code": "CHN",
@@ -6651,6 +6859,29 @@
           "security": 1,
           "software": 0,
           "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
+      "id": "harbin-institute-technology-shenzhen",
+      "name": "哈尔滨工业大学（深圳）",
+      "country_code": "CHN",
+      "affiliation_names": [
+        "哈尔滨工业大学（深圳）"
+      ],
+      "papers": [
+        "cvpr26-chen-adapaction"
+      ],
+      "scholars": [
+        "张民"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
           "total": 1
         }
       },
@@ -6895,6 +7126,31 @@
       "verified_score": 1
     },
     {
+      "id": "shenzhen-loop-area-institute",
+      "name": "深圳河套学院",
+      "country_code": "CHN",
+      "affiliation_names": [
+        "深圳河套学院"
+      ],
+      "papers": [
+        "cvpr26-chen-adapaction"
+      ],
+      "scholars": [
+        "吴保元",
+        "张民",
+        "李海洲"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
       "id": "jcss-tsinghua-science-city",
       "name": "清华大学网络科学与网络空间研究院—科学城（广州）数字科技集团有限公司系统安全联合研究中心",
       "country_code": "CHN",
@@ -6960,29 +7216,6 @@
           "security": 0,
           "software": 0,
           "ai": 1,
-          "total": 1
-        }
-      },
-      "verified_score": 1
-    },
-    {
-      "id": "uestc",
-      "name": "电子科技大学",
-      "country_code": "CHN",
-      "affiliation_names": [
-        "电子科技大学"
-      ],
-      "papers": [
-        "ndss26-wang-anota"
-      ],
-      "scholars": [
-        "Liwei Guo"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
           "total": 1
         }
       },
@@ -7087,6 +7320,32 @@
           "security": 0,
           "software": 1,
           "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
+      "id": "cuhk-shenzhen",
+      "name": "香港中文大学（深圳）",
+      "country_code": "CHN",
+      "affiliation_names": [
+        "香港中文大学（深圳）"
+      ],
+      "papers": [
+        "cvpr26-chen-adapaction"
+      ],
+      "scholars": [
+        "Mingda Zhang",
+        "吴保元",
+        "李海洲",
+        "陈柏成"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
           "total": 1
         }
       },
@@ -7216,9 +7475,87 @@
       ],
       "annual_scores": {},
       "verified_score": 0
+    },
+    {
+      "id": "william-mary",
+      "name": "William & Mary",
+      "country_code": "USA",
+      "affiliation_names": [
+        "William & Mary"
+      ],
+      "papers": [
+        "tosem26-yang-training-privacy"
+      ],
+      "scholars": [
+        "Alejandro Velasco",
+        "Denys Poshyvanyk"
+      ],
+      "annual_scores": {},
+      "verified_score": 0
     }
   ],
   "scholars": [
+    {
+      "id": "joerg-schwenk",
+      "name": "Jörg Schwenk",
+      "publication_name": "Jörg Schwenk",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/conference/usenixsecurity26/presentation/erinola",
+      "institutions": [
+        "Ruhr University Bochum"
+      ],
+      "papers": [
+        "ccs25-baumer-ssh-strict-kex",
+        "usenix-sec24-baumer-terrapin",
+        "usenix-sec26-erinola-quic",
+        "usenix-sec26-jannett-passkeys",
+        "usenix-sec26-merget-opossum"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 3,
+          "software": 0,
+          "ai": 0,
+          "total": 3
+        },
+        "2024": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        },
+        "2025": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 5,
+      "recent_papers": [
+        {
+          "id": "usenix-sec26-erinola-quic",
+          "title": "Breaking the Boundaries: Analyzing QUIC Frame-Packet Interactions With QUIC-Attacker",
+          "year": 2026,
+          "venue": "USENIX Security 2026",
+          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/erinola"
+        },
+        {
+          "id": "usenix-sec24-baumer-terrapin",
+          "title": "Terrapin Attack: Breaking SSH Channel Integrity By Sequence Number Manipulation",
+          "year": 2024,
+          "venue": "USENIX Security 2024",
+          "url": "https://www.usenix.org/conference/usenixsecurity24/presentation/b%C3%A4umer"
+        },
+        {
+          "id": "usenix-sec26-jannett-passkeys",
+          "title": "The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web",
+          "year": 2026,
+          "venue": "USENIX Security 2026",
+          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/jannett"
+        }
+      ]
+    },
     {
       "id": "yuan-zhang-fudan",
       "name": "张源",
@@ -7383,32 +7720,32 @@
       ]
     },
     {
-      "id": "jorg-schwenk",
-      "name": "Jörg Schwenk",
-      "publication_name": "Jörg Schwenk",
+      "id": "marcus-brinkmann-rub",
+      "name": "Marcus Brinkmann",
+      "publication_name": "Marcus Brinkmann",
       "homepage": "",
-      "profile_source": "https://www.usenix.org/conference/usenixsecurity24/presentation/b%C3%A4umer",
+      "profile_source": "https://www.usenix.org/conference/usenixsecurity26/presentation/merget",
       "institutions": [
         "Ruhr University Bochum"
       ],
       "papers": [
         "ccs25-baumer-ssh-strict-kex",
         "usenix-sec24-baumer-terrapin",
-        "usenix-sec26-jannett-passkeys",
+        "usenix-sec26-erinola-quic",
         "usenix-sec26-merget-opossum"
       ],
       "annual_scores": {
-        "2024": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        },
         "2026": {
           "security": 2,
           "software": 0,
           "ai": 0,
           "total": 2
+        },
+        "2024": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
         },
         "2025": {
           "security": 1,
@@ -7420,18 +7757,18 @@
       "verified_score": 4,
       "recent_papers": [
         {
+          "id": "usenix-sec26-erinola-quic",
+          "title": "Breaking the Boundaries: Analyzing QUIC Frame-Packet Interactions With QUIC-Attacker",
+          "year": 2026,
+          "venue": "USENIX Security 2026",
+          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/erinola"
+        },
+        {
           "id": "usenix-sec24-baumer-terrapin",
           "title": "Terrapin Attack: Breaking SSH Channel Integrity By Sequence Number Manipulation",
           "year": 2024,
           "venue": "USENIX Security 2024",
           "url": "https://www.usenix.org/conference/usenixsecurity24/presentation/b%C3%A4umer"
-        },
-        {
-          "id": "usenix-sec26-jannett-passkeys",
-          "title": "The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web",
-          "year": 2026,
-          "venue": "USENIX Security 2026",
-          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/jannett"
         },
         {
           "id": "usenix-sec26-merget-opossum",
@@ -8142,9 +8479,9 @@
       ]
     },
     {
-      "id": "marcus-brinkmann-rub",
-      "name": "Marcus Brinkmann",
-      "publication_name": "Marcus Brinkmann",
+      "id": "marcel-maehren-rub",
+      "name": "Marcel Maehren",
+      "publication_name": "Marcel Maehren",
       "homepage": "",
       "profile_source": "https://www.usenix.org/conference/usenixsecurity26/presentation/merget",
       "institutions": [
@@ -8152,21 +8489,15 @@
       ],
       "papers": [
         "ccs25-baumer-ssh-strict-kex",
-        "usenix-sec24-baumer-terrapin",
+        "usenix-sec26-erinola-quic",
         "usenix-sec26-merget-opossum"
       ],
       "annual_scores": {
-        "2024": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        },
         "2026": {
-          "security": 1,
+          "security": 2,
           "software": 0,
           "ai": 0,
-          "total": 1
+          "total": 2
         },
         "2025": {
           "security": 1,
@@ -8178,11 +8509,11 @@
       "verified_score": 3,
       "recent_papers": [
         {
-          "id": "usenix-sec24-baumer-terrapin",
-          "title": "Terrapin Attack: Breaking SSH Channel Integrity By Sequence Number Manipulation",
-          "year": 2024,
-          "venue": "USENIX Security 2024",
-          "url": "https://www.usenix.org/conference/usenixsecurity24/presentation/b%C3%A4umer"
+          "id": "usenix-sec26-erinola-quic",
+          "title": "Breaking the Boundaries: Analyzing QUIC Frame-Packet Interactions With QUIC-Attacker",
+          "year": 2026,
+          "venue": "USENIX Security 2026",
+          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/erinola"
         },
         {
           "id": "usenix-sec26-merget-opossum",
@@ -8400,8 +8731,8 @@
       "id": "j-zico-kolter-cmu",
       "name": "Zico Kolter",
       "publication_name": "Zico Kolter",
-      "homepage": "",
-      "profile_source": "https://doi.org/10.52202/085713-1502",
+      "homepage": "https://zicokolter.com/",
+      "profile_source": "https://zicokolter.com/",
       "institutions": [
         "Carnegie Mellon University",
         "Gray Swan AI"
@@ -9843,6 +10174,51 @@
       ]
     },
     {
+      "id": "juefei-pu-ucr",
+      "name": "Juefei Pu",
+      "publication_name": "Juefei Pu",
+      "homepage": "",
+      "profile_source": "https://doi.org/10.1145/3719027.3744811",
+      "institutions": [
+        "University of California, Riverside"
+      ],
+      "papers": [
+        "ccs25-hao-syzspec",
+        "ndss26-zhou-airsnitch"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        },
+        "2025": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 2,
+      "recent_papers": [
+        {
+          "id": "ndss26-zhou-airsnitch",
+          "title": "AirSnitch: Demystifying and Breaking Client Isolation in Wi-Fi Networks",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/airsnitch-demystifying-and-breaking-client-isolation-in-wi-fi-networks/"
+        },
+        {
+          "id": "ccs25-hao-syzspec",
+          "title": "SyzSpec: Specification Generation for Linux Kernel Fuzzing via Under-Constrained Symbolic Execution",
+          "year": 2025,
+          "venue": "CCS 2025",
+          "url": "https://doi.org/10.1145/3719027.3744811"
+        }
+      ]
+    },
+    {
       "id": "junfeng-yang-columbia",
       "name": "Junfeng Yang",
       "publication_name": "Junfeng Yang",
@@ -9878,6 +10254,45 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
+      "id": "letterio-galletta",
+      "name": "Letterio Galletta",
+      "publication_name": "Letterio Galletta",
+      "homepage": "",
+      "profile_source": "https://link.springer.com/content/pdf/10.1007/978-3-032-26204-2_24.pdf",
+      "institutions": [
+        "IMT School for Advanced Studies Lucca"
+      ],
+      "papers": [
+        "ccs26-galletta-bpfence",
+        "fm26-ceragioli-mordente"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 1,
+          "ai": 0,
+          "total": 2
+        }
+      },
+      "verified_score": 2,
+      "recent_papers": [
+        {
+          "id": "ccs26-galletta-bpfence",
+          "title": "Enforcement of In-Kernel Stateful Security Policies via eBPF",
+          "year": 2026,
+          "venue": "ACM CCS 2026",
+          "url": "https://doi.org/10.1145/3830454.3846689"
+        },
+        {
+          "id": "fm26-ceragioli-mordente",
+          "title": "Differential Verification of Information Flow in SEAndroid Policies",
+          "year": 2026,
+          "venue": "FM 2026",
+          "url": "https://doi.org/10.1007/978-3-032-26204-2_24"
         }
       ]
     },
@@ -9996,51 +10411,6 @@
           "year": 2025,
           "venue": "NeurIPS 2025 Datasets and Benchmarks Track",
           "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4009bff0cd87ba2203c8e3a2f082aaec-Abstract-Datasets_and_Benchmarks_Track.html"
-        }
-      ]
-    },
-    {
-      "id": "marcel-maehren-rub",
-      "name": "Marcel Maehren",
-      "publication_name": "Marcel Maehren",
-      "homepage": "",
-      "profile_source": "https://www.usenix.org/conference/usenixsecurity26/presentation/merget",
-      "institutions": [
-        "Ruhr University Bochum"
-      ],
-      "papers": [
-        "ccs25-baumer-ssh-strict-kex",
-        "usenix-sec26-merget-opossum"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        },
-        "2025": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 2,
-      "recent_papers": [
-        {
-          "id": "usenix-sec26-merget-opossum",
-          "title": "Opossum Attack: Application Layer Desynchronization using Opportunistic TLS",
-          "year": 2026,
-          "venue": "USENIX Security 2026",
-          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/merget"
-        },
-        {
-          "id": "ccs25-baumer-ssh-strict-kex",
-          "title": "Finding SSH Strict Key Exchange Violations by State Learning",
-          "year": 2025,
-          "venue": "ACM CCS 2025",
-          "url": "https://doi.org/10.1145/3719027.3765208"
         }
       ]
     },
@@ -10529,6 +10899,45 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
+      "id": "nurullah-erinola-rub",
+      "name": "Nurullah Erinola",
+      "publication_name": "Nurullah Erinola",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/conference/usenixsecurity26/presentation/merget",
+      "institutions": [
+        "Ruhr University Bochum"
+      ],
+      "papers": [
+        "usenix-sec26-erinola-quic",
+        "usenix-sec26-merget-opossum"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 2,
+          "software": 0,
+          "ai": 0,
+          "total": 2
+        }
+      },
+      "verified_score": 2,
+      "recent_papers": [
+        {
+          "id": "usenix-sec26-erinola-quic",
+          "title": "Breaking the Boundaries: Analyzing QUIC Frame-Packet Interactions With QUIC-Attacker",
+          "year": 2026,
+          "venue": "USENIX Security 2026",
+          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/erinola"
+        },
+        {
+          "id": "usenix-sec26-merget-opossum",
+          "title": "Opossum Attack: Application Layer Desynchronization using Opportunistic TLS",
+          "year": 2026,
+          "venue": "USENIX Security 2026",
+          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/merget"
         }
       ]
     },
@@ -11352,6 +11761,51 @@
       ]
     },
     {
+      "id": "zhiyun-qian-ucr",
+      "name": "Zhiyun Qian",
+      "publication_name": "Zhiyun Qian",
+      "homepage": "https://www.cs.ucr.edu/~zhiyunq/",
+      "profile_source": "https://www.cs.ucr.edu/~zhiyunq/",
+      "institutions": [
+        "University of California, Riverside"
+      ],
+      "papers": [
+        "ccs25-hao-syzspec",
+        "ndss26-zhou-airsnitch"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        },
+        "2025": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 2,
+      "recent_papers": [
+        {
+          "id": "ndss26-zhou-airsnitch",
+          "title": "AirSnitch: Demystifying and Breaking Client Isolation in Wi-Fi Networks",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/airsnitch-demystifying-and-breaking-client-isolation-in-wi-fi-networks/"
+        },
+        {
+          "id": "ccs25-hao-syzspec",
+          "title": "SyzSpec: Specification Generation for Linux Kernel Fuzzing via Under-Constrained Symbolic Execution",
+          "year": 2025,
+          "venue": "CCS 2025",
+          "url": "https://doi.org/10.1145/3719027.3744811"
+        }
+      ]
+    },
+    {
       "id": "zhuqing-liu-unt",
       "name": "Zhuqing Liu",
       "publication_name": "Zhuqing Liu",
@@ -11549,6 +12003,45 @@
           "year": 2026,
           "venue": "ACM POPL 2026",
           "url": "https://doi.org/10.1145/3776669"
+        }
+      ]
+    },
+    {
+      "id": "wei-dong-ntu",
+      "name": "Wei Dong",
+      "publication_name": "Wei Dong",
+      "homepage": "",
+      "profile_source": "https://web-cloak.github.io/",
+      "institutions": [
+        "Nanyang Technological University"
+      ],
+      "papers": [
+        "ieee-sp26-li-webcloak",
+        "sigmod27-gu-vpjoin"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sigmod27-gu-vpjoin",
+          "title": "VPJoin: Verifiable and Privacy-Preserving Multi-Way Join Verification via Zero-Knowledge Proofs",
+          "year": 2027,
+          "venue": "SIGMOD 2027",
+          "url": "https://doi.org/10.1145/3856381"
+        },
+        {
+          "id": "ieee-sp26-li-webcloak",
+          "title": "WebCloak: Characterizing and Mitigating Threats from LLM-Driven Web Agents as Intelligent Scrapers",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://sp2026.ieee-security.org/accepted-papers.html"
         }
       ]
     },
@@ -13449,6 +13942,37 @@
       ]
     },
     {
+      "id": "biwei-huang",
+      "name": "Biwei Huang",
+      "publication_name": "Biwei Huang",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26bw/yu26bw.pdf",
+      "institutions": [
+        "University of California San Diego"
+      ],
+      "papers": [
+        "icml26-yu-bkdattr"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "title": "Uncovering Hidden Triggers: Backdoor Attribution in Language Models",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/yu26bw.html"
+        }
+      ]
+    },
+    {
       "id": "bofei-chen-fudan",
       "name": "Bofei Chen",
       "publication_name": "Bofei Chen",
@@ -14317,6 +14841,37 @@
           "year": 2026,
           "venue": "USENIX Security 2026",
           "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/klix"
+        }
+      ]
+    },
+    {
+      "id": "christoph-buhler",
+      "name": "Christoph Bühler",
+      "publication_name": "Christoph Bühler",
+      "homepage": "",
+      "profile_source": "https://me.cbue.ch/assets/papers/agentbound-fse-2026.pdf",
+      "institutions": [
+        "University of St. Gallen"
+      ],
+      "papers": [
+        "fse26-buhler-agentbound"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "fse26-buhler-agentbound",
+          "title": "AgentBound: Securing Execution Boundaries of AI Agents",
+          "year": 2026,
+          "venue": "ACM FSE 2026",
+          "url": "https://doi.org/10.1145/3808103"
         }
       ]
     },
@@ -15817,6 +16372,37 @@
       ]
     },
     {
+      "id": "ehsan-shareghi",
+      "name": "Ehsan Shareghi",
+      "publication_name": "Ehsan Shareghi",
+      "homepage": "",
+      "profile_source": "https://aclanthology.org/2026.acl-long.2130.pdf",
+      "institutions": [
+        "University College London"
+      ],
+      "papers": [
+        "acl26-hui-privacyr1"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "acl26-hui-privacyr1",
+          "title": "Privacy-R1: Privacy-Aware Multi-LLM Agent Collaboration via Reinforcement Learning",
+          "year": 2026,
+          "venue": "ACL 2026",
+          "url": "https://aclanthology.org/2026.acl-long.2130/"
+        }
+      ]
+    },
+    {
       "id": "eileen-xiao-cmu",
       "name": "Eileen Xiao",
       "publication_name": "Eileen Xiao",
@@ -17241,6 +17827,37 @@
           "year": 2026,
           "venue": "AAAI 2026",
           "url": "https://doi.org/10.1609/aaai.v40i42.40895"
+        }
+      ]
+    },
+    {
+      "id": "guido-salvaneschi",
+      "name": "Guido Salvaneschi",
+      "publication_name": "Guido Salvaneschi",
+      "homepage": "",
+      "profile_source": "https://me.cbue.ch/assets/papers/agentbound-fse-2026.pdf",
+      "institutions": [
+        "University of St. Gallen"
+      ],
+      "papers": [
+        "fse26-buhler-agentbound"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "fse26-buhler-agentbound",
+          "title": "AgentBound: Securing Execution Boundaries of AI Agents",
+          "year": 2026,
+          "venue": "ACM FSE 2026",
+          "url": "https://doi.org/10.1145/3808103"
         }
       ]
     },
@@ -21252,37 +21869,6 @@
       ]
     },
     {
-      "id": "juefei-pu-ucr",
-      "name": "Juefei Pu",
-      "publication_name": "Juefei Pu",
-      "homepage": "",
-      "profile_source": "https://doi.org/10.1145/3719027.3744811",
-      "institutions": [
-        "University of California, Riverside"
-      ],
-      "papers": [
-        "ccs25-hao-syzspec"
-      ],
-      "annual_scores": {
-        "2025": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1,
-      "recent_papers": [
-        {
-          "id": "ccs25-hao-syzspec",
-          "title": "SyzSpec: Specification Generation for Linux Kernel Fuzzing via Under-Constrained Symbolic Execution",
-          "year": 2025,
-          "venue": "CCS 2025",
-          "url": "https://doi.org/10.1145/3719027.3744811"
-        }
-      ]
-    },
-    {
       "id": "juhee-kim-ucb-snu",
       "name": "Juhee Kim",
       "publication_name": "Juhee Kim",
@@ -22527,6 +23113,37 @@
       ]
     },
     {
+      "id": "kun-wang-ntu",
+      "name": "Kun Wang",
+      "publication_name": "Kun Wang",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26bw/yu26bw.pdf",
+      "institutions": [
+        "Nanyang Technological University"
+      ],
+      "papers": [
+        "icml26-yu-bkdattr"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "title": "Uncovering Hidden Triggers: Backdoor Attribution in Language Models",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/yu26bw.html"
+        }
+      ]
+    },
+    {
       "id": "kunal-talwar",
       "name": "Kunal Talwar",
       "publication_name": "Kunal Talwar",
@@ -22926,37 +23543,6 @@
           "year": 2025,
           "venue": "USENIX Security 2025",
           "url": "https://www.usenix.org/system/files/usenixsecurity25-liu-fengyu.pdf"
-        }
-      ]
-    },
-    {
-      "id": "letterio-galletta",
-      "name": "Letterio Galletta",
-      "publication_name": "Letterio Galletta",
-      "homepage": "",
-      "profile_source": "https://link.springer.com/content/pdf/10.1007/978-3-032-26204-2_24.pdf",
-      "institutions": [
-        "IMT School for Advanced Studies Lucca"
-      ],
-      "papers": [
-        "fm26-ceragioli-mordente"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 0,
-          "software": 1,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1,
-      "recent_papers": [
-        {
-          "id": "fm26-ceragioli-mordente",
-          "title": "Differential Verification of Information Flow in SEAndroid Policies",
-          "year": 2026,
-          "venue": "FM 2026",
-          "url": "https://doi.org/10.1007/978-3-032-26204-2_24"
         }
       ]
     },
@@ -23454,6 +24040,37 @@
           "year": 2024,
           "venue": "NeurIPS 2024",
           "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html"
+        }
+      ]
+    },
+    {
+      "id": "luca-di-grazia",
+      "name": "Luca Di Grazia",
+      "publication_name": "Luca Di Grazia",
+      "homepage": "",
+      "profile_source": "https://me.cbue.ch/assets/papers/agentbound-fse-2026.pdf",
+      "institutions": [
+        "University of St. Gallen"
+      ],
+      "papers": [
+        "fse26-buhler-agentbound"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "fse26-buhler-agentbound",
+          "title": "AgentBound: Securing Execution Boundaries of AI Agents",
+          "year": 2026,
+          "venue": "ACM FSE 2026",
+          "url": "https://doi.org/10.1145/3808103"
         }
       ]
     },
@@ -24081,6 +24698,37 @@
       ]
     },
     {
+      "id": "mathy-vanhoef",
+      "name": "Mathy Vanhoef",
+      "publication_name": "Mathy Vanhoef",
+      "homepage": "",
+      "profile_source": "https://www.ndss-symposium.org/wp-content/uploads/2026-f1282-paper.pdf",
+      "institutions": [
+        "KU Leuven"
+      ],
+      "papers": [
+        "ndss26-zhou-airsnitch"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ndss26-zhou-airsnitch",
+          "title": "AirSnitch: Demystifying and Breaking Client Isolation in Wi-Fi Networks",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/airsnitch-demystifying-and-breaking-client-isolation-in-wi-fi-networks/"
+        }
+      ]
+    },
+    {
       "id": "mathe-hertogh-vu",
       "name": "Mathé Hertogh",
       "publication_name": "Mathé Hertogh",
@@ -24108,6 +24756,38 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
+      "id": "matteo-biagiola",
+      "name": "Matteo Biagiola",
+      "publication_name": "Matteo Biagiola",
+      "homepage": "",
+      "profile_source": "https://me.cbue.ch/assets/papers/agentbound-fse-2026.pdf",
+      "institutions": [
+        "University of St. Gallen",
+        "Università della Svizzera italiana"
+      ],
+      "papers": [
+        "fse26-buhler-agentbound"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "fse26-buhler-agentbound",
+          "title": "AgentBound: Securing Execution Boundaries of AI Agents",
+          "year": 2026,
+          "venue": "ACM FSE 2026",
+          "url": "https://doi.org/10.1145/3808103"
         }
       ]
     },
@@ -24921,6 +25601,37 @@
       ]
     },
     {
+      "id": "mingda-zhang",
+      "name": "Mingda Zhang",
+      "publication_name": "Mingda Zhang",
+      "homepage": "",
+      "profile_source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_AdapAction_Adaptive_Target_Action_Backdoor_Attack_against_GUI_Agents_CVPR_2026_paper.pdf",
+      "institutions": [
+        "香港中文大学（深圳）"
+      ],
+      "papers": [
+        "cvpr26-chen-adapaction"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-chen-adapaction",
+          "title": "AdapAction: Adaptive Target Action Backdoor Attack against GUI Agents",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_AdapAction_Adaptive_Target_Action_Backdoor_Attack_against_GUI_Agents_CVPR_2026_paper.html"
+        }
+      ]
+    },
+    {
       "id": "minghao-shao-nyu",
       "name": "Minghao Shao",
       "publication_name": "Minghao Shao",
@@ -25198,6 +25909,37 @@
           "year": 2026,
           "venue": "NDSS 2026",
           "url": "https://doi.org/10.14722/ndss.2026.240483"
+        }
+      ]
+    },
+    {
+      "id": "moayad-aloqaily",
+      "name": "Moayad Aloqaily",
+      "publication_name": "Moayad Aloqaily",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26bw/yu26bw.pdf",
+      "institutions": [
+        "United Arab Emirates University"
+      ],
+      "papers": [
+        "icml26-yu-bkdattr"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "title": "Uncovering Hidden Triggers: Backdoor Attribution in Language Models",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/yu26bw.html"
         }
       ]
     },
@@ -25918,6 +26660,37 @@
       ]
     },
     {
+      "id": "nigel-collier",
+      "name": "Nigel Collier",
+      "publication_name": "Nigel Collier",
+      "homepage": "",
+      "profile_source": "https://aclanthology.org/2026.acl-long.2130.pdf",
+      "institutions": [
+        "University of Cambridge"
+      ],
+      "papers": [
+        "acl26-hui-privacyr1"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "acl26-hui-privacyr1",
+          "title": "Privacy-R1: Privacy-Aware Multi-LLM Agent Collaboration via Reinforcement Learning",
+          "year": 2026,
+          "venue": "ACL 2026",
+          "url": "https://aclanthology.org/2026.acl-long.2130/"
+        }
+      ]
+    },
+    {
       "id": "nika-haghtalab",
       "name": "Nika Haghtalab",
       "publication_name": "Nika Haghtalab",
@@ -26131,37 +26904,6 @@
           "year": 2026,
           "venue": "ASE 2026",
           "url": "https://doi.org/10.1145/3832783.3837503"
-        }
-      ]
-    },
-    {
-      "id": "nurullah-erinola-rub",
-      "name": "Nurullah Erinola",
-      "publication_name": "Nurullah Erinola",
-      "homepage": "",
-      "profile_source": "https://www.usenix.org/conference/usenixsecurity26/presentation/merget",
-      "institutions": [
-        "Ruhr University Bochum"
-      ],
-      "papers": [
-        "usenix-sec26-merget-opossum"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1,
-      "recent_papers": [
-        {
-          "id": "usenix-sec26-merget-opossum",
-          "title": "Opossum Attack: Application Layer Desynchronization using Opportunistic TLS",
-          "year": 2026,
-          "venue": "USENIX Security 2026",
-          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/merget"
         }
       ]
     },
@@ -26999,6 +27741,37 @@
           "year": 2026,
           "venue": "NDSS 2026",
           "url": "https://www.ndss-symposium.org/ndss-paper/bacnet-or-badnet-on-the-insecurity-of-implicitly-reserved-fields-in-bacnet/"
+        }
+      ]
+    },
+    {
+      "id": "qingsong-wen",
+      "name": "Qingsong Wen",
+      "publication_name": "Qingsong Wen",
+      "homepage": "https://qingsongedu.github.io/",
+      "profile_source": "https://qingsongedu.github.io/",
+      "institutions": [
+        "Squirrel Ai Learning"
+      ],
+      "papers": [
+        "icml26-yu-bkdattr"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "title": "Uncovering Hidden Triggers: Backdoor Attribution in Language Models",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/yu26bw.html"
         }
       ]
     },
@@ -28396,6 +29169,37 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://doi.org/10.1109/SP63933.2026.00241"
+        }
+      ]
+    },
+    {
+      "id": "sanhanat-sivapiromrat",
+      "name": "Sanhanat Sivapiromrat",
+      "publication_name": "Sanhanat Sivapiromrat",
+      "homepage": "",
+      "profile_source": "https://aclanthology.org/2026.acl-long.2130.pdf",
+      "institutions": [
+        "University of Cambridge"
+      ],
+      "papers": [
+        "acl26-hui-privacyr1"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "acl26-hui-privacyr1",
+          "title": "Privacy-R1: Privacy-Aware Multi-LLM Agent Collaboration via Reinforcement Learning",
+          "year": 2026,
+          "venue": "ACL 2026",
+          "url": "https://aclanthology.org/2026.acl-long.2130/"
         }
       ]
     },
@@ -29923,6 +30727,37 @@
       ]
     },
     {
+      "id": "srikanth-v-krishnamurthy",
+      "name": "Srikanth V. Krishnamurthy",
+      "publication_name": "Srikanth V. Krishnamurthy",
+      "homepage": "",
+      "profile_source": "https://www.ndss-symposium.org/wp-content/uploads/2026-f1282-paper.pdf",
+      "institutions": [
+        "University of California, Riverside"
+      ],
+      "papers": [
+        "ndss26-zhou-airsnitch"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ndss26-zhou-airsnitch",
+          "title": "AirSnitch: Demystifying and Breaking Client Isolation in Wi-Fi Networks",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/airsnitch-demystifying-and-breaking-client-isolation-in-wi-fi-networks/"
+        }
+      ]
+    },
+    {
       "id": "srinivas-devadas",
       "name": "Srinivas Devadas",
       "publication_name": "Srinivas Devadas",
@@ -30137,6 +30972,37 @@
           "year": 2026,
           "venue": "USENIX Security 2026",
           "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/crow"
+        }
+      ]
+    },
+    {
+      "id": "stephen-wang",
+      "name": "Stephen Wang",
+      "publication_name": "Stephen Wang",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26bw/yu26bw.pdf",
+      "institutions": [
+        "Abel AI"
+      ],
+      "papers": [
+        "icml26-yu-bkdattr"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "title": "Uncovering Hidden Triggers: Backdoor Attribution in Language Models",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/yu26bw.html"
         }
       ]
     },
@@ -32159,37 +33025,6 @@
       ]
     },
     {
-      "id": "wei-dong-ntu",
-      "name": "Wei Dong",
-      "publication_name": "Wei Dong",
-      "homepage": "",
-      "profile_source": "https://web-cloak.github.io/",
-      "institutions": [
-        "Nanyang Technological University"
-      ],
-      "papers": [
-        "ieee-sp26-li-webcloak"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1,
-      "recent_papers": [
-        {
-          "id": "ieee-sp26-li-webcloak",
-          "title": "WebCloak: Characterizing and Mitigating Threats from LLM-Driven Web Agents as Intelligent Scrapers",
-          "year": 2026,
-          "venue": "IEEE S&P 2026",
-          "url": "https://sp2026.ieee-security.org/accepted-papers.html"
-        }
-      ]
-    },
-    {
       "id": "wei-guo",
       "name": "Wei Guo",
       "publication_name": "Wei Guo",
@@ -33468,6 +34303,37 @@
       ]
     },
     {
+      "id": "xinan-zhou",
+      "name": "Xin’an Zhou",
+      "publication_name": "Xin’an Zhou",
+      "homepage": "https://xinanzhou.com/publications/",
+      "profile_source": "https://xinanzhou.com/publications/",
+      "institutions": [
+        "University of California, Riverside"
+      ],
+      "papers": [
+        "ndss26-zhou-airsnitch"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ndss26-zhou-airsnitch",
+          "title": "AirSnitch: Demystifying and Breaking Client Isolation in Wi-Fi Networks",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/airsnitch-demystifying-and-breaking-client-isolation-in-wi-fi-networks/"
+        }
+      ]
+    },
+    {
       "id": "xiuyong-gao-hust",
       "name": "Xiuyong Gao",
       "publication_name": "Xiuyong Gao",
@@ -33934,6 +34800,37 @@
       ]
     },
     {
+      "id": "yanyang-zhao",
+      "name": "Yanyang Zhao",
+      "publication_name": "Yanyang Zhao",
+      "homepage": "",
+      "profile_source": "http://wingtecher.com/themes/WingTecherResearch/assets/papers/paper_from_26/camveil_s%26p26.pdf",
+      "institutions": [
+        "清华大学"
+      ],
+      "papers": [
+        "sp26-ma-camveil"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-ma-camveil",
+          "title": "Camveil: Unveiling Security Camera Vulnerabilities Through Multi-Protocol Coordinated Fuzzing",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/SP63933.2026.00002"
+        }
+      ]
+    },
+    {
       "id": "yao-liu-usf",
       "name": "Yao Liu",
       "publication_name": "Yao Liu",
@@ -34396,6 +35293,37 @@
           "year": 2026,
           "venue": "ASE 2026",
           "url": "https://doi.org/10.1145/3832783.3837427"
+        }
+      ]
+    },
+    {
+      "id": "yijiang-river-dong",
+      "name": "Yijiang River Dong",
+      "publication_name": "Yijiang River Dong",
+      "homepage": "",
+      "profile_source": "https://aclanthology.org/2026.acl-long.2130.pdf",
+      "institutions": [
+        "University of Cambridge"
+      ],
+      "papers": [
+        "acl26-hui-privacyr1"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "acl26-hui-privacyr1",
+          "title": "Privacy-R1: Privacy-Aware Multi-LLM Agent Collaboration via Reinforcement Learning",
+          "year": 2026,
+          "venue": "ACL 2026",
+          "url": "https://aclanthology.org/2026.acl-long.2130/"
         }
       ]
     },
@@ -35114,6 +36042,37 @@
       ]
     },
     {
+      "id": "yu-jiang",
+      "name": "Yu Jiang",
+      "publication_name": "Yu Jiang",
+      "homepage": "https://sites.google.com/site/jiangyu198964/home",
+      "profile_source": "https://sites.google.com/site/jiangyu198964/home",
+      "institutions": [
+        "清华大学"
+      ],
+      "papers": [
+        "sp26-ma-camveil"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-ma-camveil",
+          "title": "Camveil: Unveiling Security Camera Vulnerabilities Through Multi-Protocol Coordinated Fuzzing",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/SP63933.2026.00002"
+        }
+      ]
+    },
+    {
       "id": "yu-yang-virtue-ai",
       "name": "Yu Yang",
       "publication_name": "Yu Yang",
@@ -35207,6 +36166,37 @@
       ]
     },
     {
+      "id": "yuanliang-chen",
+      "name": "Yuanliang Chen",
+      "publication_name": "Yuanliang Chen",
+      "homepage": "",
+      "profile_source": "http://wingtecher.com/themes/WingTecherResearch/assets/papers/paper_from_26/camveil_s%26p26.pdf",
+      "institutions": [
+        "清华大学"
+      ],
+      "papers": [
+        "sp26-ma-camveil"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-ma-camveil",
+          "title": "Camveil: Unveiling Security Camera Vulnerabilities Through Multi-Protocol Coordinated Fuzzing",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/SP63933.2026.00002"
+        }
+      ]
+    },
+    {
       "id": "yuefeng-peng-umass",
       "name": "Yuefeng Peng",
       "publication_name": "Yuefeng Peng",
@@ -35265,6 +36255,37 @@
           "year": 2026,
           "venue": "USENIX Security 2026",
           "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/liu-yi"
+        }
+      ]
+    },
+    {
+      "id": "yueming-jin",
+      "name": "Yueming Jin",
+      "publication_name": "Yueming Jin",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26bw/yu26bw.pdf",
+      "institutions": [
+        "National University of Singapore"
+      ],
+      "papers": [
+        "icml26-yu-bkdattr"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "title": "Uncovering Hidden Triggers: Backdoor Attribution in Language Models",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/yu26bw.html"
         }
       ]
     },
@@ -35575,6 +36596,37 @@
           "year": 2026,
           "venue": "ACM OOPSLA 2026",
           "url": "https://doi.org/10.1145/3798272"
+        }
+      ]
+    },
+    {
+      "id": "yuqiao-yang",
+      "name": "Yuqiao Yang",
+      "publication_name": "Yuqiao Yang",
+      "homepage": "",
+      "profile_source": "http://wingtecher.com/themes/WingTecherResearch/assets/papers/paper_from_26/camveil_s%26p26.pdf",
+      "institutions": [
+        "电子科技大学"
+      ],
+      "papers": [
+        "sp26-ma-camveil"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-ma-camveil",
+          "title": "Camveil: Unveiling Security Camera Vulnerabilities Through Multi-Protocol Coordinated Fuzzing",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/SP63933.2026.00002"
         }
       ]
     },
@@ -36014,6 +37066,37 @@
       ]
     },
     {
+      "id": "zhaowei-tan",
+      "name": "Zhaowei Tan",
+      "publication_name": "Zhaowei Tan",
+      "homepage": "",
+      "profile_source": "https://www.ndss-symposium.org/wp-content/uploads/2026-f1282-paper.pdf",
+      "institutions": [
+        "University of California, Riverside"
+      ],
+      "papers": [
+        "ndss26-zhou-airsnitch"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ndss26-zhou-airsnitch",
+          "title": "AirSnitch: Demystifying and Breaking Client Isolation in Wi-Fi Networks",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/airsnitch-demystifying-and-breaking-client-isolation-in-wi-fi-networks/"
+        }
+      ]
+    },
+    {
       "id": "zhaoyang-li-hust",
       "name": "Zhaoyang Li",
       "publication_name": "Zhaoyang Li",
@@ -36232,6 +37315,37 @@
       ]
     },
     {
+      "id": "zheng-hui",
+      "name": "Zheng Hui",
+      "publication_name": "Zheng Hui",
+      "homepage": "",
+      "profile_source": "https://aclanthology.org/2026.acl-long.2130.pdf",
+      "institutions": [
+        "University of Cambridge"
+      ],
+      "papers": [
+        "acl26-hui-privacyr1"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "acl26-hui-privacyr1",
+          "title": "Privacy-R1: Privacy-Aware Multi-LLM Agent Collaboration via Reinforcement Learning",
+          "year": 2026,
+          "venue": "ACL 2026",
+          "url": "https://aclanthology.org/2026.acl-long.2130/"
+        }
+      ]
+    },
+    {
       "id": "zheng-yu-northwestern",
       "name": "Zheng Yu",
       "publication_name": "Zheng Yu",
@@ -36414,6 +37528,37 @@
           "year": 2026,
           "venue": "ACM FSE 2026",
           "url": "https://doi.org/10.1145/3797129"
+        }
+      ]
+    },
+    {
+      "id": "zhenhong-zhou",
+      "name": "Zhenhong Zhou",
+      "publication_name": "Zhenhong Zhou",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26bw/yu26bw.pdf",
+      "institutions": [
+        "Nanyang Technological University"
+      ],
+      "papers": [
+        "icml26-yu-bkdattr"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "title": "Uncovering Hidden Triggers: Backdoor Attribution in Language Models",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/yu26bw.html"
         }
       ]
     },
@@ -36728,37 +37873,6 @@
       ]
     },
     {
-      "id": "zhiyun-qian-ucr",
-      "name": "Zhiyun Qian",
-      "publication_name": "Zhiyun Qian",
-      "homepage": "https://www.cs.ucr.edu/~zhiyunq/",
-      "profile_source": "https://www.cs.ucr.edu/~zhiyunq/",
-      "institutions": [
-        "University of California, Riverside"
-      ],
-      "papers": [
-        "ccs25-hao-syzspec"
-      ],
-      "annual_scores": {
-        "2025": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1,
-      "recent_papers": [
-        {
-          "id": "ccs25-hao-syzspec",
-          "title": "SyzSpec: Specification Generation for Linux Kernel Fuzzing via Under-Constrained Symbolic Execution",
-          "year": 2025,
-          "venue": "CCS 2025",
-          "url": "https://doi.org/10.1145/3719027.3744811"
-        }
-      ]
-    },
-    {
       "id": "zhongwen-chen-sichuan",
       "name": "Zhongwen Chen",
       "publication_name": "Zhongwen Chen",
@@ -36879,6 +37993,37 @@
           "year": 2026,
           "venue": "USENIX Security 2026",
           "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/zhu-changjia"
+        }
+      ]
+    },
+    {
+      "id": "zhutian-liu",
+      "name": "Zhutian Liu",
+      "publication_name": "Zhutian Liu",
+      "homepage": "",
+      "profile_source": "https://www.ndss-symposium.org/wp-content/uploads/2026-f1282-paper.pdf",
+      "institutions": [
+        "University of California, Riverside"
+      ],
+      "papers": [
+        "ndss26-zhou-airsnitch"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ndss26-zhou-airsnitch",
+          "title": "AirSnitch: Demystifying and Breaking Client Isolation in Wi-Fi Networks",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/airsnitch-demystifying-and-breaking-client-isolation-in-wi-fi-networks/"
         }
       ]
     },
@@ -37320,6 +38465,37 @@
       ]
     },
     {
+      "id": "miao-yu",
+      "name": "余淼",
+      "publication_name": "Miao Yu",
+      "homepage": "https://ymm-mmy.github.io/",
+      "profile_source": "https://ymm-mmy.github.io/",
+      "institutions": [
+        "中国科学技术大学"
+      ],
+      "papers": [
+        "icml26-yu-bkdattr"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "title": "Uncovering Hidden Triggers: Backdoor Attribution in Language Models",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/yu26bw.html"
+        }
+      ]
+    },
+    {
       "id": "zhen-ling",
       "name": "凌振",
       "publication_name": "Zhen Ling",
@@ -37413,6 +38589,38 @@
       ]
     },
     {
+      "id": "baoyuan-wu",
+      "name": "吴保元",
+      "publication_name": "Baoyuan Wu",
+      "homepage": "https://sai.cuhk.edu.cn/teacher/121",
+      "profile_source": "https://sai.cuhk.edu.cn/teacher/121",
+      "institutions": [
+        "深圳河套学院",
+        "香港中文大学（深圳）"
+      ],
+      "papers": [
+        "cvpr26-chen-adapaction"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-chen-adapaction",
+          "title": "AdapAction: Adaptive Target Action Backdoor Attack against GUI Agents",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_AdapAction_Adaptive_Target_Action_Backdoor_Attack_against_GUI_Agents_CVPR_2026_paper.html"
+        }
+      ]
+    },
+    {
       "id": "yue-zhang",
       "name": "张悦",
       "publication_name": "Yue Zhang",
@@ -37440,6 +38648,38 @@
           "year": 2026,
           "venue": "NDSS 2026",
           "url": "https://www.ndss-symposium.org/ndss-paper/bacnet-or-badnet-on-the-insecurity-of-implicitly-reserved-fields-in-bacnet/"
+        }
+      ]
+    },
+    {
+      "id": "min-zhang",
+      "name": "张民",
+      "publication_name": "Min Zhang",
+      "homepage": "https://zhangmin-nlp-ai.github.io/cn_homepage/",
+      "profile_source": "https://zhangmin-nlp-ai.github.io/cn_homepage/",
+      "institutions": [
+        "哈尔滨工业大学（深圳）",
+        "深圳河套学院"
+      ],
+      "papers": [
+        "cvpr26-chen-adapaction"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-chen-adapaction",
+          "title": "AdapAction: Adaptive Target Action Backdoor Attack against GUI Agents",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_AdapAction_Adaptive_Target_Action_Backdoor_Attack_against_GUI_Agents_CVPR_2026_paper.html"
         }
       ]
     },
@@ -37502,6 +38742,38 @@
           "year": 2026,
           "venue": "ISSTA 2026",
           "url": "https://arxiv.org/abs/2607.17619"
+        }
+      ]
+    },
+    {
+      "id": "haizhou-li",
+      "name": "李海洲",
+      "publication_name": "Haizhou Li",
+      "homepage": "https://sds.cuhk.edu.cn/teacher/498",
+      "profile_source": "https://sds.cuhk.edu.cn/teacher/498",
+      "institutions": [
+        "深圳河套学院",
+        "香港中文大学（深圳）"
+      ],
+      "papers": [
+        "cvpr26-chen-adapaction"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-chen-adapaction",
+          "title": "AdapAction: Adaptive Target Action Backdoor Attack against GUI Agents",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_AdapAction_Adaptive_Target_Action_Backdoor_Attack_against_GUI_Agents_CVPR_2026_paper.html"
         }
       ]
     },
@@ -37696,6 +38968,37 @@
       ]
     },
     {
+      "id": "ting-chen",
+      "name": "陈厅",
+      "publication_name": "Ting Chen",
+      "homepage": "https://faculty.uestc.edu.cn/chenting/zh_CN/index.htm",
+      "profile_source": "https://faculty.uestc.edu.cn/chenting/zh_CN/index.htm",
+      "institutions": [
+        "电子科技大学"
+      ],
+      "papers": [
+        "sp26-ma-camveil"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-ma-camveil",
+          "title": "Camveil: Unveiling Security Camera Vulnerabilities Through Multi-Protocol Coordinated Fuzzing",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/SP63933.2026.00002"
+        }
+      ]
+    },
+    {
       "id": "zhenyu-chen-nju",
       "name": "陈振宇",
       "publication_name": "Zhenyu Chen",
@@ -37723,6 +39026,37 @@
           "year": 2026,
           "venue": "ISSTA 2026",
           "url": "https://arxiv.org/abs/2607.17619"
+        }
+      ]
+    },
+    {
+      "id": "baicheng-chen",
+      "name": "陈柏成",
+      "publication_name": "Baicheng Chen",
+      "homepage": "https://baichengdanny.github.io/",
+      "profile_source": "https://baichengdanny.github.io/",
+      "institutions": [
+        "香港中文大学（深圳）"
+      ],
+      "papers": [
+        "cvpr26-chen-adapaction"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-chen-adapaction",
+          "title": "AdapAction: Adaptive Target Action Backdoor Attack against GUI Agents",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_AdapAction_Adaptive_Target_Action_Backdoor_Attack_against_GUI_Agents_CVPR_2026_paper.html"
         }
       ]
     },
@@ -37851,6 +39185,61 @@
       ]
     },
     {
+      "id": "fuchen-ma",
+      "name": "马福辰",
+      "publication_name": "Fuchen Ma",
+      "homepage": "https://fcorleone.github.io/",
+      "profile_source": "https://fcorleone.github.io/",
+      "institutions": [
+        "清华大学"
+      ],
+      "papers": [
+        "sp26-ma-camveil"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-ma-camveil",
+          "title": "Camveil: Unveiling Security Camera Vulnerabilities Through Multi-Protocol Coordinated Fuzzing",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/SP63933.2026.00002"
+        }
+      ]
+    },
+    {
+      "id": "alejandro-velasco",
+      "name": "Alejandro Velasco",
+      "publication_name": "Alejandro Velasco",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2512.07814v3",
+      "institutions": [
+        "William & Mary"
+      ],
+      "papers": [
+        "tosem26-yang-training-privacy"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-yang-training-privacy",
+          "title": "A Causal Perspective on the Role of Training Dynamics for Interpreting Privacy Risks in Code Models",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3864446"
+        }
+      ]
+    },
+    {
       "id": "amirali-sajadi",
       "name": "Amirali Sajadi",
       "publication_name": "Amirali Sajadi",
@@ -37871,6 +39260,78 @@
           "year": 2026,
           "venue": "TOSEM",
           "url": "https://doi.org/10.1145/3861341"
+        }
+      ]
+    },
+    {
+      "id": "binbin-gu",
+      "name": "Binbin Gu",
+      "publication_name": "Binbin Gu",
+      "homepage": "https://tuzijun111.github.io/",
+      "profile_source": "https://tuzijun111.github.io/",
+      "institutions": [
+        "Nanyang Technological University"
+      ],
+      "papers": [
+        "sigmod27-gu-vpjoin"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "sigmod27-gu-vpjoin",
+          "title": "VPJoin: Verifiable and Privacy-Preserving Multi-Way Join Verification via Zero-Knowledge Proofs",
+          "year": 2027,
+          "venue": "SIGMOD 2027",
+          "url": "https://doi.org/10.1145/3856381"
+        }
+      ]
+    },
+    {
+      "id": "bowen-xu",
+      "name": "Bowen Xu",
+      "publication_name": "Bowen Xu",
+      "homepage": "https://www.bowenxu.me/",
+      "profile_source": "https://www.bowenxu.me/",
+      "institutions": [
+        "North Carolina State University"
+      ],
+      "papers": [
+        "tosem26-yang-training-privacy"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-yang-training-privacy",
+          "title": "A Causal Perspective on the Role of Training Dynamics for Interpreting Privacy Risks in Code Models",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3864446"
+        }
+      ]
+    },
+    {
+      "id": "denys-poshyvanyk",
+      "name": "Denys Poshyvanyk",
+      "publication_name": "Denys Poshyvanyk",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2512.07814v3",
+      "institutions": [
+        "William & Mary"
+      ],
+      "papers": [
+        "tosem26-yang-training-privacy"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-yang-training-privacy",
+          "title": "A Causal Perspective on the Role of Training Dynamics for Interpreting Privacy Risks in Code Models",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3864446"
         }
       ]
     },
@@ -37896,6 +39357,30 @@
           "year": 2026,
           "venue": "TOSEM",
           "url": "https://doi.org/10.1145/3798277"
+        }
+      ]
+    },
+    {
+      "id": "hua-yang",
+      "name": "Hua Yang",
+      "publication_name": "Hua Yang",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2611.18293v1",
+      "institutions": [
+        "North Carolina State University"
+      ],
+      "papers": [
+        "tosem26-yang-training-privacy"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-yang-training-privacy",
+          "title": "A Causal Perspective on the Role of Training Dynamics for Interpreting Privacy Risks in Code Models",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3864446"
         }
       ]
     },
@@ -38068,6 +39553,30 @@
       ]
     },
     {
+      "id": "sen-fang",
+      "name": "Sen Fang",
+      "publication_name": "Sen Fang",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2512.07814v3",
+      "institutions": [
+        "North Carolina State University"
+      ],
+      "papers": [
+        "tosem26-yang-training-privacy"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-yang-training-privacy",
+          "title": "A Causal Perspective on the Role of Training Dynamics for Interpreting Privacy Risks in Code Models",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3864446"
+        }
+      ]
+    },
+    {
       "id": "tomas-dougan",
       "name": "Tomás Dougan",
       "publication_name": "Tomás Dougan",
@@ -38088,6 +39597,30 @@
           "year": 2026,
           "venue": "TOSEM",
           "url": "https://doi.org/10.1145/3798277"
+        }
+      ]
+    },
+    {
+      "id": "yihua-hu",
+      "name": "Yihua Hu",
+      "publication_name": "Yihua Hu",
+      "homepage": "",
+      "profile_source": "https://tuzijun111.github.io/paper/VPJoin.pdf",
+      "institutions": [
+        "Nanyang Technological University"
+      ],
+      "papers": [
+        "sigmod27-gu-vpjoin"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "sigmod27-gu-vpjoin",
+          "title": "VPJoin: Verifiable and Privacy-Preserving Multi-Way Join Verification via Zero-Knowledge Proofs",
+          "year": 2027,
+          "venue": "SIGMOD 2027",
+          "url": "https://doi.org/10.1145/3856381"
         }
       ]
     },
@@ -38639,6 +40172,23 @@
     },
     {
       "source": "nanyang-technological-university",
+      "target": "national-university-of-singapore",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
+        },
+        {
+          "id": "oopsla26-cao-sevdf",
+          "year": 2026,
+          "venue_group": "software"
+        }
+      ],
+      "weight": 2
+    },
+    {
+      "source": "nanyang-technological-university",
       "target": "sichuan-university",
       "papers": [
         {
@@ -38810,6 +40360,78 @@
           "id": "pldi26-hansen-memory-safety",
           "year": 2026,
           "venue_group": "software"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "abel-ai",
+      "target": "nanyang-technological-university",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "abel-ai",
+      "target": "national-university-of-singapore",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "abel-ai",
+      "target": "squirrel-ai-learning",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "abel-ai",
+      "target": "uc-san-diego",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "abel-ai",
+      "target": "united-arab-emirates-university",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "abel-ai",
+      "target": "ustc",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
         }
       ],
       "weight": 1
@@ -40039,6 +41661,30 @@
       "weight": 1
     },
     {
+      "source": "cuhk-shenzhen",
+      "target": "harbin-institute-technology-shenzhen",
+      "papers": [
+        {
+          "id": "cvpr26-chen-adapaction",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "cuhk-shenzhen",
+      "target": "shenzhen-loop-area-institute",
+      "papers": [
+        {
+          "id": "cvpr26-chen-adapaction",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
       "source": "cyberus-technology",
       "target": "g-data-advanced-analytics",
       "papers": [
@@ -41143,6 +42789,18 @@
       "weight": 1
     },
     {
+      "source": "harbin-institute-technology-shenzhen",
+      "target": "shenzhen-loop-area-institute",
+      "papers": [
+        {
+          "id": "cvpr26-chen-adapaction",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
       "source": "harvard-university",
       "target": "uc-berkeley",
       "papers": [
@@ -42116,6 +43774,18 @@
     },
     {
       "source": "ku-leuven",
+      "target": "university-california-riverside",
+      "papers": [
+        {
+          "id": "ndss26-zhou-airsnitch",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "ku-leuven",
       "target": "university-of-birmingham",
       "papers": [
         {
@@ -42488,10 +44158,10 @@
     },
     {
       "source": "nanyang-technological-university",
-      "target": "national-university-of-singapore",
+      "target": "singapore-management-university",
       "papers": [
         {
-          "id": "oopsla26-cao-sevdf",
+          "id": "ase26-guo-npm-detectors",
           "year": 2026,
           "venue_group": "software"
         }
@@ -42500,12 +44170,36 @@
     },
     {
       "source": "nanyang-technological-university",
-      "target": "singapore-management-university",
+      "target": "squirrel-ai-learning",
       "papers": [
         {
-          "id": "ase26-guo-npm-detectors",
+          "id": "icml26-yu-bkdattr",
           "year": 2026,
-          "venue_group": "software"
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "nanyang-technological-university",
+      "target": "uc-san-diego",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "nanyang-technological-university",
+      "target": "united-arab-emirates-university",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
         }
       ],
       "weight": 1
@@ -42530,6 +44224,18 @@
           "id": "usenix-sec26-liu-malicious-skills",
           "year": 2026,
           "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "nanyang-technological-university",
+      "target": "ustc",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
         }
       ],
       "weight": 1
@@ -42602,6 +44308,54 @@
           "id": "ccs26-liu-drip",
           "year": 2026,
           "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "national-university-of-singapore",
+      "target": "squirrel-ai-learning",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "national-university-of-singapore",
+      "target": "uc-san-diego",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "national-university-of-singapore",
+      "target": "united-arab-emirates-university",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "national-university-of-singapore",
+      "target": "ustc",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
         }
       ],
       "weight": 1
@@ -42734,6 +44488,18 @@
           "id": "ieee-sp26-tystahl-cosseter",
           "year": 2026,
           "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "north-carolina-state-university",
+      "target": "william-mary",
+      "papers": [
+        {
+          "id": "tosem26-yang-training-privacy",
+          "year": 2026,
+          "venue_group": null
         }
       ],
       "weight": 1
@@ -43399,6 +45165,42 @@
       "weight": 1
     },
     {
+      "source": "squirrel-ai-learning",
+      "target": "uc-san-diego",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "squirrel-ai-learning",
+      "target": "united-arab-emirates-university",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "squirrel-ai-learning",
+      "target": "ustc",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
       "source": "stanford-university",
       "target": "uc-berkeley",
       "papers": [
@@ -43488,6 +45290,18 @@
       "papers": [
         {
           "id": "usenix-sec26-huang-conset",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "tsinghua-university",
+      "target": "uestc",
+      "papers": [
+        {
+          "id": "sp26-ma-camveil",
           "year": 2026,
           "venue_group": "security"
         }
@@ -43700,12 +45514,36 @@
     },
     {
       "source": "uc-san-diego",
+      "target": "united-arab-emirates-university",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "uc-san-diego",
       "target": "university-of-texas-at-austin",
       "papers": [
         {
           "id": "osdi26-sharma-mohabi",
           "year": 2026,
           "venue_group": "software"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "uc-san-diego",
+      "target": "ustc",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
         }
       ],
       "weight": 1
@@ -43831,6 +45669,30 @@
       "weight": 1
     },
     {
+      "source": "united-arab-emirates-university",
+      "target": "ustc",
+      "papers": [
+        {
+          "id": "icml26-yu-bkdattr",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "universita-della-svizzera-italiana",
+      "target": "university-of-st-gallen",
+      "papers": [
+        {
+          "id": "fse26-buhler-agentbound",
+          "year": 2026,
+          "venue_group": "software"
+        }
+      ],
+      "weight": 1
+    },
+    {
       "source": "university-california-irvine",
       "target": "university-california-riverside",
       "papers": [
@@ -43921,6 +45783,18 @@
         {
           "id": "neurips25-nie-secodeplt",
           "year": 2025,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "university-college-london",
+      "target": "university-of-cambridge",
+      "papers": [
+        {
+          "id": "acl26-hui-privacyr1",
+          "year": 2026,
           "venue_group": "ai"
         }
       ],
@@ -44144,6 +46018,217 @@
     }
   ],
   "publications": [
+    {
+      "id": "sigmod27-gu-vpjoin",
+      "title": "VPJoin: Verifiable and Privacy-Preserving Multi-Way Join Verification via Zero-Knowledge Proofs",
+      "year": 2027,
+      "venue": "SIGMOD 2027",
+      "venue_group": null,
+      "status": "accepted",
+      "first_seen": "2026-12-14",
+      "url": "https://doi.org/10.1145/3856381",
+      "institutions": [
+        "nanyang-technological-university"
+      ],
+      "authors": [
+        "binbin-gu",
+        "yihua-hu",
+        "wei-dong-ntu"
+      ]
+    },
+    {
+      "id": "icml26-yu-bkdattr",
+      "title": "Uncovering Hidden Triggers: Backdoor Attribution in Language Models",
+      "year": 2026,
+      "venue": "ICML 2026",
+      "venue_group": "ai",
+      "status": "accepted",
+      "first_seen": "2026-12-14",
+      "url": "https://proceedings.mlr.press/v306/yu26bw.html",
+      "institutions": [
+        "ustc",
+        "nanyang-technological-university",
+        "united-arab-emirates-university",
+        "uc-san-diego",
+        "abel-ai",
+        "national-university-of-singapore",
+        "squirrel-ai-learning"
+      ],
+      "authors": [
+        "miao-yu",
+        "zhenhong-zhou",
+        "moayad-aloqaily",
+        "kun-wang-ntu",
+        "biwei-huang",
+        "stephen-wang",
+        "yueming-jin",
+        "qingsong-wen"
+      ]
+    },
+    {
+      "id": "acl26-hui-privacyr1",
+      "title": "Privacy-R1: Privacy-Aware Multi-LLM Agent Collaboration via Reinforcement Learning",
+      "year": 2026,
+      "venue": "ACL 2026",
+      "venue_group": "ai",
+      "status": "accepted",
+      "first_seen": "2026-12-14",
+      "url": "https://aclanthology.org/2026.acl-long.2130/",
+      "institutions": [
+        "university-of-cambridge",
+        "university-college-london"
+      ],
+      "authors": [
+        "zheng-hui",
+        "yijiang-river-dong",
+        "sanhanat-sivapiromrat",
+        "ehsan-shareghi",
+        "nigel-collier"
+      ]
+    },
+    {
+      "id": "ccs26-galletta-bpfence",
+      "title": "Enforcement of In-Kernel Stateful Security Policies via eBPF",
+      "year": 2026,
+      "venue": "ACM CCS 2026",
+      "venue_group": "security",
+      "status": "accepted",
+      "first_seen": "2026-12-14",
+      "url": "https://doi.org/10.1145/3830454.3846689",
+      "institutions": [
+        "imt-school-lucca"
+      ],
+      "authors": [
+        "letterio-galletta"
+      ]
+    },
+    {
+      "id": "sp26-ma-camveil",
+      "title": "Camveil: Unveiling Security Camera Vulnerabilities Through Multi-Protocol Coordinated Fuzzing",
+      "year": 2026,
+      "venue": "IEEE S&P 2026",
+      "venue_group": "security",
+      "status": "accepted",
+      "first_seen": "2026-12-14",
+      "url": "https://doi.org/10.1109/SP63933.2026.00002",
+      "institutions": [
+        "tsinghua-university",
+        "uestc"
+      ],
+      "authors": [
+        "fuchen-ma",
+        "yuqiao-yang",
+        "yuanliang-chen",
+        "yanyang-zhao",
+        "ting-chen",
+        "yu-jiang"
+      ]
+    },
+    {
+      "id": "usenix-sec26-erinola-quic",
+      "title": "Breaking the Boundaries: Analyzing QUIC Frame-Packet Interactions With QUIC-Attacker",
+      "year": 2026,
+      "venue": "USENIX Security 2026",
+      "venue_group": "security",
+      "status": "accepted",
+      "first_seen": "2026-12-14",
+      "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/erinola",
+      "institutions": [
+        "ruhr-university-bochum"
+      ],
+      "authors": [
+        "nurullah-erinola-rub",
+        "marcel-maehren-rub",
+        "marcus-brinkmann-rub",
+        "joerg-schwenk"
+      ]
+    },
+    {
+      "id": "ndss26-zhou-airsnitch",
+      "title": "AirSnitch: Demystifying and Breaking Client Isolation in Wi-Fi Networks",
+      "year": 2026,
+      "venue": "NDSS 2026",
+      "venue_group": "security",
+      "status": "accepted",
+      "first_seen": "2026-12-14",
+      "url": "https://www.ndss-symposium.org/ndss-paper/airsnitch-demystifying-and-breaking-client-isolation-in-wi-fi-networks/",
+      "institutions": [
+        "university-california-riverside",
+        "ku-leuven"
+      ],
+      "authors": [
+        "xinan-zhou",
+        "juefei-pu-ucr",
+        "zhutian-liu",
+        "zhiyun-qian-ucr",
+        "zhaowei-tan",
+        "srikanth-v-krishnamurthy",
+        "mathy-vanhoef"
+      ]
+    },
+    {
+      "id": "fse26-buhler-agentbound",
+      "title": "AgentBound: Securing Execution Boundaries of AI Agents",
+      "year": 2026,
+      "venue": "ACM FSE 2026",
+      "venue_group": "software",
+      "status": "accepted",
+      "first_seen": "2026-12-14",
+      "url": "https://doi.org/10.1145/3808103",
+      "institutions": [
+        "university-of-st-gallen",
+        "universita-della-svizzera-italiana"
+      ],
+      "authors": [
+        "christoph-buhler",
+        "matteo-biagiola",
+        "luca-di-grazia",
+        "guido-salvaneschi"
+      ]
+    },
+    {
+      "id": "cvpr26-chen-adapaction",
+      "title": "AdapAction: Adaptive Target Action Backdoor Attack against GUI Agents",
+      "year": 2026,
+      "venue": "CVPR 2026",
+      "venue_group": "ai",
+      "status": "accepted",
+      "first_seen": "2026-12-14",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_AdapAction_Adaptive_Target_Action_Backdoor_Attack_against_GUI_Agents_CVPR_2026_paper.html",
+      "institutions": [
+        "cuhk-shenzhen",
+        "shenzhen-loop-area-institute",
+        "harbin-institute-technology-shenzhen"
+      ],
+      "authors": [
+        "baicheng-chen",
+        "mingda-zhang",
+        "min-zhang",
+        "haizhou-li",
+        "baoyuan-wu"
+      ]
+    },
+    {
+      "id": "tosem26-yang-training-privacy",
+      "title": "A Causal Perspective on the Role of Training Dynamics for Interpreting Privacy Risks in Code Models",
+      "year": 2026,
+      "venue": "TOSEM",
+      "venue_group": null,
+      "status": "accepted",
+      "first_seen": "2026-12-14",
+      "url": "https://doi.org/10.1145/3864446",
+      "institutions": [
+        "north-carolina-state-university",
+        "william-mary"
+      ],
+      "authors": [
+        "hua-yang",
+        "alejandro-velasco",
+        "sen-fang",
+        "bowen-xu",
+        "denys-poshyvanyk"
+      ]
+    },
     {
       "id": "pldi26-hansen-memory-safety",
       "title": "The Downgrading Semantics of Memory Safety",
@@ -44813,7 +46898,7 @@
       "authors": [
         "fabian-baeumer-rub",
         "marcus-brinkmann-rub",
-        "jorg-schwenk"
+        "joerg-schwenk"
       ]
     },
     {
@@ -47899,7 +49984,7 @@
         "maximilian-westers-heilbronn",
         "vladislav-mladenov-rub",
         "christian-mainka-wuppertal",
-        "jorg-schwenk"
+        "joerg-schwenk"
       ]
     },
     {
@@ -47966,7 +50051,7 @@
         "sven-hebrok-paderborn",
         "marcus-brinkmann-rub",
         "juraj-somorovsky-paderborn",
-        "jorg-schwenk"
+        "joerg-schwenk"
       ]
     },
     {
@@ -48367,7 +50452,7 @@
         "fabian-baeumer-rub",
         "marcel-maehren-rub",
         "marcus-brinkmann-rub",
-        "jorg-schwenk"
+        "joerg-schwenk"
       ]
     },
     {

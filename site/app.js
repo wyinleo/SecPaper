@@ -208,7 +208,7 @@
         kicker: "论文领域",
         summary: `${data.academic?.coverage?.scored_top_venue_papers || 0} 篇纳入顶会统计`,
         unit: "篇",
-        entries: countBy(publications, (paper) => categoryLabels[paper.venue_group] || "A类期刊"),
+        entries: countBy(publications, (paper) => categoryLabels[paper.venue_group] || "其他 CCF-A 来源"),
       };
     }
     return {
@@ -807,7 +807,7 @@
       </p>
       <dl class="dialog-scholar-stats">
         <div><dt>库内论文</dt><dd>${scholar.papers.length}</dd></div>
-        <div><dt>已核验计分</dt><dd>${scholar.verified_score || 0}</dd></div>
+        <div><dt>已核验下界</dt><dd>${scholar.verified_score || 0}</dd></div>
         <div><dt>最近年份</dt><dd>${scholar.recent_papers?.[0]?.year || "—"}</dd></div>
       </dl>
       <section class="detail-section">

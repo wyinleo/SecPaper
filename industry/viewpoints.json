@@ -1633,7 +1633,7 @@
     "limitations": "短公告没有给出完整利用规模或逐产品受影响版本，本次未独立复现漏洞；具体修补范围需继续查阅目录及厂商通告。",
     "commercial_interest": "政府机构公告，无直接产品销售；相关支持服务条件以厂商说明为准。"
   },
-    {
+  {
       "id": "unit42-20261203-resent-email",
       "title": "个人邮箱重定向进入企业收件箱：重发链路的可见性缺口",
       "source": "Palo Alto Networks Unit 42",
@@ -1656,7 +1656,7 @@
       "limitations": "抽样覆盖和第三方网关评分细节未公开，90%只适用于380封被识别邮件。作者没有展示智能体因此完成恶意操作的实测；邮件认证通过的因果解释含推断。",
       "commercial_interest": "文章推广 Cortex 邮件安全及 Unit 42 服务，防护效果属于厂商主张。"
     },
-    {
+  {
       "id": "unit42-20261202-neural-override",
       "title": "Neural Override：区分 AI 调度代码、可运行功能与缺失模块",
       "source": "Palo Alto Networks Unit 42",
@@ -1678,5 +1678,51 @@
       "evidence_basis": "公开文章列出源码片段、构建时间线与6个样本哈希，分析入口为 Python 源文件及相关编译样本。本次仅阅读公开分析，未获取或执行恶意样本。",
       "limitations": "scada_commander.py 尚未获得，工控协议执行能力待证实。AI 辅助生成与开发者意图属于基于代码模式的推断；未公开可复核的完整自主攻击运行轨迹。",
       "commercial_interest": "文章推广 WildFire、Cortex 和工控防护产品，检测能力声明未在本次独立验证。"
-    }
+    },
+  {
+    "id": "microsoft-iis-aspnet-dec2026",
+    "title": "微软：ASP.NET 与 IIS 漏洞利用中的行为链和修复核验",
+    "source": "Microsoft Threat Intelligence",
+    "source_type": "安全厂商研究团队",
+    "content_type": "漏洞利用调查",
+    "published_at": "2026-12-11",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+    "topics": [
+      "IIS",
+      "漏洞利用",
+      "攻击自动化"
+    ],
+    "summary": "微软报告两项 ASP.NET/IIS 漏洞的在野利用，依据主机和请求记录连接编译、代码执行与后续活动，并分别给出更新及入侵调查建议。",
+    "highlights": [
+      "文章以四台服务器的活动说明：同一初始漏洞之后，自动化工具会按环境尝试不同后续操作；ARTEX 的识别包含命令中出现的工具标记。",
+      "建议把同一 IIS 工作进程的编译行为和异常子进程关联，并结合请求日志判断；单条告警只提供调查线索。",
+      "修复要求分别核验两项更新及服务器重启；怀疑机器密钥暴露时，还需执行应用支持的密钥更换和入侵恢复。"
+    ],
+    "evidence_basis": "微软公开的服务器时间线、请求路径差异、检测查询及链接的 MSRC 公告（CVE-2026-142748、CVE-2026-105519）。",
+    "limitations": "活动范围受微软可见性限制，未公开完整样本总体；关于另一漏洞将被攻击框架加速利用的表述属于预测。本次仅阅读公开分析，未验证产品覆盖率。",
+    "commercial_interest": "微软同时推广 Defender 与 Perception 安全产品，检测和阻断能力属于厂商主张。"
+  },
+  {
+    "id": "microsoft-shadowwraith-frostymorph-2026",
+    "title": "微软：从跨进程状态还原 ShadowWraith 与 FrostyStash 的行为",
+    "source": "Microsoft Threat Intelligence",
+    "source_type": "安全厂商研究团队",
+    "content_type": "恶意代码逆向分析",
+    "published_at": "2026-12-11",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+    "topics": [
+      "恶意代码分析",
+      ".NET",
+      "跨进程通信"
+    ],
+    "summary": "微软依据具名样本分析模块化 .NET 后门，并说明通信组件和执行组件怎样通过桥接进程协调，帮助把分散行为还原为完整任务链。",
+    "highlights": [
+      "ShadowWraith 在内存中编译接收的代码，通信经过可配置保护层；分析明确给出所选样本哈希。",
+      "FrostyStash 用桥接进程协调网络与系统组件，借助 SQLite 队列和 Windows 消息传递任务与结果。",
+      "FrostyMorph 从程序集元数据取得解码材料；文章链接公开去混淆工具，便于进一步核验所述机制。"
+    ],
+    "evidence_basis": "指定哈希样本的代码逆向、组件通信图、协议结构与 IOC；另引用 Google 的既有分析。",
+    "limitations": "本次未取得或运行恶意样本；技术描述限定于报告中的版本。Storm-2453 与 Secret Blizzard 的子群对应被微软标为中等置信度，受害范围也来自厂商调查。",
+    "commercial_interest": "发布方销售 Defender 与 Security Copilot，文中产品检测能力未获独立对照验证。"
+  }
 ]

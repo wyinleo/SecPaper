@@ -48,3 +48,17 @@ class InstitutionGroupingTest(unittest.TestCase):
         registry['institutions']['a'].pop('parent_source')
         with self.assertRaises(ValueError):
             build.institution_roots(registry)
+
+    def test_scholar_alias_round_trip_preserves_identity(self):
+        for name in ['J. Zico Kolter', 'Zico Kolter']:
+            with self.subTest(name=name):
+                rows = build.parse_affiliations(
+                    'Carnegie Mellon University：' + name, self.registry, [name])
+                normalized = build.format_affiliations(rows)
+                result = build.parse_affiliations(normalized, self.registry, [name])
+                author = result[0]['authors'][0]
+                self.assertEqual(author['id'], 'j-zico-kolter-cmu')
+                self.assertEqual(author['publication_name'], name)
+        with self.assertRaisesRegex(ValueError, 'does not match'):
+            build.parse_affiliations(
+                'Carnegie Mellon University：Zico Kolter', self.registry, ['Kun Wang'])

@@ -58,9 +58,10 @@ class CcfEligibilityTest(unittest.TestCase):
         payload = build.build_payload()
         public = {p['id'] for p in payload['papers']}
         self.assertEqual(public, {p['id'] for p in index} - excluded)
-        self.assertEqual(len(public), 197)
+        # The W50 correction established this baseline; later issues may grow it.
+        self.assertGreaterEqual(len(public), 197)
         self.assertEqual({p['id'] for p in payload['academic']['publications']}, public)
-        self.assertEqual(payload['academic']['coverage']['scored_top_venue_papers'], 194)
+        self.assertGreaterEqual(payload['academic']['coverage']['scored_top_venue_papers'], 194)
         for week in payload['weeks']:
             self.assertEqual(week['count'], sum(p['week'] == week['id'] for p in payload['papers']))
         with tempfile.TemporaryDirectory() as directory:
@@ -103,3 +104,5 @@ class CcfEligibilityTest(unittest.TestCase):
         self.assertIsNone(build.accepted_venue_group({'status': 'accepted-workshop', 'venues': ['NeurIPS 2026']}))
         self.assertIsNone(build.accepted_venue_group({'status': 'accepted', 'venues': ['Findings of ACL 2026']}))
         self.assertEqual(build.accepted_venue_group({'status': 'accepted', 'venues': ['USENIX OSDI 2026']}), 'software')
+        # SIGMOD is eligible for publication but outside the three scored groups.
+        self.assertIsNone(build.accepted_venue_group({'status': 'accepted', 'venues': ['SIGMOD 2027']}))

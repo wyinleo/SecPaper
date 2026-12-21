@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T09:40:40+08:00",
+  "generated_at": "2026-12-21T10:51:43+08:00",
   "coverage": {
     "basis": "SecPaper 已收录且周报中具有可解析“单位与作者”字段的论文",
     "score_definition": "年度评价分数为库内经正式接收核验的网络与信息安全、软件工程与系统、人工智能领域 CCF-A 会议论文数；当前是已核验下界，不代表单位完整产出。",
-    "indexed_papers": 207,
-    "papers_with_affiliations": 207,
-    "scored_top_venue_papers": 202
+    "indexed_papers": 217,
+    "papers_with_affiliations": 217,
+    "scored_top_venue_papers": 209
   },
   "categories": [
     {
@@ -135,6 +135,7 @@
         "neurips25-nie-secodeplt",
         "osdi26-cottone-acumen",
         "osdi26-liu-osprey",
+        "osdi26-zhang-policies",
         "usenix-sec26-kim-agentic",
         "usenix-sec26-zhang-resume-injection"
       ],
@@ -146,10 +147,12 @@
         "Darya Kaviani",
         "David Wagner",
         "Dawn Song",
+        "Dev Bali",
         "Emil Stefanov",
         "Erika Chin",
         "Evelyn Koo",
         "Jacob Steinhardt",
+        "Jamison Kerney",
         "Juhee Kim",
         "Kevin Cheang",
         "Natacha Crooks",
@@ -158,23 +161,25 @@
         "Norman Mu",
         "Raluca Ada Popa",
         "Scott Emmons",
+        "Scott Shenker",
         "Steve Hanna",
         "Stuart Russell",
+        "Wen Zhang",
         "Will Giorza",
         "Zhun Wang"
       ],
       "annual_scores": {
+        "2026": {
+          "security": 2,
+          "software": 4,
+          "ai": 0,
+          "total": 6
+        },
         "2013": {
           "security": 1,
           "software": 0,
           "ai": 0,
           "total": 1
-        },
-        "2026": {
-          "security": 2,
-          "software": 3,
-          "ai": 0,
-          "total": 5
         },
         "2023": {
           "security": 0,
@@ -201,7 +206,7 @@
           "total": 1
         }
       },
-      "verified_score": 11
+      "verified_score": 12
     },
     {
       "id": "tsinghua-university",
@@ -343,6 +348,71 @@
       "verified_score": 9
     },
     {
+      "id": "eth-zurich",
+      "name": "ETH Zurich",
+      "country_code": "CHE",
+      "affiliation_names": [
+        "ETH Zurich"
+      ],
+      "papers": [
+        "ccs26-hublet-lex",
+        "ccs26-szwajcok-meme-coin-factories",
+        "ieee-sp26-arquint-diodon",
+        "ieee-sp26-dutly-aex-nstep",
+        "ieee-sp26-graf-vmscape",
+        "ieee-sp26-xu-resolver-profiler",
+        "neurips24-debenedetti-agentdojo",
+        "usenix-sec26-lermen-deanonymization",
+        "usenix-sec26-xu-dalens"
+      ],
+      "scholars": [
+        "Adrian Perrig",
+        "Ali Hajiabadi",
+        "Daniel Paleka",
+        "David Basin",
+        "Edoardo Debenedetti",
+        "Florian Tramèr",
+        "François Hublet",
+        "Friederike Groschupp",
+        "Ivan Puddu",
+        "Jakob Merane",
+        "Jean-Claude Graf",
+        "Jie Zhang",
+        "Jonas Degelo",
+        "Joshua Swanson",
+        "Kari Kostiainen",
+        "Kaveh Razavi",
+        "Linard Arquint",
+        "Liwen Xu",
+        "Luca Beurer-Kellner",
+        "Marc Fischer",
+        "Michael Aerni",
+        "Mislav Balunovic",
+        "Nicolas Dutly",
+        "Nicolas Szwajcok",
+        "Peter Müller",
+        "Sandro Rüegge",
+        "Srdjan Čapkun",
+        "Wei-En Hsieh",
+        "Zechao Cai"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 8,
+          "software": 0,
+          "ai": 0,
+          "total": 8
+        },
+        "2024": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 9
+    },
+    {
       "id": "ruhr-university-bochum",
       "name": "Ruhr University Bochum",
       "country_code": "DEU",
@@ -469,59 +539,51 @@
       "verified_score": 8
     },
     {
-      "id": "eth-zurich",
-      "name": "ETH Zurich",
-      "country_code": "CHE",
+      "id": "national-university-of-singapore",
+      "name": "National University of Singapore",
+      "country_code": "SGP",
       "affiliation_names": [
-        "ETH Zurich"
+        "National University of Singapore"
       ],
       "papers": [
-        "ccs26-szwajcok-meme-coin-factories",
-        "ieee-sp26-arquint-diodon",
-        "ieee-sp26-dutly-aex-nstep",
-        "ieee-sp26-graf-vmscape",
-        "ieee-sp26-xu-resolver-profiler",
-        "neurips24-debenedetti-agentdojo",
-        "usenix-sec26-lermen-deanonymization",
-        "usenix-sec26-xu-dalens"
+        "acl26-li-contextlens",
+        "ccs17-boehme-aflgo",
+        "ccs26-liu-drip",
+        "icml26-yu-bkdattr",
+        "ieee-sp26-luo-agentic-concolic",
+        "ieee-sp26-zhang-appare",
+        "ndss26-xiao-modelspy",
+        "oopsla26-cao-sevdf"
       ],
       "scholars": [
-        "Adrian Perrig",
-        "Ali Hajiabadi",
-        "Daniel Paleka",
-        "Edoardo Debenedetti",
-        "Florian Tramèr",
-        "Friederike Groschupp",
-        "Ivan Puddu",
-        "Jean-Claude Graf",
-        "Jie Zhang",
-        "Joshua Swanson",
-        "Kari Kostiainen",
-        "Kaveh Razavi",
-        "Linard Arquint",
-        "Liwen Xu",
-        "Luca Beurer-Kellner",
-        "Marc Fischer",
-        "Michael Aerni",
-        "Mislav Balunovic",
-        "Nicolas Dutly",
-        "Nicolas Szwajcok",
-        "Peter Müller",
-        "Sandro Rüegge",
-        "Srdjan Čapkun",
-        "Zechao Cai"
+        "Abhik Roychoudhury",
+        "Chuqi Zhang",
+        "Dylan Wolff",
+        "Huan Zhao",
+        "Jin Song Dong",
+        "Manh-Dung Nguyen",
+        "Marcel Böhme",
+        "Soundarya Ramesh",
+        "Van-Thuan Pham",
+        "Yeqi Fu",
+        "Yueming Jin",
+        "Yulin Chen",
+        "Zhengxiong Luo",
+        "Zhenkai Liang",
+        "Zhiyong Huang",
+        "刘若凡"
       ],
       "annual_scores": {
         "2026": {
-          "security": 7,
-          "software": 0,
-          "ai": 0,
+          "security": 4,
+          "software": 1,
+          "ai": 2,
           "total": 7
         },
-        "2024": {
-          "security": 0,
+        "2017": {
+          "security": 1,
           "software": 0,
-          "ai": 1,
+          "ai": 0,
           "total": 1
         }
       },
@@ -595,55 +657,6 @@
         }
       },
       "verified_score": 8
-    },
-    {
-      "id": "national-university-of-singapore",
-      "name": "National University of Singapore",
-      "country_code": "SGP",
-      "affiliation_names": [
-        "National University of Singapore"
-      ],
-      "papers": [
-        "ccs17-boehme-aflgo",
-        "ccs26-liu-drip",
-        "icml26-yu-bkdattr",
-        "ieee-sp26-luo-agentic-concolic",
-        "ieee-sp26-zhang-appare",
-        "ndss26-xiao-modelspy",
-        "oopsla26-cao-sevdf"
-      ],
-      "scholars": [
-        "Abhik Roychoudhury",
-        "Chuqi Zhang",
-        "Dylan Wolff",
-        "Huan Zhao",
-        "Jin Song Dong",
-        "Manh-Dung Nguyen",
-        "Marcel Böhme",
-        "Soundarya Ramesh",
-        "Van-Thuan Pham",
-        "Yeqi Fu",
-        "Yueming Jin",
-        "Zhengxiong Luo",
-        "Zhenkai Liang",
-        "Zhiyong Huang",
-        "刘若凡"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 4,
-          "software": 1,
-          "ai": 1,
-          "total": 6
-        },
-        "2017": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 7
     },
     {
       "id": "shandong-university",
@@ -1004,6 +1017,46 @@
       "verified_score": 5
     },
     {
+      "id": "georgia-tech",
+      "name": "Georgia Institute of Technology",
+      "country_code": "USA",
+      "affiliation_names": [
+        "Georgia Institute of Technology"
+      ],
+      "papers": [
+        "ieee-sp26-ersoy-dark-patterns",
+        "sp26-munyendo-advice",
+        "usenix-sec18-yun-qsym",
+        "usenix-sec26-kumar-tile"
+      ],
+      "scholars": [
+        "Akshaya Kumar",
+        "Anna Raymaker",
+        "Insu Yun",
+        "Meng Xu",
+        "Michael A. Specter",
+        "Muhammad Ibrahim",
+        "Sangho Lee",
+        "Taesoo Kim",
+        "Veronica A. Rivera"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 3,
+          "software": 0,
+          "ai": 0,
+          "total": 3
+        },
+        "2018": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 4
+    },
+    {
       "id": "google",
       "name": "Google",
       "country_code": "",
@@ -1064,6 +1117,44 @@
         "Sayon Duttagupta",
         "Seppe Wyns",
         "Tim Vlummens"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 4,
+          "software": 0,
+          "ai": 0,
+          "total": 4
+        }
+      },
+      "verified_score": 4
+    },
+    {
+      "id": "mpi-security-privacy",
+      "name": "Max Planck Institute for Security and Privacy",
+      "country_code": "DEU",
+      "affiliation_names": [
+        "Max Planck Institute for Security and Privacy"
+      ],
+      "papers": [
+        "ieee-sp26-wang-smufuzz",
+        "ndss26-wang-anota",
+        "sp26-munyendo-advice",
+        "usenix-sec26-klix-silicon-heist"
+      ],
+      "scholars": [
+        "Christof Paar",
+        "Collins W. Munyendo",
+        "Emmanuel Tweneboah",
+        "Felix Hahn",
+        "Jackie Hu",
+        "Maik Ender",
+        "Marcos Silva",
+        "Nils Albartus",
+        "Simon Klix",
+        "Thorsten Holz",
+        "Veronica A. Rivera",
+        "Yixin Zou",
+        "Yue Deng"
       ],
       "annual_scores": {
         "2026": {
@@ -1237,6 +1328,44 @@
       "verified_score": 4
     },
     {
+      "id": "beihang-university",
+      "name": "北京航空航天大学",
+      "country_code": "CHN",
+      "affiliation_names": [
+        "北京航空航天大学"
+      ],
+      "papers": [
+        "aaai26-wang-mcptox",
+        "acl26-li-contextlens",
+        "cvpr26-lu-argus",
+        "cvpr26-ying-agentsafe"
+      ],
+      "scholars": [
+        "Aishan Liu",
+        "Guanquan Shi",
+        "Hao Peng",
+        "Haohua Du",
+        "Haoran Li",
+        "Jinyang Guo",
+        "Le Wang",
+        "Xianglong Liu",
+        "Yanting Wang",
+        "Yisong Xiao",
+        "Yuqing Ma",
+        "Zonghao Ying",
+        "李浩然"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 4,
+          "total": 4
+        }
+      },
+      "verified_score": 4
+    },
+    {
       "id": "hust",
       "name": "华中科技大学",
       "country_code": "CHN",
@@ -1315,6 +1444,90 @@
         }
       },
       "verified_score": 4
+    },
+    {
+      "id": "hkust",
+      "name": "香港科技大學",
+      "country_code": "CHN",
+      "affiliation_names": [
+        "香港科技大學"
+      ],
+      "papers": [
+        "acl26-li-contextlens",
+        "ieee-sp26-wang-jailbreak-guardrails",
+        "sp26-munyendo-advice",
+        "usenix-sec26-wang-masleak"
+      ],
+      "scholars": [
+        "Hong Ting Tsang",
+        "Huihao Jing",
+        "Liwen Wang",
+        "Shing-Chi Cheung",
+        "Shuai Wang",
+        "Tsz Ho Li",
+        "Wenbin Hu",
+        "Xunguang Wang",
+        "Yue Deng",
+        "Zhenlan Ji",
+        "Zongjie Li",
+        "Zongyi Lyu",
+        "宋陽秋",
+        "李浩然",
+        "韓斯睿"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 3,
+          "software": 0,
+          "ai": 1,
+          "total": 4
+        }
+      },
+      "verified_score": 4
+    },
+    {
+      "id": "university-luxembourg",
+      "name": "University of Luxembourg",
+      "country_code": "LUX",
+      "affiliation_names": [
+        "University of Luxembourg"
+      ],
+      "papers": [
+        "issta16-li-droidra",
+        "issta26-alecci-secrets-unlocked",
+        "pldi14-arzt-flowdroid",
+        "tosem26-alecci-taskflow"
+      ],
+      "scholars": [
+        "Alexandre Bartel",
+        "Jacques Klein",
+        "Jordan Samhi",
+        "Li Li",
+        "Marco Alecci",
+        "Tegawendé F. Bissyandé",
+        "Yves Le Traon"
+      ],
+      "annual_scores": {
+        "2014": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        },
+        "2016": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        },
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 3
     },
     {
       "id": "csiro",
@@ -1422,44 +1635,6 @@
       "verified_score": 3
     },
     {
-      "id": "georgia-tech",
-      "name": "Georgia Institute of Technology",
-      "country_code": "USA",
-      "affiliation_names": [
-        "Georgia Institute of Technology"
-      ],
-      "papers": [
-        "ieee-sp26-ersoy-dark-patterns",
-        "usenix-sec18-yun-qsym",
-        "usenix-sec26-kumar-tile"
-      ],
-      "scholars": [
-        "Akshaya Kumar",
-        "Anna Raymaker",
-        "Insu Yun",
-        "Meng Xu",
-        "Michael A. Specter",
-        "Muhammad Ibrahim",
-        "Sangho Lee",
-        "Taesoo Kim"
-      ],
-      "annual_scores": {
-        "2018": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        },
-        "2026": {
-          "security": 2,
-          "software": 0,
-          "ai": 0,
-          "total": 2
-        }
-      },
-      "verified_score": 3
-    },
-    {
       "id": "imperial-global-singapore",
       "name": "Imperial Global Singapore",
       "country_code": "SGP",
@@ -1520,36 +1695,6 @@
           "software": 0,
           "ai": 0,
           "total": 2
-        }
-      },
-      "verified_score": 3
-    },
-    {
-      "id": "mpi-security-privacy",
-      "name": "Max Planck Institute for Security and Privacy",
-      "country_code": "DEU",
-      "affiliation_names": [
-        "Max Planck Institute for Security and Privacy"
-      ],
-      "papers": [
-        "ieee-sp26-wang-smufuzz",
-        "ndss26-wang-anota",
-        "usenix-sec26-klix-silicon-heist"
-      ],
-      "scholars": [
-        "Christof Paar",
-        "Felix Hahn",
-        "Maik Ender",
-        "Nils Albartus",
-        "Simon Klix",
-        "Thorsten Holz"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 3,
-          "software": 0,
-          "ai": 0,
-          "total": 3
         }
       },
       "verified_score": 3
@@ -1828,79 +1973,40 @@
       "verified_score": 3
     },
     {
-      "id": "university-luxembourg",
-      "name": "University of Luxembourg",
-      "country_code": "LUX",
-      "affiliation_names": [
-        "University of Luxembourg"
-      ],
-      "papers": [
-        "issta16-li-droidra",
-        "issta26-alecci-secrets-unlocked",
-        "pldi14-arzt-flowdroid"
-      ],
-      "scholars": [
-        "Alexandre Bartel",
-        "Jacques Klein",
-        "Jordan Samhi",
-        "Li Li",
-        "Marco Alecci",
-        "Tegawendé F. Bissyandé",
-        "Yves Le Traon"
-      ],
-      "annual_scores": {
-        "2014": {
-          "security": 0,
-          "software": 1,
-          "ai": 0,
-          "total": 1
-        },
-        "2016": {
-          "security": 0,
-          "software": 1,
-          "ai": 0,
-          "total": 1
-        },
-        "2026": {
-          "security": 0,
-          "software": 1,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 3
-    },
-    {
-      "id": "beihang-university",
-      "name": "北京航空航天大学",
+      "id": "ucas",
+      "name": "中国科学院大学",
       "country_code": "CHN",
       "affiliation_names": [
-        "北京航空航天大学"
+        "中国科学院大学",
+        "中国科学院大学网络空间安全学院"
       ],
       "papers": [
-        "aaai26-wang-mcptox",
-        "cvpr26-lu-argus",
-        "cvpr26-ying-agentsafe"
+        "fse26-guo-bcs",
+        "ndss26-hao-pathprob",
+        "usenix-sec26-liu-picklecloak"
       ],
       "scholars": [
-        "Aishan Liu",
-        "Guanquan Shi",
-        "Hao Peng",
-        "Haohua Du",
-        "Haoran Li",
-        "Jinyang Guo",
-        "Le Wang",
-        "Xianglong Liu",
-        "Yanting Wang",
-        "Yisong Xiao",
-        "Yuqing Ma",
-        "Zonghao Ying"
+        "Chaopeng Dong",
+        "Guozhu Meng",
+        "Hong Li",
+        "Hongsong Zhu",
+        "Jie Liu",
+        "Jingdong Guo",
+        "Kai Chen",
+        "Lu Zhou",
+        "Shuaiyin Yao",
+        "Tong Liu",
+        "Yimo Ren",
+        "Yingqian Hao",
+        "Yuxuan Chen",
+        "李彦彪",
+        "邹慧"
       ],
       "annual_scores": {
         "2026": {
-          "security": 0,
-          "software": 0,
-          "ai": 3,
+          "security": 2,
+          "software": 1,
+          "ai": 0,
           "total": 3
         }
       },
@@ -2024,6 +2130,75 @@
         }
       },
       "verified_score": 3
+    },
+    {
+      "id": "singapore-management-university",
+      "name": "Singapore Management University",
+      "country_code": "SGP",
+      "affiliation_names": [
+        "Singapore Management University"
+      ],
+      "papers": [
+        "ase26-guo-npm-detectors",
+        "issta26-chen-insecure-memory",
+        "tosem26-irsan-patches"
+      ],
+      "scholars": [
+        "David Lo",
+        "Eng Lieh Ouh",
+        "Ferdian Thung",
+        "Huihui Huang",
+        "Ivana Clairine Irsan",
+        "Lwin Khin Shar",
+        "Ratnadira Widyasari",
+        "Shiwen Song",
+        "Weifeng Sun",
+        "Yikun Li"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 2,
+          "ai": 0,
+          "total": 2
+        }
+      },
+      "verified_score": 2
+    },
+    {
+      "id": "university-toronto",
+      "name": "University of Toronto",
+      "country_code": "CAN",
+      "affiliation_names": [
+        "University of Toronto"
+      ],
+      "papers": [
+        "ccs26-zhou-porta",
+        "ieee-sp26-li-cosmic",
+        "tosem26-sridharkumar-protracted"
+      ],
+      "scholars": [
+        "Arjun Sridharkumar",
+        "Ilya Grishchenko",
+        "Lisa Austin",
+        "Safwat Hassan",
+        "Sara Al Hajj Ibrahim",
+        "Shurui Zhou",
+        "Wenjun Qiu",
+        "Xiangyu Guo",
+        "Yuliang Wang",
+        "Zixu Zhou",
+        "李云峰"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 2,
+          "software": 0,
+          "ai": 0,
+          "total": 2
+        }
+      },
+      "verified_score": 2
     },
     {
       "id": "aarhus-university",
@@ -2167,6 +2342,31 @@
           "software": 0,
           "ai": 0,
           "total": 1
+        }
+      },
+      "verified_score": 2
+    },
+    {
+      "id": "georgetown-university",
+      "name": "Georgetown University",
+      "country_code": "USA",
+      "affiliation_names": [
+        "Georgetown University"
+      ],
+      "papers": [
+        "ieee-sp26-wu-agent-permissions",
+        "sp26-munyendo-advice"
+      ],
+      "scholars": [
+        "Elissa M. Redmiles",
+        "Tadayoshi Kohno"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 2,
+          "software": 0,
+          "ai": 0,
+          "total": 2
         }
       },
       "verified_score": 2
@@ -2328,6 +2528,32 @@
       "verified_score": 2
     },
     {
+      "id": "indiana-university",
+      "name": "Indiana University",
+      "country_code": "USA",
+      "affiliation_names": [
+        "Indiana University"
+      ],
+      "papers": [
+        "acl26-pham-parasite",
+        "sp26-munyendo-advice"
+      ],
+      "scholars": [
+        "Karen Sowon",
+        "Thai Le",
+        "Viet Pham"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 1,
+          "total": 2
+        }
+      },
+      "verified_score": 2
+    },
+    {
       "id": "korea-university",
       "name": "Korea University",
       "country_code": "KOR",
@@ -2423,6 +2649,39 @@
       "verified_score": 2
     },
     {
+      "id": "new-york-university",
+      "name": "New York University",
+      "country_code": "USA",
+      "affiliation_names": [
+        "New York University"
+      ],
+      "papers": [
+        "aaai26-shao-offensive-agents",
+        "osdi26-zhang-policies"
+      ],
+      "scholars": [
+        "Aurojit Panda",
+        "Farshad Khorrami",
+        "Haoran Xi",
+        "Kimberly Milner",
+        "Meet Udeshi",
+        "Minghao Shao",
+        "Prashanth Krishnamurthy",
+        "Ramesh Karri",
+        "Saksham Aggarwal",
+        "Venkata Sai Charan Putrevu"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 1,
+          "total": 2
+        }
+      },
+      "verified_score": 2
+    },
+    {
       "id": "oregon-state-university",
       "name": "Oregon State University",
       "country_code": "USA",
@@ -2449,32 +2708,6 @@
           "software": 0,
           "ai": 0,
           "total": 1
-        }
-      },
-      "verified_score": 2
-    },
-    {
-      "id": "singapore-management-university",
-      "name": "Singapore Management University",
-      "country_code": "SGP",
-      "affiliation_names": [
-        "Singapore Management University"
-      ],
-      "papers": [
-        "ase26-guo-npm-detectors",
-        "issta26-chen-insecure-memory"
-      ],
-      "scholars": [
-        "David Lo",
-        "Shiwen Song",
-        "Weifeng Sun"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 0,
-          "software": 2,
-          "ai": 0,
-          "total": 2
         }
       },
       "verified_score": 2
@@ -3037,35 +3270,6 @@
       "verified_score": 2
     },
     {
-      "id": "university-toronto",
-      "name": "University of Toronto",
-      "country_code": "CAN",
-      "affiliation_names": [
-        "University of Toronto"
-      ],
-      "papers": [
-        "ccs26-zhou-porta",
-        "ieee-sp26-li-cosmic"
-      ],
-      "scholars": [
-        "Ilya Grishchenko",
-        "Lisa Austin",
-        "Wenjun Qiu",
-        "Xiangyu Guo",
-        "Zixu Zhou",
-        "李云峰"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 2,
-          "software": 0,
-          "ai": 0,
-          "total": 2
-        }
-      },
-      "verified_score": 2
-    },
-    {
       "id": "university-of-vienna",
       "name": "University of Vienna",
       "country_code": "AUT",
@@ -3357,39 +3561,6 @@
       "verified_score": 2
     },
     {
-      "id": "ucas",
-      "name": "中国科学院大学",
-      "country_code": "CHN",
-      "affiliation_names": [
-        "中国科学院大学网络空间安全学院"
-      ],
-      "papers": [
-        "fse26-guo-bcs",
-        "usenix-sec26-liu-picklecloak"
-      ],
-      "scholars": [
-        "Chaopeng Dong",
-        "Guozhu Meng",
-        "Hong Li",
-        "Hongsong Zhu",
-        "Jie Liu",
-        "Jingdong Guo",
-        "Kai Chen",
-        "Shuaiyin Yao",
-        "Tong Liu",
-        "Yimo Ren"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 1,
-          "ai": 0,
-          "total": 2
-        }
-      },
-      "verified_score": 2
-    },
-    {
       "id": "nanjing-university",
       "name": "南京大学",
       "country_code": "CHN",
@@ -3560,36 +3731,6 @@
       "verified_score": 2
     },
     {
-      "id": "hkust",
-      "name": "香港科技大學",
-      "country_code": "CHN",
-      "affiliation_names": [
-        "香港科技大學"
-      ],
-      "papers": [
-        "ieee-sp26-wang-jailbreak-guardrails",
-        "usenix-sec26-wang-masleak"
-      ],
-      "scholars": [
-        "Liwen Wang",
-        "Shing-Chi Cheung",
-        "Shuai Wang",
-        "Xunguang Wang",
-        "Zhenlan Ji",
-        "Zongjie Li",
-        "Zongyi Lyu"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 2,
-          "software": 0,
-          "ai": 0,
-          "total": 2
-        }
-      },
-      "verified_score": 2
-    },
-    {
       "id": "brown-university",
       "name": "Brown University",
       "country_code": "USA",
@@ -3639,6 +3780,31 @@
           "security": 1,
           "software": 0,
           "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
+      "id": "university-sydney",
+      "name": "The University of Sydney",
+      "country_code": "AUS",
+      "affiliation_names": [
+        "The University of Sydney"
+      ],
+      "papers": [
+        "cvpr26-ying-agentsafe",
+        "tosem26-irsan-patches"
+      ],
+      "scholars": [
+        "Hong Jin Kang",
+        "Zhenfei Yin"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
           "total": 1
         }
       },
@@ -3909,6 +4075,29 @@
       "verified_score": 1
     },
     {
+      "id": "boston-college",
+      "name": "Boston College",
+      "country_code": "USA",
+      "affiliation_names": [
+        "Boston College"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "scholars": [
+        "Francisco Marmolejo-Cossio"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
       "id": "boston-university",
       "name": "Boston University",
       "country_code": "USA",
@@ -4146,6 +4335,29 @@
       "verified_score": 1
     },
     {
+      "id": "federal-center-for-technological-education-of-minas-gerais",
+      "name": "Federal Center for Technological Education of Minas Gerais",
+      "country_code": "BRA",
+      "affiliation_names": [
+        "Federal Center for Technological Education of Minas Gerais"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "scholars": [
+        "Marcos Silva"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
       "id": "florida-international-university",
       "name": "Florida International University",
       "country_code": "USA",
@@ -4251,29 +4463,6 @@
       "scholars": [
         "Evgenios M. Kornaropoulos",
         "Giuseppe Ateniese"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1
-    },
-    {
-      "id": "georgetown-university",
-      "name": "Georgetown University",
-      "country_code": "USA",
-      "affiliation_names": [
-        "Georgetown University"
-      ],
-      "papers": [
-        "ieee-sp26-wu-agent-permissions"
-      ],
-      "scholars": [
-        "Tadayoshi Kohno"
       ],
       "annual_scores": {
         "2026": {
@@ -4504,6 +4693,53 @@
       "verified_score": 1
     },
     {
+      "id": "indian-institute-of-information-technology-kottayam",
+      "name": "Indian Institute of Information Technology Kottayam",
+      "country_code": "IND",
+      "affiliation_names": [
+        "Indian Institute of Information Technology Kottayam"
+      ],
+      "papers": [
+        "usenix-sec26-badola-anchors"
+      ],
+      "scholars": [
+        "Ashita Gupta"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
+      "id": "indian-institute-of-technology-gandhinagar",
+      "name": "Indian Institute of Technology Gandhinagar",
+      "country_code": "IND",
+      "affiliation_names": [
+        "Indian Institute of Technology Gandhinagar"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "scholars": [
+        "Abhishek Bichhawat",
+        "Gayatri Priyadarsini Kancherla"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
       "id": "iit-kanpur",
       "name": "Indian Institute of Technology Kanpur",
       "country_code": "IND",
@@ -4527,24 +4763,48 @@
       "verified_score": 1
     },
     {
-      "id": "indiana-university",
-      "name": "Indiana University",
-      "country_code": "USA",
+      "id": "indian-institute-of-technology-kharagpur",
+      "name": "Indian Institute of Technology Kharagpur",
+      "country_code": "IND",
       "affiliation_names": [
-        "Indiana University"
+        "Indian Institute of Technology Kharagpur"
       ],
       "papers": [
-        "acl26-pham-parasite"
+        "usenix-sec26-badola-anchors"
       ],
       "scholars": [
-        "Thai Le",
-        "Viet Pham"
+        "Mainack Mondal",
+        "Rajdeep Ghosh"
       ],
       "annual_scores": {
         "2026": {
-          "security": 0,
+          "security": 1,
           "software": 0,
-          "ai": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
+      "id": "indian-institute-of-technology-madras",
+      "name": "Indian Institute of Technology Madras",
+      "country_code": "IND",
+      "affiliation_names": [
+        "Indian Institute of Technology Madras"
+      ],
+      "papers": [
+        "usenix-sec26-badola-anchors"
+      ],
+      "scholars": [
+        "Chester Rebeiro",
+        "Ritwik Badola"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
           "total": 1
         }
       },
@@ -4638,6 +4898,29 @@
         "2026": {
           "security": 1,
           "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
+      "id": "international-computer-science-institute",
+      "name": "International Computer Science Institute",
+      "country_code": "USA",
+      "affiliation_names": [
+        "International Computer Science Institute"
+      ],
+      "papers": [
+        "osdi26-zhang-policies"
+      ],
+      "scholars": [
+        "Scott Shenker"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
           "ai": 0,
           "total": 1
         }
@@ -4778,6 +5061,30 @@
         "Ruba Abu-Salma",
         "Shijing He",
         "Xiao Zhan"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
+      "id": "lahore-university-of-management-sciences",
+      "name": "Lahore University of Management Sciences",
+      "country_code": "PAK",
+      "affiliation_names": [
+        "Lahore University of Management Sciences"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "scholars": [
+        "Amna Shahnawaz",
+        "Maryam Mustafa"
       ],
       "annual_scores": {
         "2026": {
@@ -5104,37 +5411,6 @@
       "verified_score": 1
     },
     {
-      "id": "new-york-university",
-      "name": "New York University",
-      "country_code": "USA",
-      "affiliation_names": [
-        "New York University"
-      ],
-      "papers": [
-        "aaai26-shao-offensive-agents"
-      ],
-      "scholars": [
-        "Farshad Khorrami",
-        "Haoran Xi",
-        "Kimberly Milner",
-        "Meet Udeshi",
-        "Minghao Shao",
-        "Prashanth Krishnamurthy",
-        "Ramesh Karri",
-        "Saksham Aggarwal",
-        "Venkata Sai Charan Putrevu"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 0,
-          "software": 0,
-          "ai": 1,
-          "total": 1
-        }
-      },
-      "verified_score": 1
-    },
-    {
       "id": "nyu-abu-dhabi",
       "name": "New York University Abu Dhabi",
       "country_code": "ARE",
@@ -5448,6 +5724,29 @@
       "verified_score": 1
     },
     {
+      "id": "sabanc-university",
+      "name": "Sabancı University",
+      "country_code": "TUR",
+      "affiliation_names": [
+        "Sabancı University"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "scholars": [
+        "Dilara Keküllüoğlu"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
       "id": "samsung-research-america",
       "name": "Samsung Research America",
       "country_code": "",
@@ -5716,6 +6015,52 @@
       "verified_score": 1
     },
     {
+      "id": "the-college-of-michoacan",
+      "name": "The College of Michoacán",
+      "country_code": "MEX",
+      "affiliation_names": [
+        "The College of Michoacán"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "scholars": [
+        "Maria Rosario Niniz Silva"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
+      "id": "the-george-washington-university",
+      "name": "The George Washington University",
+      "country_code": "USA",
+      "affiliation_names": [
+        "The George Washington University"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "scholars": [
+        "Collins W. Munyendo"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
       "id": "university-british-columbia",
       "name": "The University of British Columbia",
       "country_code": "CAN",
@@ -5734,29 +6079,6 @@
           "security": 0,
           "software": 1,
           "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1
-    },
-    {
-      "id": "university-sydney",
-      "name": "The University of Sydney",
-      "country_code": "AUS",
-      "affiliation_names": [
-        "The University of Sydney"
-      ],
-      "papers": [
-        "cvpr26-ying-agentsafe"
-      ],
-      "scholars": [
-        "Zhenfei Yin"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 0,
-          "software": 0,
-          "ai": 1,
           "total": 1
         }
       },
@@ -5949,6 +6271,29 @@
       "verified_score": 1
     },
     {
+      "id": "university-of-copenhagen",
+      "name": "University of Copenhagen",
+      "country_code": "DNK",
+      "affiliation_names": [
+        "University of Copenhagen"
+      ],
+      "papers": [
+        "ccs26-hublet-lex"
+      ],
+      "scholars": [
+        "Srđan Krstić"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
       "id": "university-edinburgh",
       "name": "University of Edinburgh",
       "country_code": "GBR",
@@ -6043,6 +6388,29 @@
       "verified_score": 1
     },
     {
+      "id": "university-of-ibadan",
+      "name": "University of Ibadan",
+      "country_code": "NGA",
+      "affiliation_names": [
+        "University of Ibadan"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "scholars": [
+        "Mercy Omeiza"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
       "id": "university-of-massachusetts",
       "name": "University of Massachusetts",
       "country_code": "USA",
@@ -6078,6 +6446,29 @@
       "scholars": [
         "Christopher Morales",
         "Xinwen Fu"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
+      "id": "university-of-michigan",
+      "name": "University of Michigan",
+      "country_code": "USA",
+      "affiliation_names": [
+        "University of Michigan"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "scholars": [
+        "Jackie Hu"
       ],
       "annual_scores": {
         "2026": {
@@ -6430,6 +6821,29 @@
       "verified_score": 1
     },
     {
+      "id": "vinuniversity",
+      "name": "VinUniversity",
+      "country_code": "VNM",
+      "affiliation_names": [
+        "VinUniversity"
+      ],
+      "papers": [
+        "cvpr26-jianglin-tridf"
+      ],
+      "scholars": [
+        "鄭文皇"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
       "id": "virtue-ai",
       "name": "VirtueAI",
       "country_code": "",
@@ -6672,6 +7086,33 @@
       "verified_score": 1
     },
     {
+      "id": "cnic-cas",
+      "name": "中国科学院计算机网络信息中心",
+      "country_code": "CHN",
+      "affiliation_names": [
+        "中国科学院计算机网络信息中心"
+      ],
+      "papers": [
+        "ndss26-hao-pathprob"
+      ],
+      "scholars": [
+        "Lu Zhou",
+        "Yingqian Hao",
+        "Yuxuan Chen",
+        "李彦彪",
+        "邹慧"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
       "id": "advanced-computing-intelligence-engineering-lab",
       "name": "先进计算与智能工程实验室",
       "country_code": "CHN",
@@ -6865,6 +7306,29 @@
       "verified_score": 1
     },
     {
+      "id": "jilin-university",
+      "name": "吉林大学",
+      "country_code": "CHN",
+      "affiliation_names": [
+        "吉林大学"
+      ],
+      "papers": [
+        "cvpr26-jianglin-tridf"
+      ],
+      "scholars": [
+        "Hongxia Xie"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
       "id": "harbin-institute-technology-shenzhen",
       "name": "哈尔滨工业大学（深圳）",
       "country_code": "CHN",
@@ -6876,6 +7340,63 @@
       ],
       "scholars": [
         "张民"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
+      "id": "ntu-taiwan",
+      "name": "國立臺灣大學",
+      "country_code": "CHN",
+      "affiliation_names": [
+        "國立臺灣大學"
+      ],
+      "papers": [
+        "cvpr26-jianglin-tridf"
+      ],
+      "scholars": [
+        "Chia-Ling Chen",
+        "Jian-Yu Jiang-Lin",
+        "Kun-Hsiang Lin",
+        "Ling Zou",
+        "Po-Ching Chen",
+        "Sheng-Ping Yang",
+        "Yan-Tsung Wang",
+        "Yu-Ting Ta",
+        "曾昱文",
+        "鄭文皇",
+        "黃康洋"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
+      "id": "nycu",
+      "name": "國立陽明交通大學",
+      "country_code": "CHN",
+      "affiliation_names": [
+        "國立陽明交通大學"
+      ],
+      "papers": [
+        "cvpr26-jianglin-tridf"
+      ],
+      "scholars": [
+        "Ling Lo",
+        "帥宏翰"
       ],
       "annual_scores": {
         "2026": {
@@ -7199,6 +7720,29 @@
       "verified_score": 1
     },
     {
+      "id": "university-of-macau",
+      "name": "澳門大學",
+      "country_code": "CHN",
+      "affiliation_names": [
+        "澳門大學"
+      ],
+      "papers": [
+        "acl26-li-contextlens"
+      ],
+      "scholars": [
+        "Chanhou Lou"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
       "id": "pazhou-laboratory",
       "name": "琶洲实验室",
       "country_code": "CHN",
@@ -7445,6 +7989,23 @@
       "verified_score": 0
     },
     {
+      "id": "fraunhofer-institute-for-secure-information-technology",
+      "name": "Fraunhofer Institute for Secure Information Technology",
+      "country_code": "DEU",
+      "affiliation_names": [
+        "Fraunhofer Institute for Secure Information Technology"
+      ],
+      "papers": [
+        "tosem26-alecci-taskflow"
+      ],
+      "scholars": [
+        "Marc Miltenberger",
+        "Steven Arzt"
+      ],
+      "annual_scores": {},
+      "verified_score": 0
+    },
+    {
       "id": "king-abdulaziz-university",
       "name": "King Abdulaziz University",
       "country_code": "SAU",
@@ -7456,6 +8017,39 @@
       ],
       "scholars": [
         "Hanan Hibshi"
+      ],
+      "annual_scores": {},
+      "verified_score": 0
+    },
+    {
+      "id": "monash-university",
+      "name": "Monash University",
+      "country_code": "AUS",
+      "affiliation_names": [
+        "Monash University"
+      ],
+      "papers": [
+        "tosem26-irsan-patches"
+      ],
+      "scholars": [
+        "Ting Zhang"
+      ],
+      "annual_scores": {},
+      "verified_score": 0
+    },
+    {
+      "id": "queens-university",
+      "name": "Queen’s University",
+      "country_code": "CAN",
+      "affiliation_names": [
+        "Queen’s University"
+      ],
+      "papers": [
+        "tosem26-sridharkumar-protracted"
+      ],
+      "scholars": [
+        "Ahmed E. Hassan",
+        "Jiayuan Zhou"
       ],
       "annual_scores": {},
       "verified_score": 0
@@ -8116,6 +8710,66 @@
       ]
     },
     {
+      "id": "jacques-klein-luxembourg",
+      "name": "Jacques Klein",
+      "publication_name": "Jacques Klein",
+      "homepage": "https://jacquesklein2302.github.io/publications/publicationsPerYear",
+      "profile_source": "https://jacquesklein2302.github.io/publications/publicationsPerYear",
+      "institutions": [
+        "University of Luxembourg"
+      ],
+      "papers": [
+        "issta16-li-droidra",
+        "issta26-alecci-secrets-unlocked",
+        "pldi14-arzt-flowdroid",
+        "tosem26-alecci-taskflow"
+      ],
+      "annual_scores": {
+        "2014": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        },
+        "2016": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        },
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 3,
+      "recent_papers": [
+        {
+          "id": "tosem26-alecci-taskflow",
+          "title": "TaskFlow: LLMs for Android Taint Specification",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3815184"
+        },
+        {
+          "id": "issta16-li-droidra",
+          "title": "DroidRA: Taming Reflection to Support Whole-Program Analysis of Android Apps",
+          "year": 2016,
+          "venue": "ACM ISSTA 2016",
+          "url": "https://orbilu.uni.lu/handle/10993/27761"
+        },
+        {
+          "id": "pldi14-arzt-flowdroid",
+          "title": "FlowDroid: Precise Context, Flow, Field, Object-sensitive and Lifecycle-aware Taint Analysis for Android Apps",
+          "year": 2014,
+          "venue": "ACM PLDI 2014",
+          "url": "https://ris.uni-paderborn.de/record/5189"
+        }
+      ]
+    },
+    {
       "id": "ali-abbasi-cispa",
       "name": "Ali Abbasi",
       "publication_name": "Ali Abbasi",
@@ -8416,65 +9070,6 @@
           "year": 2025,
           "venue": "NeurIPS 2025 Datasets and Benchmarks",
           "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/73368bc7644c054b5bcc6490a8f2fb1c-Abstract-Datasets_and_Benchmarks_Track.html"
-        }
-      ]
-    },
-    {
-      "id": "jacques-klein-luxembourg",
-      "name": "Jacques Klein",
-      "publication_name": "Jacques Klein",
-      "homepage": "",
-      "profile_source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/49/Secrets-Unlocked-Evaluating-LLMs-for-Secrets-Detection-in-Android-Apps",
-      "institutions": [
-        "University of Luxembourg"
-      ],
-      "papers": [
-        "issta16-li-droidra",
-        "issta26-alecci-secrets-unlocked",
-        "pldi14-arzt-flowdroid"
-      ],
-      "annual_scores": {
-        "2014": {
-          "security": 0,
-          "software": 1,
-          "ai": 0,
-          "total": 1
-        },
-        "2016": {
-          "security": 0,
-          "software": 1,
-          "ai": 0,
-          "total": 1
-        },
-        "2026": {
-          "security": 0,
-          "software": 1,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 3,
-      "recent_papers": [
-        {
-          "id": "issta16-li-droidra",
-          "title": "DroidRA: Taming Reflection to Support Whole-Program Analysis of Android Apps",
-          "year": 2016,
-          "venue": "ACM ISSTA 2016",
-          "url": "https://orbilu.uni.lu/handle/10993/27761"
-        },
-        {
-          "id": "pldi14-arzt-flowdroid",
-          "title": "FlowDroid: Precise Context, Flow, Field, Object-sensitive and Lifecycle-aware Taint Analysis for Android Apps",
-          "year": 2014,
-          "venue": "ACM PLDI 2014",
-          "url": "https://ris.uni-paderborn.de/record/5189"
-        },
-        {
-          "id": "issta26-alecci-secrets-unlocked",
-          "title": "Secrets Unlocked: Evaluating LLMs for Secrets Detection in Android Apps",
-          "year": 2026,
-          "venue": "ISSTA 2026",
-          "url": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/49/Secrets-Unlocked-Evaluating-LLMs-for-Secrets-Detection-in-Android-Apps"
         }
       ]
     },
@@ -8931,6 +9526,59 @@
           "year": 2025,
           "venue": "USENIX Security 2025",
           "url": "https://www.usenix.org/system/files/usenixsecurity25-liu-fengyu.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tegawende-bissyande-luxembourg",
+      "name": "Tegawendé F. Bissyandé",
+      "publication_name": "Tegawendé F. Bissyandé",
+      "homepage": "",
+      "profile_source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/49/Secrets-Unlocked-Evaluating-LLMs-for-Secrets-Detection-in-Android-Apps",
+      "institutions": [
+        "University of Luxembourg"
+      ],
+      "papers": [
+        "issta16-li-droidra",
+        "issta26-alecci-secrets-unlocked",
+        "tosem26-alecci-taskflow"
+      ],
+      "annual_scores": {
+        "2016": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        },
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 2,
+      "recent_papers": [
+        {
+          "id": "tosem26-alecci-taskflow",
+          "title": "TaskFlow: LLMs for Android Taint Specification",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3815184"
+        },
+        {
+          "id": "issta16-li-droidra",
+          "title": "DroidRA: Taming Reflection to Support Whole-Program Analysis of Android Apps",
+          "year": 2016,
+          "venue": "ACM ISSTA 2016",
+          "url": "https://orbilu.uni.lu/handle/10993/27761"
+        },
+        {
+          "id": "issta26-alecci-secrets-unlocked",
+          "title": "Secrets Unlocked: Evaluating LLMs for Secrets Detection in Android Apps",
+          "year": 2026,
+          "venue": "ISSTA 2026",
+          "url": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/49/Secrets-Unlocked-Evaluating-LLMs-for-Secrets-Detection-in-Android-Apps"
         }
       ]
     },
@@ -11233,51 +11881,6 @@
       ]
     },
     {
-      "id": "tegawende-bissyande-luxembourg",
-      "name": "Tegawendé F. Bissyandé",
-      "publication_name": "Tegawendé F. Bissyandé",
-      "homepage": "",
-      "profile_source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/49/Secrets-Unlocked-Evaluating-LLMs-for-Secrets-Detection-in-Android-Apps",
-      "institutions": [
-        "University of Luxembourg"
-      ],
-      "papers": [
-        "issta16-li-droidra",
-        "issta26-alecci-secrets-unlocked"
-      ],
-      "annual_scores": {
-        "2016": {
-          "security": 0,
-          "software": 1,
-          "ai": 0,
-          "total": 1
-        },
-        "2026": {
-          "security": 0,
-          "software": 1,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 2,
-      "recent_papers": [
-        {
-          "id": "issta16-li-droidra",
-          "title": "DroidRA: Taming Reflection to Support Whole-Program Analysis of Android Apps",
-          "year": 2016,
-          "venue": "ACM ISSTA 2016",
-          "url": "https://orbilu.uni.lu/handle/10993/27761"
-        },
-        {
-          "id": "issta26-alecci-secrets-unlocked",
-          "title": "Secrets Unlocked: Evaluating LLMs for Secrets Detection in Android Apps",
-          "year": 2026,
-          "venue": "ISSTA 2026",
-          "url": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/49/Secrets-Unlocked-Evaluating-LLMs-for-Secrets-Detection-in-Android-Apps"
-        }
-      ]
-    },
-    {
       "id": "wenxuan-wang-ruc",
       "name": "Wenxuan Wang",
       "publication_name": "Wenxuan Wang",
@@ -11968,6 +12571,45 @@
       ]
     },
     {
+      "id": "david-lo-smu",
+      "name": "David Lo",
+      "publication_name": "David Lo",
+      "homepage": "https://faculty.smu.edu.sg/profile/david-lo-901",
+      "profile_source": "https://faculty.smu.edu.sg/profile/david-lo-901",
+      "institutions": [
+        "Singapore Management University"
+      ],
+      "papers": [
+        "issta26-chen-insecure-memory",
+        "tosem26-irsan-patches"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "tosem26-irsan-patches",
+          "title": "Revisiting Vulnerability Patch Identification on Data in the Wild",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3806044"
+        },
+        {
+          "id": "issta26-chen-insecure-memory",
+          "title": "Insecure Coding Preferences in Long-Term Memory: Security Risks for LLM-based Code Generation",
+          "year": 2026,
+          "venue": "ISSTA 2026",
+          "url": "https://arxiv.org/abs/2607.17619"
+        }
+      ]
+    },
+    {
       "id": "jonathan-aldrich-cmu",
       "name": "Jonathan Aldrich",
       "publication_name": "Jonathan Aldrich",
@@ -12003,6 +12645,124 @@
           "year": 2026,
           "venue": "ACM POPL 2026",
           "url": "https://doi.org/10.1145/3776669"
+        }
+      ]
+    },
+    {
+      "id": "jordan-samhi-luxembourg",
+      "name": "Jordan Samhi",
+      "publication_name": "Jordan Samhi",
+      "homepage": "https://jordansamhi.com/",
+      "profile_source": "https://jordansamhi.com/",
+      "institutions": [
+        "University of Luxembourg"
+      ],
+      "papers": [
+        "issta26-alecci-secrets-unlocked",
+        "tosem26-alecci-taskflow"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "tosem26-alecci-taskflow",
+          "title": "TaskFlow: LLMs for Android Taint Specification",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3815184"
+        },
+        {
+          "id": "issta26-alecci-secrets-unlocked",
+          "title": "Secrets Unlocked: Evaluating LLMs for Secrets Detection in Android Apps",
+          "year": 2026,
+          "venue": "ISSTA 2026",
+          "url": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/49/Secrets-Unlocked-Evaluating-LLMs-for-Secrets-Detection-in-Android-Apps"
+        }
+      ]
+    },
+    {
+      "id": "marco-alecci-luxembourg",
+      "name": "Marco Alecci",
+      "publication_name": "Marco Alecci",
+      "homepage": "https://orbilu.uni.lu/profile?uid=50065122",
+      "profile_source": "https://orbilu.uni.lu/profile?uid=50065122",
+      "institutions": [
+        "University of Luxembourg"
+      ],
+      "papers": [
+        "issta26-alecci-secrets-unlocked",
+        "tosem26-alecci-taskflow"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "tosem26-alecci-taskflow",
+          "title": "TaskFlow: LLMs for Android Taint Specification",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3815184"
+        },
+        {
+          "id": "issta26-alecci-secrets-unlocked",
+          "title": "Secrets Unlocked: Evaluating LLMs for Secrets Detection in Android Apps",
+          "year": 2026,
+          "venue": "ISSTA 2026",
+          "url": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/49/Secrets-Unlocked-Evaluating-LLMs-for-Secrets-Detection-in-Android-Apps"
+        }
+      ]
+    },
+    {
+      "id": "steven-arzt",
+      "name": "Steven Arzt",
+      "publication_name": "Steven Arzt",
+      "homepage": "",
+      "profile_source": "https://ris.uni-paderborn.de/record/5189",
+      "institutions": [
+        "Fraunhofer Institute for Secure Information Technology",
+        "TU Darmstadt"
+      ],
+      "papers": [
+        "pldi14-arzt-flowdroid",
+        "tosem26-alecci-taskflow"
+      ],
+      "annual_scores": {
+        "2014": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "tosem26-alecci-taskflow",
+          "title": "TaskFlow: LLMs for Android Taint Specification",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3815184"
+        },
+        {
+          "id": "pldi14-arzt-flowdroid",
+          "title": "FlowDroid: Precise Context, Flow, Field, Object-sensitive and Lifecycle-aware Taint Analysis for Android Apps",
+          "year": 2014,
+          "venue": "ACM PLDI 2014",
+          "url": "https://ris.uni-paderborn.de/record/5189"
         }
       ]
     },
@@ -12135,6 +12895,37 @@
           "year": 2026,
           "venue": "USENIX Security 2026",
           "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/jeong"
+        }
+      ]
+    },
+    {
+      "id": "abhishek-bichhawat",
+      "name": "Abhishek Bichhawat",
+      "publication_name": "Abhishek Bichhawat",
+      "homepage": "",
+      "profile_source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "institutions": [
+        "Indian Institute of Technology Gandhinagar"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/sp63933.2026.00005"
         }
       ]
     },
@@ -12821,6 +13612,37 @@
       ]
     },
     {
+      "id": "amna-shahnawaz",
+      "name": "Amna Shahnawaz",
+      "publication_name": "Amna Shahnawaz",
+      "homepage": "",
+      "profile_source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "institutions": [
+        "Lahore University of Management Sciences"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/sp63933.2026.00005"
+        }
+      ]
+    },
+    {
       "id": "an-ran-chen-alberta",
       "name": "An Ran Chen",
       "publication_name": "An Ran Chen",
@@ -12844,7 +13666,7 @@
       "recent_papers": [
         {
           "id": "fse26-yuan-secure-logging",
-          "title": "Secure Logging in Practice: A Taxonomy, Benchmark, and LLM-Based Analysis",
+          "title": "Towards Secure Logging: Characterizing and Benchmarking Logging Code Security Issues with LLMs",
           "year": 2026,
           "venue": "ACM FSE 2026",
           "url": "https://doi.org/10.1145/3797129"
@@ -13529,10 +14351,41 @@
       "recent_papers": [
         {
           "id": "fse26-simsek-pocgen",
-          "title": "PoCGen: Generating Proof-of-Concept Exploits for Vulnerable npm Packages",
+          "title": "PoCGen: Generating Proof-of-Concept Exploits for Vulnerabilities in Npm Packages",
           "year": 2026,
           "venue": "ACM FSE 2026",
           "url": "https://doi.org/10.1145/3808178"
+        }
+      ]
+    },
+    {
+      "id": "ashita-gupta",
+      "name": "Ashita Gupta",
+      "publication_name": "Ashita Gupta",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/usenixsecurity26-badola.pdf",
+      "institutions": [
+        "Indian Institute of Information Technology Kottayam"
+      ],
+      "papers": [
+        "usenix-sec26-badola-anchors"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "usenix-sec26-badola-anchors",
+          "title": "Anchors that Don't Lift: Understanding Supply Chain Driven Kernel Lock-In and Governance-Mediated Mitigation Strategies in SOHO Devices",
+          "year": 2026,
+          "venue": "USENIX Security 2026",
+          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/badola"
         }
       ]
     },
@@ -13595,6 +14448,37 @@
           "year": 2026,
           "venue": "USENIX Security 2026",
           "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/pasquini"
+        }
+      ]
+    },
+    {
+      "id": "aurojit-panda",
+      "name": "Aurojit Panda",
+      "publication_name": "Aurojit Panda",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/osdi26-zhang-wen.pdf",
+      "institutions": [
+        "New York University"
+      ],
+      "papers": [
+        "osdi26-zhang-policies"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "osdi26-zhang-policies",
+          "title": "Extracting Database Access-Control Policies from Web Applications",
+          "year": 2026,
+          "venue": "USENIX OSDI 2026",
+          "url": "https://www.usenix.org/conference/osdi26/presentation/zhang-wen"
         }
       ]
     },
@@ -14222,6 +15106,37 @@
       ]
     },
     {
+      "id": "chanhou-lou",
+      "name": "Chanhou Lou",
+      "publication_name": "Chanhou Lou",
+      "homepage": "",
+      "profile_source": "https://aclanthology.org/2026.acl-long.294.pdf",
+      "institutions": [
+        "澳門大學"
+      ],
+      "papers": [
+        "acl26-li-contextlens"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "acl26-li-contextlens",
+          "title": "ContextLens: Modeling Imperfect Privacy and Safety Context for Legal Compliance",
+          "year": 2026,
+          "venue": "ACL 2026",
+          "url": "https://aclanthology.org/2026.acl-long.294/"
+        }
+      ]
+    },
+    {
       "id": "chao-zhang-tsinghua",
       "name": "Chao Zhang",
       "publication_name": "Chao Zhang",
@@ -14628,6 +15543,37 @@
       ]
     },
     {
+      "id": "chester-rebeiro",
+      "name": "Chester Rebeiro",
+      "publication_name": "Chester Rebeiro",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/usenixsecurity26-badola.pdf",
+      "institutions": [
+        "Indian Institute of Technology Madras"
+      ],
+      "papers": [
+        "usenix-sec26-badola-anchors"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "usenix-sec26-badola-anchors",
+          "title": "Anchors that Don't Lift: Understanding Supply Chain Driven Kernel Lock-In and Governance-Mediated Mitigation Strategies in SOHO Devices",
+          "year": 2026,
+          "venue": "USENIX Security 2026",
+          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/badola"
+        }
+      ]
+    },
+    {
       "id": "chi-zhang-warwick",
       "name": "Chi Zhang",
       "publication_name": "Chi Zhang",
@@ -14655,6 +15601,37 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
+      "id": "chia-ling-chen",
+      "name": "Chia-Ling Chen",
+      "publication_name": "Chia-Ling Chen",
+      "homepage": "",
+      "profile_source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf",
+      "institutions": [
+        "國立臺灣大學"
+      ],
+      "papers": [
+        "cvpr26-jianglin-tridf"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "title": "TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.html"
         }
       ]
     },
@@ -15121,6 +16098,38 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
+      "id": "collins-w-munyendo",
+      "name": "Collins W. Munyendo",
+      "publication_name": "Collins W. Munyendo",
+      "homepage": "https://collinsmunyendo.github.io/publications.html",
+      "profile_source": "https://collinsmunyendo.github.io/publications.html",
+      "institutions": [
+        "Max Planck Institute for Security and Privacy",
+        "The George Washington University"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/sp63933.2026.00005"
         }
       ]
     },
@@ -15623,6 +16632,37 @@
       ]
     },
     {
+      "id": "david-basin",
+      "name": "David Basin",
+      "publication_name": "David Basin",
+      "homepage": "",
+      "profile_source": "https://krledmno1.github.io/assets/papers/ccs26-lex.pdf",
+      "institutions": [
+        "ETH Zurich"
+      ],
+      "papers": [
+        "ccs26-hublet-lex"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ccs26-hublet-lex",
+          "title": "Lex: Turning Laws into Enforceable Security Policies",
+          "year": 2026,
+          "venue": "ACM CCS 2026",
+          "url": "https://doi.org/10.1145/3830454.3846777"
+        }
+      ]
+    },
+    {
       "id": "david-brumley",
       "name": "David Brumley",
       "publication_name": "David Brumley",
@@ -15712,37 +16752,6 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
-        }
-      ]
-    },
-    {
-      "id": "david-lo-smu",
-      "name": "David Lo",
-      "publication_name": "David Lo",
-      "homepage": "https://faculty.smu.edu.sg/profile/david-lo-901",
-      "profile_source": "https://faculty.smu.edu.sg/profile/david-lo-901",
-      "institutions": [
-        "Singapore Management University"
-      ],
-      "papers": [
-        "issta26-chen-insecure-memory"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 0,
-          "software": 1,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1,
-      "recent_papers": [
-        {
-          "id": "issta26-chen-insecure-memory",
-          "title": "Insecure Coding Preferences in Long-Term Memory: Security Risks for LLM-based Code Generation",
-          "year": 2026,
-          "venue": "ISSTA 2026",
-          "url": "https://arxiv.org/abs/2607.17619"
         }
       ]
     },
@@ -15958,7 +16967,7 @@
       "recent_papers": [
         {
           "id": "fse26-simsek-pocgen",
-          "title": "PoCGen: Generating Proof-of-Concept Exploits for Vulnerable npm Packages",
+          "title": "PoCGen: Generating Proof-of-Concept Exploits for Vulnerabilities in Npm Packages",
           "year": 2026,
           "venue": "ACM FSE 2026",
           "url": "https://doi.org/10.1145/3808178"
@@ -15997,6 +17006,37 @@
       ]
     },
     {
+      "id": "dev-bali",
+      "name": "Dev Bali",
+      "publication_name": "Dev Bali",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/osdi26-zhang-wen.pdf",
+      "institutions": [
+        "University of California, Berkeley"
+      ],
+      "papers": [
+        "osdi26-zhang-policies"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "osdi26-zhang-policies",
+          "title": "Extracting Database Access-Control Policies from Web Applications",
+          "year": 2026,
+          "venue": "USENIX OSDI 2026",
+          "url": "https://www.usenix.org/conference/osdi26/presentation/zhang-wen"
+        }
+      ]
+    },
+    {
       "id": "devin-ersoy-purdue",
       "name": "Devin Ersoy",
       "publication_name": "Devin Ersoy",
@@ -16024,6 +17064,37 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
+      "id": "dilara-kekulluoglu",
+      "name": "Dilara Keküllüoğlu",
+      "publication_name": "Dilara Keküllüoğlu",
+      "homepage": "",
+      "profile_source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "institutions": [
+        "Sabancı University"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/sp63933.2026.00005"
         }
       ]
     },
@@ -16558,6 +17629,37 @@
       ]
     },
     {
+      "id": "elissa-m-redmiles",
+      "name": "Elissa M. Redmiles",
+      "publication_name": "Elissa M. Redmiles",
+      "homepage": "",
+      "profile_source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "institutions": [
+        "Georgetown University"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/sp63933.2026.00005"
+        }
+      ]
+    },
+    {
       "id": "emil-stefanov",
       "name": "Emil Stefanov",
       "publication_name": "Emil Stefanov",
@@ -16585,6 +17687,37 @@
           "year": 2013,
           "venue": "ACM CCS 2013",
           "url": "https://doi.org/10.1145/2508859.2516660"
+        }
+      ]
+    },
+    {
+      "id": "emmanuel-tweneboah",
+      "name": "Emmanuel Tweneboah",
+      "publication_name": "Emmanuel Tweneboah",
+      "homepage": "",
+      "profile_source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "institutions": [
+        "Max Planck Institute for Security and Privacy"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/sp63933.2026.00005"
         }
       ]
     },
@@ -17303,6 +18436,37 @@
       ]
     },
     {
+      "id": "francisco-marmolejo-cossio",
+      "name": "Francisco Marmolejo-Cossio",
+      "publication_name": "Francisco Marmolejo-Cossio",
+      "homepage": "",
+      "profile_source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "institutions": [
+        "Boston College"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/sp63933.2026.00005"
+        }
+      ]
+    },
+    {
       "id": "frank-pfenning-cmu",
       "name": "Frank Pfenning",
       "publication_name": "Frank Pfenning",
@@ -17361,6 +18525,37 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
+      "id": "francois-hublet",
+      "name": "François Hublet",
+      "publication_name": "François Hublet",
+      "homepage": "",
+      "profile_source": "https://krledmno1.github.io/assets/papers/ccs26-lex.pdf",
+      "institutions": [
+        "ETH Zurich"
+      ],
+      "papers": [
+        "ccs26-hublet-lex"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ccs26-hublet-lex",
+          "title": "Lex: Turning Laws into Enforceable Security Policies",
+          "year": 2026,
+          "venue": "ACM CCS 2026",
+          "url": "https://doi.org/10.1145/3830454.3846777"
         }
       ]
     },
@@ -17481,7 +18676,7 @@
       "recent_papers": [
         {
           "id": "ndss26-kubo-action-required",
-          "title": "Action Required: The State of GitHub Actions Security in the Wild",
+          "title": "Action Required: A Mixed-Methods Study of Security Practices in GitHub Actions",
           "year": 2026,
           "venue": "NDSS 2026",
           "url": "https://doi.org/10.14722/ndss.2026.240483"
@@ -17609,6 +18804,37 @@
           "year": 2026,
           "venue": "CVPR 2026",
           "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_DualMirage_Hunting_Stealthy_Multimodal_LLM_Agents_via_CAPTCHAs_with_Contour_CVPR_2026_paper.html"
+        }
+      ]
+    },
+    {
+      "id": "gayatri-priyadarsini-kancherla",
+      "name": "Gayatri Priyadarsini Kancherla",
+      "publication_name": "Gayatri Priyadarsini Kancherla",
+      "homepage": "",
+      "profile_source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "institutions": [
+        "Indian Institute of Technology Gandhinagar"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/sp63933.2026.00005"
         }
       ]
     },
@@ -19003,7 +20229,7 @@
       "recent_papers": [
         {
           "id": "fse26-yuan-secure-logging",
-          "title": "Secure Logging in Practice: A Taxonomy, Benchmark, and LLM-Based Analysis",
+          "title": "Towards Secure Logging: Characterizing and Benchmarking Logging Code Security Issues with LLMs",
           "year": 2026,
           "venue": "ACM FSE 2026",
           "url": "https://doi.org/10.1145/3797129"
@@ -19291,6 +20517,37 @@
       ]
     },
     {
+      "id": "hong-ting-tsang",
+      "name": "Hong Ting Tsang",
+      "publication_name": "Hong Ting Tsang",
+      "homepage": "",
+      "profile_source": "https://aclanthology.org/2026.acl-long.294.pdf",
+      "institutions": [
+        "香港科技大學"
+      ],
+      "papers": [
+        "acl26-li-contextlens"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "acl26-li-contextlens",
+          "title": "ContextLens: Modeling Imperfect Privacy and Safety Context for Legal Compliance",
+          "year": 2026,
+          "venue": "ACL 2026",
+          "url": "https://aclanthology.org/2026.acl-long.294/"
+        }
+      ]
+    },
+    {
       "id": "hongsong-zhu-iie",
       "name": "Hongsong Zhu",
       "publication_name": "Hongsong Zhu",
@@ -19350,6 +20607,37 @@
           "year": 2026,
           "venue": "USENIX Security 2026",
           "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/he-yu"
+        }
+      ]
+    },
+    {
+      "id": "hongxia-xie",
+      "name": "Hongxia Xie",
+      "publication_name": "Hongxia Xie",
+      "homepage": "",
+      "profile_source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf",
+      "institutions": [
+        "吉林大学"
+      ],
+      "papers": [
+        "cvpr26-jianglin-tridf"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "title": "TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.html"
         }
       ]
     },
@@ -19536,6 +20824,37 @@
           "year": 2026,
           "venue": "USENIX OSDI 2026",
           "url": "https://www.usenix.org/conference/osdi26/presentation/lai"
+        }
+      ]
+    },
+    {
+      "id": "huihao-jing",
+      "name": "Huihao Jing",
+      "publication_name": "Huihao Jing",
+      "homepage": "",
+      "profile_source": "https://aclanthology.org/2026.acl-long.294.pdf",
+      "institutions": [
+        "香港科技大學"
+      ],
+      "papers": [
+        "acl26-li-contextlens"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "acl26-li-contextlens",
+          "title": "ContextLens: Modeling Imperfect Privacy and Safety Context for Legal Compliance",
+          "year": 2026,
+          "venue": "ACL 2026",
+          "url": "https://aclanthology.org/2026.acl-long.294/"
         }
       ]
     },
@@ -19943,6 +21262,38 @@
       ]
     },
     {
+      "id": "jackie-hu",
+      "name": "Jackie Hu",
+      "publication_name": "Jackie Hu",
+      "homepage": "",
+      "profile_source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "institutions": [
+        "Max Planck Institute for Security and Privacy",
+        "University of Michigan"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/sp63933.2026.00005"
+        }
+      ]
+    },
+    {
       "id": "jacob-ginesin",
       "name": "Jacob Ginesin",
       "publication_name": "Jacob Ginesin",
@@ -20156,6 +21507,68 @@
           "year": 2026,
           "venue": "USENIX Security 2026",
           "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/koschel"
+        }
+      ]
+    },
+    {
+      "id": "jakob-merane",
+      "name": "Jakob Merane",
+      "publication_name": "Jakob Merane",
+      "homepage": "",
+      "profile_source": "https://krledmno1.github.io/assets/papers/ccs26-lex.pdf",
+      "institutions": [
+        "ETH Zurich"
+      ],
+      "papers": [
+        "ccs26-hublet-lex"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ccs26-hublet-lex",
+          "title": "Lex: Turning Laws into Enforceable Security Policies",
+          "year": 2026,
+          "venue": "ACM CCS 2026",
+          "url": "https://doi.org/10.1145/3830454.3846777"
+        }
+      ]
+    },
+    {
+      "id": "jamison-kerney",
+      "name": "Jamison Kerney",
+      "publication_name": "Jamison Kerney",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/osdi26-zhang-wen.pdf",
+      "institutions": [
+        "University of California, Berkeley"
+      ],
+      "papers": [
+        "osdi26-zhang-policies"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "osdi26-zhang-policies",
+          "title": "Extracting Database Access-Control Policies from Web Applications",
+          "year": 2026,
+          "venue": "USENIX OSDI 2026",
+          "url": "https://www.usenix.org/conference/osdi26/presentation/zhang-wen"
         }
       ]
     },
@@ -20621,6 +22034,37 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
+      "id": "jian-yu-jiang-lin",
+      "name": "Jian-Yu Jiang-Lin",
+      "publication_name": "Jian-Yu Jiang-Lin",
+      "homepage": "",
+      "profile_source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf",
+      "institutions": [
+        "國立臺灣大學"
+      ],
+      "papers": [
+        "cvpr26-jianglin-tridf"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "title": "TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.html"
         }
       ]
     },
@@ -21620,21 +23064,21 @@
       ]
     },
     {
-      "id": "jordan-samhi-luxembourg",
-      "name": "Jordan Samhi",
-      "publication_name": "Jordan Samhi",
-      "homepage": "https://jordansamhi.com/",
-      "profile_source": "https://jordansamhi.com/",
+      "id": "jonas-degelo",
+      "name": "Jonas Degelo",
+      "publication_name": "Jonas Degelo",
+      "homepage": "",
+      "profile_source": "https://krledmno1.github.io/assets/papers/ccs26-lex.pdf",
       "institutions": [
-        "University of Luxembourg"
+        "ETH Zurich"
       ],
       "papers": [
-        "issta26-alecci-secrets-unlocked"
+        "ccs26-hublet-lex"
       ],
       "annual_scores": {
         "2026": {
-          "security": 0,
-          "software": 1,
+          "security": 1,
+          "software": 0,
           "ai": 0,
           "total": 1
         }
@@ -21642,11 +23086,11 @@
       "verified_score": 1,
       "recent_papers": [
         {
-          "id": "issta26-alecci-secrets-unlocked",
-          "title": "Secrets Unlocked: Evaluating LLMs for Secrets Detection in Android Apps",
+          "id": "ccs26-hublet-lex",
+          "title": "Lex: Turning Laws into Enforceable Security Policies",
           "year": 2026,
-          "venue": "ISSTA 2026",
-          "url": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/49/Secrets-Unlocked-Evaluating-LLMs-for-Secrets-Detection-in-Android-Apps"
+          "venue": "ACM CCS 2026",
+          "url": "https://doi.org/10.1145/3830454.3846777"
         }
       ]
     },
@@ -22585,6 +24029,37 @@
       ]
     },
     {
+      "id": "karen-sowon",
+      "name": "Karen Sowon",
+      "publication_name": "Karen Sowon",
+      "homepage": "",
+      "profile_source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "institutions": [
+        "Indiana University"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/sp63933.2026.00005"
+        }
+      ]
+    },
+    {
       "id": "kari-kostiainen-eth",
       "name": "Kari Kostiainen",
       "publication_name": "Kari Kostiainen",
@@ -23144,6 +24619,37 @@
       ]
     },
     {
+      "id": "kun-hsiang-lin",
+      "name": "Kun-Hsiang Lin",
+      "publication_name": "Kun-Hsiang Lin",
+      "homepage": "",
+      "profile_source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf",
+      "institutions": [
+        "國立臺灣大學"
+      ],
+      "papers": [
+        "cvpr26-jianglin-tridf"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "title": "TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.html"
+        }
+      ]
+    },
+    {
       "id": "kunal-talwar",
       "name": "Kunal Talwar",
       "publication_name": "Kunal Talwar",
@@ -23198,7 +24704,7 @@
       "recent_papers": [
         {
           "id": "fse26-yuan-secure-logging",
-          "title": "Secure Logging in Practice: A Taxonomy, Benchmark, and LLM-Based Analysis",
+          "title": "Towards Secure Logging: Characterizing and Benchmarking Logging Code Security Issues with LLMs",
           "year": 2026,
           "venue": "ACM FSE 2026",
           "url": "https://doi.org/10.1145/3797129"
@@ -23702,6 +25208,37 @@
       ]
     },
     {
+      "id": "ling-lo",
+      "name": "Ling Lo",
+      "publication_name": "Ling Lo",
+      "homepage": "",
+      "profile_source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf",
+      "institutions": [
+        "國立陽明交通大學"
+      ],
+      "papers": [
+        "cvpr26-jianglin-tridf"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "title": "TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.html"
+        }
+      ]
+    },
+    {
       "id": "ling-ren",
       "name": "Ling Ren",
       "publication_name": "Ling Ren",
@@ -23729,6 +25266,37 @@
           "year": 2013,
           "venue": "ACM CCS 2013",
           "url": "https://doi.org/10.1145/2508859.2516660"
+        }
+      ]
+    },
+    {
+      "id": "ling-zou",
+      "name": "Ling Zou",
+      "publication_name": "Ling Zou",
+      "homepage": "",
+      "profile_source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf",
+      "institutions": [
+        "國立臺灣大學"
+      ],
+      "papers": [
+        "cvpr26-jianglin-tridf"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "title": "TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.html"
         }
       ]
     },
@@ -24008,6 +25576,38 @@
           "year": 2026,
           "venue": "USENIX Security 2026",
           "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/jannett"
+        }
+      ]
+    },
+    {
+      "id": "lu-zhou",
+      "name": "Lu Zhou",
+      "publication_name": "Lu Zhou",
+      "homepage": "",
+      "profile_source": "https://www.ndss-symposium.org/wp-content/uploads/2026-f1691-paper.pdf",
+      "institutions": [
+        "中国科学院大学",
+        "中国科学院计算机网络信息中心"
+      ],
+      "papers": [
+        "ndss26-hao-pathprob"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ndss26-hao-pathprob",
+          "title": "PathProb: Probabilistic Inference and Path Scoring for Enhanced and Flexible BGP Route Leak Detection",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/pathprob-probabilistic-inference-and-path-scoring-for-enhanced-and-flexible-bgp-route-leak-detection/"
         }
       ]
     },
@@ -24293,6 +25893,37 @@
       ]
     },
     {
+      "id": "mainack-mondal",
+      "name": "Mainack Mondal",
+      "publication_name": "Mainack Mondal",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/usenixsecurity26-badola.pdf",
+      "institutions": [
+        "Indian Institute of Technology Kharagpur"
+      ],
+      "papers": [
+        "usenix-sec26-badola-anchors"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "usenix-sec26-badola-anchors",
+          "title": "Anchors that Don't Lift: Understanding Supply Chain Driven Kernel Lock-In and Governance-Mediated Mitigation Strategies in SOHO Devices",
+          "year": 2026,
+          "venue": "USENIX Security 2026",
+          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/badola"
+        }
+      ]
+    },
+    {
       "id": "man-zhou-hust",
       "name": "Man Zhou",
       "publication_name": "Man Zhou",
@@ -24450,21 +26081,22 @@
       ]
     },
     {
-      "id": "marco-alecci-luxembourg",
-      "name": "Marco Alecci",
-      "publication_name": "Marco Alecci",
+      "id": "marcos-silva",
+      "name": "Marcos Silva",
+      "publication_name": "Marcos Silva",
       "homepage": "",
-      "profile_source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/49/Secrets-Unlocked-Evaluating-LLMs-for-Secrets-Detection-in-Android-Apps",
+      "profile_source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
       "institutions": [
-        "University of Luxembourg"
+        "Federal Center for Technological Education of Minas Gerais",
+        "Max Planck Institute for Security and Privacy"
       ],
       "papers": [
-        "issta26-alecci-secrets-unlocked"
+        "sp26-munyendo-advice"
       ],
       "annual_scores": {
         "2026": {
-          "security": 0,
-          "software": 1,
+          "security": 1,
+          "software": 0,
           "ai": 0,
           "total": 1
         }
@@ -24472,11 +26104,42 @@
       "verified_score": 1,
       "recent_papers": [
         {
-          "id": "issta26-alecci-secrets-unlocked",
-          "title": "Secrets Unlocked: Evaluating LLMs for Secrets Detection in Android Apps",
+          "id": "sp26-munyendo-advice",
+          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
           "year": 2026,
-          "venue": "ISSTA 2026",
-          "url": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/49/Secrets-Unlocked-Evaluating-LLMs-for-Secrets-Detection-in-Android-Apps"
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/sp63933.2026.00005"
+        }
+      ]
+    },
+    {
+      "id": "maria-rosario-niniz-silva",
+      "name": "Maria Rosario Niniz Silva",
+      "publication_name": "Maria Rosario Niniz Silva",
+      "homepage": "",
+      "profile_source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "institutions": [
+        "The College of Michoacán"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/sp63933.2026.00005"
         }
       ]
     },
@@ -24663,6 +26326,37 @@
           "year": 2023,
           "venue": "NDSS 2023",
           "url": "https://www.ndss-symposium.org/ndss-paper/fuzzilli-fuzzing-for-javascript-jit-compiler-vulnerabilities/"
+        }
+      ]
+    },
+    {
+      "id": "maryam-mustafa",
+      "name": "Maryam Mustafa",
+      "publication_name": "Maryam Mustafa",
+      "homepage": "",
+      "profile_source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "institutions": [
+        "Lahore University of Management Sciences"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/sp63933.2026.00005"
         }
       ]
     },
@@ -25041,6 +26735,37 @@
       ]
     },
     {
+      "id": "mercy-omeiza",
+      "name": "Mercy Omeiza",
+      "publication_name": "Mercy Omeiza",
+      "homepage": "",
+      "profile_source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "institutions": [
+        "University of Ibadan"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/sp63933.2026.00005"
+        }
+      ]
+    },
+    {
       "id": "micha-nowak-gray-swan",
       "name": "Micha Nowak",
       "publication_name": "Micha Nowak",
@@ -25188,7 +26913,7 @@
       "recent_papers": [
         {
           "id": "fse26-simsek-pocgen",
-          "title": "PoCGen: Generating Proof-of-Concept Exploits for Vulnerable npm Packages",
+          "title": "PoCGen: Generating Proof-of-Concept Exploits for Vulnerabilities in Npm Packages",
           "year": 2026,
           "venue": "ACM FSE 2026",
           "url": "https://doi.org/10.1145/3808178"
@@ -25905,7 +27630,7 @@
       "recent_papers": [
         {
           "id": "ndss26-kubo-action-required",
-          "title": "Action Required: The State of GitHub Actions Security in the Wild",
+          "title": "Action Required: A Mixed-Methods Study of Security Practices in GitHub Actions",
           "year": 2026,
           "venue": "NDSS 2026",
           "url": "https://doi.org/10.14722/ndss.2026.240483"
@@ -27590,6 +29315,37 @@
       ]
     },
     {
+      "id": "po-ching-chen",
+      "name": "Po-Ching Chen",
+      "publication_name": "Po-Ching Chen",
+      "homepage": "",
+      "profile_source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf",
+      "institutions": [
+        "國立臺灣大學"
+      ],
+      "papers": [
+        "cvpr26-jianglin-tridf"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "title": "TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.html"
+        }
+      ]
+    },
+    {
       "id": "prashanth-krishnamurthy-nyu",
       "name": "Prashanth Krishnamurthy",
       "publication_name": "Prashanth Krishnamurthy",
@@ -28119,6 +29875,37 @@
       ]
     },
     {
+      "id": "rajdeep-ghosh",
+      "name": "Rajdeep Ghosh",
+      "publication_name": "Rajdeep Ghosh",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/usenixsecurity26-badola.pdf",
+      "institutions": [
+        "Indian Institute of Technology Kharagpur"
+      ],
+      "papers": [
+        "usenix-sec26-badola-anchors"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "usenix-sec26-badola-anchors",
+          "title": "Anchors that Don't Lift: Understanding Supply Chain Driven Kernel Lock-In and Governance-Mediated Mitigation Strategies in SOHO Devices",
+          "year": 2026,
+          "venue": "USENIX Security 2026",
+          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/badola"
+        }
+      ]
+    },
+    {
       "id": "ralf-kuesters-stuttgart",
       "name": "Ralf Küsters",
       "publication_name": "Ralf Küsters",
@@ -28301,6 +30088,37 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
+      "id": "ritwik-badola",
+      "name": "Ritwik Badola",
+      "publication_name": "Ritwik Badola",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/usenixsecurity26-badola.pdf",
+      "institutions": [
+        "Indian Institute of Technology Madras"
+      ],
+      "papers": [
+        "usenix-sec26-badola-anchors"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "usenix-sec26-badola-anchors",
+          "title": "Anchors that Don't Lift: Understanding Supply Chain Driven Kernel Lock-In and Governance-Mediated Mitigation Strategies in SOHO Devices",
+          "year": 2026,
+          "venue": "USENIX Security 2026",
+          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/badola"
         }
       ]
     },
@@ -29297,6 +31115,38 @@
       ]
     },
     {
+      "id": "scott-shenker",
+      "name": "Scott Shenker",
+      "publication_name": "Scott Shenker",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/osdi26-zhang-wen.pdf",
+      "institutions": [
+        "International Computer Science Institute",
+        "University of California, Berkeley"
+      ],
+      "papers": [
+        "osdi26-zhang-policies"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "osdi26-zhang-policies",
+          "title": "Extracting Database Access-Control Policies from Web Applications",
+          "year": 2026,
+          "venue": "USENIX OSDI 2026",
+          "url": "https://www.usenix.org/conference/osdi26/presentation/zhang-wen"
+        }
+      ]
+    },
+    {
       "id": "sebastian-poeplau",
       "name": "Sebastian Poeplau",
       "publication_name": "Sebastian Poeplau",
@@ -29667,6 +31517,37 @@
           "year": 2026,
           "venue": "ICSE 2026",
           "url": "https://doi.org/10.1145/3744916.3773199"
+        }
+      ]
+    },
+    {
+      "id": "sheng-ping-yang",
+      "name": "Sheng-Ping Yang",
+      "publication_name": "Sheng-Ping Yang",
+      "homepage": "",
+      "profile_source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf",
+      "institutions": [
+        "國立臺灣大學"
+      ],
+      "papers": [
+        "cvpr26-jianglin-tridf"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "title": "TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.html"
         }
       ]
     },
@@ -30789,6 +32670,37 @@
       ]
     },
     {
+      "id": "srdan-krstic",
+      "name": "Srđan Krstić",
+      "publication_name": "Srđan Krstić",
+      "homepage": "",
+      "profile_source": "https://krledmno1.github.io/assets/papers/ccs26-lex.pdf",
+      "institutions": [
+        "University of Copenhagen"
+      ],
+      "papers": [
+        "ccs26-hublet-lex"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ccs26-hublet-lex",
+          "title": "Lex: Turning Laws into Enforceable Security Policies",
+          "year": 2026,
+          "venue": "ACM CCS 2026",
+          "url": "https://doi.org/10.1145/3830454.3846777"
+        }
+      ]
+    },
+    {
       "id": "stefan-czybik",
       "name": "Stefan Czybik",
       "publication_name": "Stefan Czybik",
@@ -31034,37 +32946,6 @@
           "year": 2011,
           "venue": "ACM CCS 2011",
           "url": "https://doi.org/10.1145/2046707.2046779"
-        }
-      ]
-    },
-    {
-      "id": "steven-arzt",
-      "name": "Steven Arzt",
-      "publication_name": "Steven Arzt",
-      "homepage": "",
-      "profile_source": "https://ris.uni-paderborn.de/record/5189",
-      "institutions": [
-        "TU Darmstadt"
-      ],
-      "papers": [
-        "pldi14-arzt-flowdroid"
-      ],
-      "annual_scores": {
-        "2014": {
-          "security": 0,
-          "software": 1,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1,
-      "recent_papers": [
-        {
-          "id": "pldi14-arzt-flowdroid",
-          "title": "FlowDroid: Precise Context, Flow, Field, Object-sensitive and Lifecycle-aware Taint Analysis for Android Apps",
-          "year": 2014,
-          "venue": "ACM PLDI 2014",
-          "url": "https://ris.uni-paderborn.de/record/5189"
         }
       ]
     },
@@ -31495,7 +33376,7 @@
       "recent_papers": [
         {
           "id": "ndss26-kubo-action-required",
-          "title": "Action Required: The State of GitHub Actions Security in the Wild",
+          "title": "Action Required: A Mixed-Methods Study of Security Practices in GitHub Actions",
           "year": 2026,
           "venue": "NDSS 2026",
           "url": "https://doi.org/10.14722/ndss.2026.240483"
@@ -31714,7 +33595,7 @@
       "recent_papers": [
         {
           "id": "ndss26-kubo-action-required",
-          "title": "Action Required: The State of GitHub Actions Security in the Wild",
+          "title": "Action Required: A Mixed-Methods Study of Security Practices in GitHub Actions",
           "year": 2026,
           "venue": "NDSS 2026",
           "url": "https://doi.org/10.14722/ndss.2026.240483"
@@ -32529,6 +34410,37 @@
       ]
     },
     {
+      "id": "tsz-ho-li",
+      "name": "Tsz Ho Li",
+      "publication_name": "Tsz Ho Li",
+      "homepage": "",
+      "profile_source": "https://aclanthology.org/2026.acl-long.294.pdf",
+      "institutions": [
+        "香港科技大學"
+      ],
+      "papers": [
+        "acl26-li-contextlens"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "acl26-li-contextlens",
+          "title": "ContextLens: Modeling Imperfect Privacy and Safety Context for Legal Compliance",
+          "year": 2026,
+          "venue": "ACL 2026",
+          "url": "https://aclanthology.org/2026.acl-long.294/"
+        }
+      ]
+    },
+    {
       "id": "tushin-mallick-northeastern",
       "name": "Tushin Mallick",
       "publication_name": "Tushin Mallick",
@@ -32711,6 +34623,38 @@
           "year": 2026,
           "venue": "AAAI 2026",
           "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40210"
+        }
+      ]
+    },
+    {
+      "id": "veronica-a-rivera",
+      "name": "Veronica A. Rivera",
+      "publication_name": "Veronica A. Rivera",
+      "homepage": "",
+      "profile_source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "institutions": [
+        "Georgia Institute of Technology",
+        "Max Planck Institute for Security and Privacy"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/sp63933.2026.00005"
         }
       ]
     },
@@ -33056,6 +35000,37 @@
       ]
     },
     {
+      "id": "wei-en-hsieh",
+      "name": "Wei-En Hsieh",
+      "publication_name": "Wei-En Hsieh",
+      "homepage": "",
+      "profile_source": "https://krledmno1.github.io/assets/papers/ccs26-lex.pdf",
+      "institutions": [
+        "ETH Zurich"
+      ],
+      "papers": [
+        "ccs26-hublet-lex"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ccs26-hublet-lex",
+          "title": "Lex: Turning Laws into Enforceable Security Policies",
+          "year": 2026,
+          "venue": "ACM CCS 2026",
+          "url": "https://doi.org/10.1145/3830454.3846777"
+        }
+      ]
+    },
+    {
       "id": "weidong-han",
       "name": "Weidong Han",
       "publication_name": "Weidong Han",
@@ -33269,6 +35244,68 @@
           "year": 2026,
           "venue": "ICML 2026",
           "url": "https://proceedings.mlr.press/v306/hermon26a.html"
+        }
+      ]
+    },
+    {
+      "id": "wen-zhang",
+      "name": "Wen Zhang",
+      "publication_name": "Wen Zhang",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/osdi26-zhang-wen.pdf",
+      "institutions": [
+        "University of California, Berkeley"
+      ],
+      "papers": [
+        "osdi26-zhang-policies"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "osdi26-zhang-policies",
+          "title": "Extracting Database Access-Control Policies from Web Applications",
+          "year": 2026,
+          "venue": "USENIX OSDI 2026",
+          "url": "https://www.usenix.org/conference/osdi26/presentation/zhang-wen"
+        }
+      ]
+    },
+    {
+      "id": "wenbin-hu",
+      "name": "Wenbin Hu",
+      "publication_name": "Wenbin Hu",
+      "homepage": "",
+      "profile_source": "https://aclanthology.org/2026.acl-long.294.pdf",
+      "institutions": [
+        "香港科技大學"
+      ],
+      "papers": [
+        "acl26-li-contextlens"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "acl26-li-contextlens",
+          "title": "ContextLens: Modeling Imperfect Privacy and Safety Context for Legal Compliance",
+          "year": 2026,
+          "venue": "ACL 2026",
+          "url": "https://aclanthology.org/2026.acl-long.294/"
         }
       ]
     },
@@ -34109,7 +36146,7 @@
       "recent_papers": [
         {
           "id": "fse26-yuan-secure-logging",
-          "title": "Secure Logging in Practice: A Taxonomy, Benchmark, and LLM-Based Analysis",
+          "title": "Towards Secure Logging: Characterizing and Benchmarking Logging Code Security Issues with LLMs",
           "year": 2026,
           "venue": "ACM FSE 2026",
           "url": "https://doi.org/10.1145/3797129"
@@ -34579,6 +36616,37 @@
           "year": 2026,
           "venue": "ICML 2026",
           "url": "https://proceedings.mlr.press/v306/yu26bq.html"
+        }
+      ]
+    },
+    {
+      "id": "yan-tsung-wang",
+      "name": "Yan-Tsung Wang",
+      "publication_name": "Yan-Tsung Wang",
+      "homepage": "",
+      "profile_source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf",
+      "institutions": [
+        "國立臺灣大學"
+      ],
+      "papers": [
+        "cvpr26-jianglin-tridf"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "title": "TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.html"
         }
       ]
     },
@@ -35577,6 +37645,38 @@
       ]
     },
     {
+      "id": "yingqian-hao",
+      "name": "Yingqian Hao",
+      "publication_name": "Yingqian Hao",
+      "homepage": "",
+      "profile_source": "https://www.ndss-symposium.org/wp-content/uploads/2026-f1691-paper.pdf",
+      "institutions": [
+        "中国科学院大学",
+        "中国科学院计算机网络信息中心"
+      ],
+      "papers": [
+        "ndss26-hao-pathprob"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ndss26-hao-pathprob",
+          "title": "PathProb: Probabilistic Inference and Path Scoring for Enhanced and Flexible BGP Route Leak Detection",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/pathprob-probabilistic-inference-and-path-scoring-for-enhanced-and-flexible-bgp-route-leak-detection/"
+        }
+      ]
+    },
+    {
       "id": "yiran-chen-duke",
       "name": "Yiran Chen",
       "publication_name": "Yiran Chen",
@@ -35728,6 +37828,37 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
+      "id": "yixin-zou",
+      "name": "Yixin Zou",
+      "publication_name": "Yixin Zou",
+      "homepage": "",
+      "profile_source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "institutions": [
+        "Max Planck Institute for Security and Privacy"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/sp63933.2026.00005"
         }
       ]
     },
@@ -36104,6 +38235,37 @@
       ]
     },
     {
+      "id": "yu-ting-ta",
+      "name": "Yu-Ting Ta",
+      "publication_name": "Yu-Ting Ta",
+      "homepage": "",
+      "profile_source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf",
+      "institutions": [
+        "國立臺灣大學"
+      ],
+      "papers": [
+        "cvpr26-jianglin-tridf"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "title": "TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.html"
+        }
+      ]
+    },
+    {
       "id": "yuan-tian-ucla",
       "name": "Yuan Tian",
       "publication_name": "Yuan Tian",
@@ -36193,6 +38355,38 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://doi.org/10.1109/SP63933.2026.00002"
+        }
+      ]
+    },
+    {
+      "id": "yue-deng",
+      "name": "Yue Deng",
+      "publication_name": "Yue Deng",
+      "homepage": "",
+      "profile_source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "institutions": [
+        "Max Planck Institute for Security and Privacy",
+        "香港科技大學"
+      ],
+      "papers": [
+        "sp26-munyendo-advice"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/sp63933.2026.00005"
         }
       ]
     },
@@ -36538,6 +38732,37 @@
       ]
     },
     {
+      "id": "yulin-chen",
+      "name": "Yulin Chen",
+      "publication_name": "Yulin Chen",
+      "homepage": "",
+      "profile_source": "https://aclanthology.org/2026.acl-long.294.pdf",
+      "institutions": [
+        "National University of Singapore"
+      ],
+      "papers": [
+        "acl26-li-contextlens"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "acl26-li-contextlens",
+          "title": "ContextLens: Modeling Imperfect Privacy and Safety Context for Legal Compliance",
+          "year": 2026,
+          "venue": "ACL 2026",
+          "url": "https://aclanthology.org/2026.acl-long.294/"
+        }
+      ]
+    },
+    {
       "id": "yunyi-zhang-tsinghua",
       "name": "Yunyi Zhang",
       "publication_name": "Yunyi Zhang",
@@ -36685,7 +38910,7 @@
       "recent_papers": [
         {
           "id": "ndss26-kubo-action-required",
-          "title": "Action Required: The State of GitHub Actions Security in the Wild",
+          "title": "Action Required: A Mixed-Methods Study of Security Practices in GitHub Actions",
           "year": 2026,
           "venue": "NDSS 2026",
           "url": "https://doi.org/10.14722/ndss.2026.240483"
@@ -36720,6 +38945,38 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
+      "id": "yuxuan-chen",
+      "name": "Yuxuan Chen",
+      "publication_name": "Yuxuan Chen",
+      "homepage": "",
+      "profile_source": "https://www.ndss-symposium.org/wp-content/uploads/2026-f1691-paper.pdf",
+      "institutions": [
+        "中国科学院大学",
+        "中国科学院计算机网络信息中心"
+      ],
+      "papers": [
+        "ndss26-hao-pathprob"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ndss26-hao-pathprob",
+          "title": "PathProb: Probabilistic Inference and Path Scoring for Enhanced and Flexible BGP Route Leak Detection",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/pathprob-probabilistic-inference-and-path-scoring-for-enhanced-and-flexible-bgp-route-leak-detection/"
         }
       ]
     },
@@ -37524,7 +39781,7 @@
       "recent_papers": [
         {
           "id": "fse26-yuan-secure-logging",
-          "title": "Secure Logging in Practice: A Taxonomy, Benchmark, and LLM-Based Analysis",
+          "title": "Towards Secure Logging: Characterizing and Benchmarking Logging Code Security Issues with LLMs",
           "year": 2026,
           "venue": "ACM FSE 2026",
           "url": "https://doi.org/10.1145/3797129"
@@ -38238,7 +40495,7 @@
       "recent_papers": [
         {
           "id": "fse26-yuan-secure-logging",
-          "title": "Secure Logging in Practice: A Taxonomy, Benchmark, and LLM-Based Analysis",
+          "title": "Towards Secure Logging: Characterizing and Benchmarking Logging Code Security Issues with LLMs",
           "year": 2026,
           "venue": "ACM FSE 2026",
           "url": "https://doi.org/10.1145/3797129"
@@ -38621,6 +40878,68 @@
       ]
     },
     {
+      "id": "yangqiu-song",
+      "name": "宋陽秋",
+      "publication_name": "Yangqiu Song",
+      "homepage": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yqsong?u=yqsong",
+      "profile_source": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yqsong?u=yqsong",
+      "institutions": [
+        "香港科技大學"
+      ],
+      "papers": [
+        "acl26-li-contextlens"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "acl26-li-contextlens",
+          "title": "ContextLens: Modeling Imperfect Privacy and Safety Context for Legal Compliance",
+          "year": 2026,
+          "venue": "ACL 2026",
+          "url": "https://aclanthology.org/2026.acl-long.294/"
+        }
+      ]
+    },
+    {
+      "id": "hong-han-shuai",
+      "name": "帥宏翰",
+      "publication_name": "Hong-Han Shuai",
+      "homepage": "https://scholar.nycu.edu.tw/zh/persons/hong-han-shuai/",
+      "profile_source": "https://scholar.nycu.edu.tw/zh/persons/hong-han-shuai/",
+      "institutions": [
+        "國立陽明交通大學"
+      ],
+      "papers": [
+        "cvpr26-jianglin-tridf"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "title": "TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.html"
+        }
+      ]
+    },
+    {
       "id": "yue-zhang",
       "name": "张悦",
       "publication_name": "Yue Zhang",
@@ -38742,6 +41061,101 @@
           "year": 2026,
           "venue": "ISSTA 2026",
           "url": "https://arxiv.org/abs/2607.17619"
+        }
+      ]
+    },
+    {
+      "id": "yu-wen-tseng",
+      "name": "曾昱文",
+      "publication_name": "Yu-Wen Tseng",
+      "homepage": "",
+      "profile_source": "https://aimm.cmlab.csie.ntu.edu.tw/member.html",
+      "institutions": [
+        "國立臺灣大學"
+      ],
+      "papers": [
+        "cvpr26-jianglin-tridf"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "title": "TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.html"
+        }
+      ]
+    },
+    {
+      "id": "yanbiao-li",
+      "name": "李彦彪",
+      "publication_name": "Yanbiao Li",
+      "homepage": "https://english.cnic.cas.cn/scientists/202610/t20261015_1203761.html",
+      "profile_source": "https://english.cnic.cas.cn/scientists/",
+      "institutions": [
+        "中国科学院大学",
+        "中国科学院计算机网络信息中心"
+      ],
+      "papers": [
+        "ndss26-hao-pathprob"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ndss26-hao-pathprob",
+          "title": "PathProb: Probabilistic Inference and Path Scoring for Enhanced and Flexible BGP Route Leak Detection",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/pathprob-probabilistic-inference-and-path-scoring-for-enhanced-and-flexible-bgp-route-leak-detection/"
+        }
+      ]
+    },
+    {
+      "id": "haoran-li-contextlens",
+      "name": "李浩然",
+      "publication_name": "Haoran Li",
+      "homepage": "https://teapotliid.github.io/",
+      "profile_source": "https://teapotliid.github.io/",
+      "institutions": [
+        "北京航空航天大学",
+        "香港科技大學"
+      ],
+      "papers": [
+        "acl26-li-contextlens"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "acl26-li-contextlens",
+          "title": "ContextLens: Modeling Imperfect Privacy and Safety Context for Legal Compliance",
+          "year": 2026,
+          "venue": "ACL 2026",
+          "url": "https://aclanthology.org/2026.acl-long.294/"
         }
       ]
     },
@@ -38968,6 +41382,70 @@
       ]
     },
     {
+      "id": "hui-zou",
+      "name": "邹慧",
+      "publication_name": "Hui Zou",
+      "homepage": "https://www.cnic.cas.cn/yjsjy/202506/t20250612_7802398.html",
+      "profile_source": "https://www.cnic.cas.cn/yjsjy/202506/t20250612_7802398.html",
+      "institutions": [
+        "中国科学院大学",
+        "中国科学院计算机网络信息中心"
+      ],
+      "papers": [
+        "ndss26-hao-pathprob"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ndss26-hao-pathprob",
+          "title": "PathProb: Probabilistic Inference and Path Scoring for Enhanced and Flexible BGP Route Leak Detection",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/pathprob-probabilistic-inference-and-path-scoring-for-enhanced-and-flexible-bgp-route-leak-detection/"
+        }
+      ]
+    },
+    {
+      "id": "wen-huang-cheng",
+      "name": "鄭文皇",
+      "publication_name": "Wen-Huang Cheng",
+      "homepage": "https://www.csie.ntu.edu.tw/~wenhuang/",
+      "profile_source": "https://www.csie.ntu.edu.tw/~wenhuang/",
+      "institutions": [
+        "VinUniversity",
+        "國立臺灣大學"
+      ],
+      "papers": [
+        "cvpr26-jianglin-tridf"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "title": "TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.html"
+        }
+      ]
+    },
+    {
       "id": "ting-chen",
       "name": "陈厅",
       "publication_name": "Ting Chen",
@@ -39185,6 +41663,37 @@
       ]
     },
     {
+      "id": "sirui-han",
+      "name": "韓斯睿",
+      "publication_name": "Sirui Han",
+      "homepage": "https://researchportal.hkust.edu.hk/en/persons/sirui-han/",
+      "profile_source": "https://researchportal.hkust.edu.hk/en/persons/sirui-han/",
+      "institutions": [
+        "香港科技大學"
+      ],
+      "papers": [
+        "acl26-li-contextlens"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "acl26-li-contextlens",
+          "title": "ContextLens: Modeling Imperfect Privacy and Safety Context for Legal Compliance",
+          "year": 2026,
+          "venue": "ACL 2026",
+          "url": "https://aclanthology.org/2026.acl-long.294/"
+        }
+      ]
+    },
+    {
       "id": "fuchen-ma",
       "name": "马福辰",
       "publication_name": "Fuchen Ma",
@@ -39212,6 +41721,61 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://doi.org/10.1109/SP63933.2026.00002"
+        }
+      ]
+    },
+    {
+      "id": "kang-yang-huang",
+      "name": "黃康洋",
+      "publication_name": "Kang-Yang Huang",
+      "homepage": "",
+      "profile_source": "https://aimm.cmlab.csie.ntu.edu.tw/member.html",
+      "institutions": [
+        "國立臺灣大學"
+      ],
+      "papers": [
+        "cvpr26-jianglin-tridf"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "title": "TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection",
+          "year": 2026,
+          "venue": "CVPR 2026",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.html"
+        }
+      ]
+    },
+    {
+      "id": "ahmed-e-hassan",
+      "name": "Ahmed E. Hassan",
+      "publication_name": "Ahmed E. Hassan",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2603.27067v1",
+      "institutions": [
+        "Queen’s University"
+      ],
+      "papers": [
+        "tosem26-sridharkumar-protracted"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-sridharkumar-protracted",
+          "title": "Detecting Protracted Vulnerabilities in Open Source Projects",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3809490"
         }
       ]
     },
@@ -39260,6 +41824,30 @@
           "year": 2026,
           "venue": "TOSEM",
           "url": "https://doi.org/10.1145/3861341"
+        }
+      ]
+    },
+    {
+      "id": "arjun-sridharkumar",
+      "name": "Arjun Sridharkumar",
+      "publication_name": "Arjun Sridharkumar",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2603.27067v1",
+      "institutions": [
+        "University of Toronto"
+      ],
+      "papers": [
+        "tosem26-sridharkumar-protracted"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-sridharkumar-protracted",
+          "title": "Detecting Protracted Vulnerabilities in Open Source Projects",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3809490"
         }
       ]
     },
@@ -39336,6 +41924,54 @@
       ]
     },
     {
+      "id": "eng-lieh-ouh",
+      "name": "Eng Lieh Ouh",
+      "publication_name": "Eng Lieh Ouh",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2603.17266v1",
+      "institutions": [
+        "Singapore Management University"
+      ],
+      "papers": [
+        "tosem26-irsan-patches"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-irsan-patches",
+          "title": "Revisiting Vulnerability Patch Identification on Data in the Wild",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3806044"
+        }
+      ]
+    },
+    {
+      "id": "ferdian-thung",
+      "name": "Ferdian Thung",
+      "publication_name": "Ferdian Thung",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2603.17266v1",
+      "institutions": [
+        "Singapore Management University"
+      ],
+      "papers": [
+        "tosem26-irsan-patches"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-irsan-patches",
+          "title": "Revisiting Vulnerability Patch Identification on Data in the Wild",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3806044"
+        }
+      ]
+    },
+    {
       "id": "hanan-hibshi",
       "name": "Hanan Hibshi",
       "publication_name": "Hanan Hibshi",
@@ -39357,6 +41993,30 @@
           "year": 2026,
           "venue": "TOSEM",
           "url": "https://doi.org/10.1145/3798277"
+        }
+      ]
+    },
+    {
+      "id": "hong-jin-kang",
+      "name": "Hong Jin Kang",
+      "publication_name": "Hong Jin Kang",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2603.17266v1",
+      "institutions": [
+        "The University of Sydney"
+      ],
+      "papers": [
+        "tosem26-irsan-patches"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-irsan-patches",
+          "title": "Revisiting Vulnerability Patch Identification on Data in the Wild",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3806044"
         }
       ]
     },
@@ -39385,6 +42045,30 @@
       ]
     },
     {
+      "id": "huihui-huang",
+      "name": "Huihui Huang",
+      "publication_name": "Huihui Huang",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2603.17266v1",
+      "institutions": [
+        "Singapore Management University"
+      ],
+      "papers": [
+        "tosem26-irsan-patches"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-irsan-patches",
+          "title": "Revisiting Vulnerability Patch Identification on Data in the Wild",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3806044"
+        }
+      ]
+    },
+    {
       "id": "ian-mccormack",
       "name": "Ian McCormack",
       "publication_name": "Ian McCormack",
@@ -39405,6 +42089,54 @@
           "year": 2026,
           "venue": "TOSEM",
           "url": "https://doi.org/10.1145/3798277"
+        }
+      ]
+    },
+    {
+      "id": "ivana-clairine-irsan",
+      "name": "Ivana Clairine Irsan",
+      "publication_name": "Ivana Clairine Irsan",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2603.17266v1",
+      "institutions": [
+        "Singapore Management University"
+      ],
+      "papers": [
+        "tosem26-irsan-patches"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-irsan-patches",
+          "title": "Revisiting Vulnerability Patch Identification on Data in the Wild",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3806044"
+        }
+      ]
+    },
+    {
+      "id": "jiayuan-zhou",
+      "name": "Jiayuan Zhou",
+      "publication_name": "Jiayuan Zhou",
+      "homepage": "https://www.jiayuanzhou.com/",
+      "profile_source": "https://www.jiayuanzhou.com/",
+      "institutions": [
+        "Queen’s University"
+      ],
+      "papers": [
+        "tosem26-sridharkumar-protracted"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-sridharkumar-protracted",
+          "title": "Detecting Protracted Vulnerabilities in Open Source Projects",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3809490"
         }
       ]
     },
@@ -39505,6 +42237,54 @@
       ]
     },
     {
+      "id": "lwin-khin-shar",
+      "name": "Lwin Khin Shar",
+      "publication_name": "Lwin Khin Shar",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2603.17266v1",
+      "institutions": [
+        "Singapore Management University"
+      ],
+      "papers": [
+        "tosem26-irsan-patches"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-irsan-patches",
+          "title": "Revisiting Vulnerability Patch Identification on Data in the Wild",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3806044"
+        }
+      ]
+    },
+    {
+      "id": "marc-miltenberger",
+      "name": "Marc Miltenberger",
+      "publication_name": "Marc Miltenberger",
+      "homepage": "",
+      "profile_source": "https://orbilu.uni.lu/bitstream/10993/68470/1/TOSEM2025_TaskFlow.pdf",
+      "institutions": [
+        "Fraunhofer Institute for Secure Information Technology"
+      ],
+      "papers": [
+        "tosem26-alecci-taskflow"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-alecci-taskflow",
+          "title": "TaskFlow: LLMs for Android Taint Specification",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3815184"
+        }
+      ]
+    },
+    {
       "id": "preetha-chatterjee",
       "name": "Preetha Chatterjee",
       "publication_name": "Preetha Chatterjee",
@@ -39525,6 +42305,54 @@
           "year": 2026,
           "venue": "TOSEM",
           "url": "https://doi.org/10.1145/3861341"
+        }
+      ]
+    },
+    {
+      "id": "ratnadira-widyasari",
+      "name": "Ratnadira Widyasari",
+      "publication_name": "Ratnadira Widyasari",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2603.17266v1",
+      "institutions": [
+        "Singapore Management University"
+      ],
+      "papers": [
+        "tosem26-irsan-patches"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-irsan-patches",
+          "title": "Revisiting Vulnerability Patch Identification on Data in the Wild",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3806044"
+        }
+      ]
+    },
+    {
+      "id": "safwat-hassan",
+      "name": "Safwat Hassan",
+      "publication_name": "Safwat Hassan",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2603.27067v1",
+      "institutions": [
+        "University of Toronto"
+      ],
+      "papers": [
+        "tosem26-sridharkumar-protracted"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-sridharkumar-protracted",
+          "title": "Detecting Protracted Vulnerabilities in Open Source Projects",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3809490"
         }
       ]
     },
@@ -39553,6 +42381,30 @@
       ]
     },
     {
+      "id": "sara-al-hajj-ibrahim",
+      "name": "Sara Al Hajj Ibrahim",
+      "publication_name": "Sara Al Hajj Ibrahim",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2603.27067v1",
+      "institutions": [
+        "University of Toronto"
+      ],
+      "papers": [
+        "tosem26-sridharkumar-protracted"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-sridharkumar-protracted",
+          "title": "Detecting Protracted Vulnerabilities in Open Source Projects",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3809490"
+        }
+      ]
+    },
+    {
       "id": "sen-fang",
       "name": "Sen Fang",
       "publication_name": "Sen Fang",
@@ -39573,6 +42425,54 @@
           "year": 2026,
           "venue": "TOSEM",
           "url": "https://doi.org/10.1145/3864446"
+        }
+      ]
+    },
+    {
+      "id": "shurui-zhou",
+      "name": "Shurui Zhou",
+      "publication_name": "Shurui Zhou",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2603.27067v1",
+      "institutions": [
+        "University of Toronto"
+      ],
+      "papers": [
+        "tosem26-sridharkumar-protracted"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-sridharkumar-protracted",
+          "title": "Detecting Protracted Vulnerabilities in Open Source Projects",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3809490"
+        }
+      ]
+    },
+    {
+      "id": "ting-zhang",
+      "name": "Ting Zhang",
+      "publication_name": "Ting Zhang",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2603.17266v1",
+      "institutions": [
+        "Monash University"
+      ],
+      "papers": [
+        "tosem26-irsan-patches"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-irsan-patches",
+          "title": "Revisiting Vulnerability Patch Identification on Data in the Wild",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3806044"
         }
       ]
     },
@@ -39625,6 +42525,30 @@
       ]
     },
     {
+      "id": "yikun-li",
+      "name": "Yikun Li",
+      "publication_name": "Yikun Li",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2603.17266v1",
+      "institutions": [
+        "Singapore Management University"
+      ],
+      "papers": [
+        "tosem26-irsan-patches"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-irsan-patches",
+          "title": "Revisiting Vulnerability Patch Identification on Data in the Wild",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3806044"
+        }
+      ]
+    },
+    {
       "id": "yue-pan",
       "name": "Yue Pan",
       "publication_name": "Yue Pan",
@@ -39645,6 +42569,30 @@
           "year": 2026,
           "venue": "TOSEM",
           "url": "https://doi.org/10.1145/3798052"
+        }
+      ]
+    },
+    {
+      "id": "yuliang-wang",
+      "name": "Yuliang Wang",
+      "publication_name": "Yuliang Wang",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2603.27067v1",
+      "institutions": [
+        "University of Toronto"
+      ],
+      "papers": [
+        "tosem26-sridharkumar-protracted"
+      ],
+      "annual_scores": {},
+      "verified_score": 0,
+      "recent_papers": [
+        {
+          "id": "tosem26-sridharkumar-protracted",
+          "title": "Detecting Protracted Vulnerabilities in Open Source Projects",
+          "year": 2026,
+          "venue": "TOSEM",
+          "url": "https://doi.org/10.1145/3809490"
         }
       ]
     },
@@ -40798,10 +43746,34 @@
     },
     {
       "source": "beihang-university",
+      "target": "hkust",
+      "papers": [
+        {
+          "id": "acl26-li-contextlens",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "beihang-university",
       "target": "institute-dataspace",
       "papers": [
         {
           "id": "cvpr26-ying-agentsafe",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "beihang-university",
+      "target": "national-university-of-singapore",
+      "papers": [
+        {
+          "id": "acl26-li-contextlens",
           "year": 2026,
           "venue_group": "ai"
         }
@@ -40826,6 +43798,18 @@
       "papers": [
         {
           "id": "cvpr26-lu-argus",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "beihang-university",
+      "target": "university-of-macau",
+      "papers": [
+        {
+          "id": "acl26-li-contextlens",
           "year": 2026,
           "venue_group": "ai"
         }
@@ -40910,6 +43894,162 @@
       "papers": [
         {
           "id": "ieee-sp26-ye-llm-unlearning",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "boston-college",
+      "target": "federal-center-for-technological-education-of-minas-gerais",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "boston-college",
+      "target": "georgetown-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "boston-college",
+      "target": "georgia-tech",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "boston-college",
+      "target": "hkust",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "boston-college",
+      "target": "indian-institute-of-technology-gandhinagar",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "boston-college",
+      "target": "indiana-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "boston-college",
+      "target": "lahore-university-of-management-sciences",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "boston-college",
+      "target": "mpi-security-privacy",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "boston-college",
+      "target": "sabanc-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "boston-college",
+      "target": "the-college-of-michoacan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "boston-college",
+      "target": "the-george-washington-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "boston-college",
+      "target": "university-of-ibadan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "boston-college",
+      "target": "university-of-michigan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
           "year": 2026,
           "venue_group": "security"
         }
@@ -41493,6 +44633,18 @@
       "weight": 1
     },
     {
+      "source": "cnic-cas",
+      "target": "ucas",
+      "papers": [
+        {
+          "id": "ndss26-hao-pathprob",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
       "source": "columbia-university",
       "target": "university-of-southern-california",
       "papers": [
@@ -42057,6 +45209,18 @@
       "weight": 1
     },
     {
+      "source": "eth-zurich",
+      "target": "university-of-copenhagen",
+      "papers": [
+        {
+          "id": "ccs26-hublet-lex",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
       "source": "fair-meta",
       "target": "independent-researcher",
       "papers": [
@@ -42064,6 +45228,150 @@
           "id": "neurips25-evtimov-wasp",
           "year": 2025,
           "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "federal-center-for-technological-education-of-minas-gerais",
+      "target": "georgetown-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "federal-center-for-technological-education-of-minas-gerais",
+      "target": "georgia-tech",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "federal-center-for-technological-education-of-minas-gerais",
+      "target": "hkust",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "federal-center-for-technological-education-of-minas-gerais",
+      "target": "indian-institute-of-technology-gandhinagar",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "federal-center-for-technological-education-of-minas-gerais",
+      "target": "indiana-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "federal-center-for-technological-education-of-minas-gerais",
+      "target": "lahore-university-of-management-sciences",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "federal-center-for-technological-education-of-minas-gerais",
+      "target": "mpi-security-privacy",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "federal-center-for-technological-education-of-minas-gerais",
+      "target": "sabanc-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "federal-center-for-technological-education-of-minas-gerais",
+      "target": "the-college-of-michoacan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "federal-center-for-technological-education-of-minas-gerais",
+      "target": "the-george-washington-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "federal-center-for-technological-education-of-minas-gerais",
+      "target": "university-of-ibadan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "federal-center-for-technological-education-of-minas-gerais",
+      "target": "university-of-michigan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
         }
       ],
       "weight": 1
@@ -42100,6 +45408,18 @@
           "id": "usenix-sec26-braunsdorf-safeffi",
           "year": 2026,
           "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "fraunhofer-institute-for-secure-information-technology",
+      "target": "university-luxembourg",
+      "papers": [
+        {
+          "id": "tosem26-alecci-taskflow",
+          "year": 2026,
+          "venue_group": null
         }
       ],
       "weight": 1
@@ -42358,10 +45678,142 @@
     },
     {
       "source": "georgetown-university",
+      "target": "georgia-tech",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgetown-university",
+      "target": "hkust",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgetown-university",
+      "target": "indian-institute-of-technology-gandhinagar",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgetown-university",
+      "target": "indiana-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgetown-university",
+      "target": "lahore-university-of-management-sciences",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgetown-university",
+      "target": "mpi-security-privacy",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgetown-university",
+      "target": "sabanc-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgetown-university",
+      "target": "the-college-of-michoacan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgetown-university",
+      "target": "the-george-washington-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgetown-university",
       "target": "university-california-irvine",
       "papers": [
         {
           "id": "ieee-sp26-wu-agent-permissions",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgetown-university",
+      "target": "university-of-ibadan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgetown-university",
+      "target": "university-of-michigan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
           "year": 2026,
           "venue_group": "security"
         }
@@ -42394,6 +45846,66 @@
     },
     {
       "source": "georgia-tech",
+      "target": "hkust",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgia-tech",
+      "target": "indian-institute-of-technology-gandhinagar",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgia-tech",
+      "target": "indiana-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgia-tech",
+      "target": "lahore-university-of-management-sciences",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgia-tech",
+      "target": "mpi-security-privacy",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgia-tech",
       "target": "oregon-state-university",
       "papers": [
         {
@@ -42410,6 +45922,66 @@
       "papers": [
         {
           "id": "ieee-sp26-ersoy-dark-patterns",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgia-tech",
+      "target": "sabanc-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgia-tech",
+      "target": "the-college-of-michoacan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgia-tech",
+      "target": "the-george-washington-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgia-tech",
+      "target": "university-of-ibadan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgia-tech",
+      "target": "university-of-michigan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
           "year": 2026,
           "venue_group": "security"
         }
@@ -42902,6 +46474,138 @@
       "papers": [
         {
           "id": "usenix-sec26-zhang-resume-injection",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "hkust",
+      "target": "indian-institute-of-technology-gandhinagar",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "hkust",
+      "target": "indiana-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "hkust",
+      "target": "lahore-university-of-management-sciences",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "hkust",
+      "target": "mpi-security-privacy",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "hkust",
+      "target": "national-university-of-singapore",
+      "papers": [
+        {
+          "id": "acl26-li-contextlens",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "hkust",
+      "target": "sabanc-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "hkust",
+      "target": "the-college-of-michoacan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "hkust",
+      "target": "the-george-washington-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "hkust",
+      "target": "university-of-ibadan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "hkust",
+      "target": "university-of-macau",
+      "papers": [
+        {
+          "id": "acl26-li-contextlens",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "hkust",
+      "target": "university-of-michigan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
           "year": 2026,
           "venue_group": "security"
         }
@@ -43413,6 +47117,222 @@
       "weight": 1
     },
     {
+      "source": "indian-institute-of-information-technology-kottayam",
+      "target": "indian-institute-of-technology-kharagpur",
+      "papers": [
+        {
+          "id": "usenix-sec26-badola-anchors",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "indian-institute-of-information-technology-kottayam",
+      "target": "indian-institute-of-technology-madras",
+      "papers": [
+        {
+          "id": "usenix-sec26-badola-anchors",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "indian-institute-of-technology-gandhinagar",
+      "target": "indiana-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "indian-institute-of-technology-gandhinagar",
+      "target": "lahore-university-of-management-sciences",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "indian-institute-of-technology-gandhinagar",
+      "target": "mpi-security-privacy",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "indian-institute-of-technology-gandhinagar",
+      "target": "sabanc-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "indian-institute-of-technology-gandhinagar",
+      "target": "the-college-of-michoacan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "indian-institute-of-technology-gandhinagar",
+      "target": "the-george-washington-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "indian-institute-of-technology-gandhinagar",
+      "target": "university-of-ibadan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "indian-institute-of-technology-gandhinagar",
+      "target": "university-of-michigan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "indian-institute-of-technology-kharagpur",
+      "target": "indian-institute-of-technology-madras",
+      "papers": [
+        {
+          "id": "usenix-sec26-badola-anchors",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "indiana-university",
+      "target": "lahore-university-of-management-sciences",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "indiana-university",
+      "target": "mpi-security-privacy",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "indiana-university",
+      "target": "sabanc-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "indiana-university",
+      "target": "the-college-of-michoacan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "indiana-university",
+      "target": "the-george-washington-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "indiana-university",
+      "target": "university-of-ibadan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "indiana-university",
+      "target": "university-of-michigan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
       "source": "information-engineering-university",
       "target": "jcss-tsinghua-science-city",
       "papers": [
@@ -43557,6 +47477,30 @@
       "weight": 1
     },
     {
+      "source": "international-computer-science-institute",
+      "target": "new-york-university",
+      "papers": [
+        {
+          "id": "osdi26-zhang-policies",
+          "year": 2026,
+          "venue_group": "software"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "international-computer-science-institute",
+      "target": "uc-berkeley",
+      "papers": [
+        {
+          "id": "osdi26-zhang-policies",
+          "year": 2026,
+          "venue_group": "software"
+        }
+      ],
+      "weight": 1
+    },
+    {
       "source": "itu-austria",
       "target": "sba-research",
       "papers": [
@@ -43600,6 +47544,42 @@
           "id": "usenix-sec26-jia-pangolin",
           "year": 2026,
           "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "jilin-university",
+      "target": "ntu-taiwan",
+      "papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "jilin-university",
+      "target": "nycu",
+      "papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "jilin-university",
+      "target": "vinuniversity",
+      "papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "year": 2026,
+          "venue_group": "ai"
         }
       ],
       "weight": 1
@@ -43797,6 +47777,78 @@
       "weight": 1
     },
     {
+      "source": "lahore-university-of-management-sciences",
+      "target": "mpi-security-privacy",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "lahore-university-of-management-sciences",
+      "target": "sabanc-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "lahore-university-of-management-sciences",
+      "target": "the-college-of-michoacan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "lahore-university-of-management-sciences",
+      "target": "the-george-washington-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "lahore-university-of-management-sciences",
+      "target": "university-of-ibadan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "lahore-university-of-management-sciences",
+      "target": "university-of-michigan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
       "source": "mats",
       "target": "university-oxford",
       "papers": [
@@ -43893,6 +47945,30 @@
       "weight": 1
     },
     {
+      "source": "monash-university",
+      "target": "singapore-management-university",
+      "papers": [
+        {
+          "id": "tosem26-irsan-patches",
+          "year": 2026,
+          "venue_group": null
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "monash-university",
+      "target": "university-sydney",
+      "papers": [
+        {
+          "id": "tosem26-irsan-patches",
+          "year": 2026,
+          "venue_group": null
+        }
+      ],
+      "weight": 1
+    },
+    {
       "source": "mongodb-research",
       "target": "netapp",
       "papers": [
@@ -43954,6 +48030,42 @@
     },
     {
       "source": "mpi-security-privacy",
+      "target": "sabanc-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "mpi-security-privacy",
+      "target": "the-college-of-michoacan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "mpi-security-privacy",
+      "target": "the-george-washington-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "mpi-security-privacy",
       "target": "uestc",
       "papers": [
         {
@@ -43966,10 +48078,34 @@
     },
     {
       "source": "mpi-security-privacy",
+      "target": "university-of-ibadan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "mpi-security-privacy",
       "target": "university-of-massachusetts",
       "papers": [
         {
           "id": "usenix-sec26-klix-silicon-heist",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "mpi-security-privacy",
+      "target": "university-of-michigan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
           "year": 2026,
           "venue_group": "security"
         }
@@ -44350,6 +48486,18 @@
     },
     {
       "source": "national-university-of-singapore",
+      "target": "university-of-macau",
+      "papers": [
+        {
+          "id": "acl26-li-contextlens",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "national-university-of-singapore",
       "target": "ustc",
       "papers": [
         {
@@ -44428,6 +48576,18 @@
           "id": "aaai26-shao-offensive-agents",
           "year": 2026,
           "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "new-york-university",
+      "target": "uc-berkeley",
+      "papers": [
+        {
+          "id": "osdi26-zhang-policies",
+          "year": 2026,
+          "venue_group": "software"
         }
       ],
       "weight": 1
@@ -44601,6 +48761,30 @@
       "weight": 1
     },
     {
+      "source": "ntu-taiwan",
+      "target": "nycu",
+      "papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "ntu-taiwan",
+      "target": "vinuniversity",
+      "papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
       "source": "nvidia",
       "target": "stanford-university",
       "papers": [
@@ -44608,6 +48792,18 @@
           "id": "oopsla26-ziad-cufuzz",
           "year": 2026,
           "venue_group": "software"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "nycu",
+      "target": "vinuniversity",
+      "papers": [
+        {
+          "id": "cvpr26-jianglin-tridf",
+          "year": 2026,
+          "venue_group": "ai"
         }
       ],
       "weight": 1
@@ -44793,6 +48989,18 @@
       "weight": 1
     },
     {
+      "source": "queens-university",
+      "target": "university-toronto",
+      "papers": [
+        {
+          "id": "tosem26-sridharkumar-protracted",
+          "year": 2026,
+          "venue_group": null
+        }
+      ],
+      "weight": 1
+    },
+    {
       "source": "rambus-cryptography-research-division",
       "target": "university-of-adelaide",
       "papers": [
@@ -44882,6 +49090,54 @@
       "papers": [
         {
           "id": "usenix-sec26-jannett-passkeys",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "sabanc-university",
+      "target": "the-college-of-michoacan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "sabanc-university",
+      "target": "the-george-washington-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "sabanc-university",
+      "target": "university-of-ibadan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "sabanc-university",
+      "target": "university-of-michigan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
           "year": 2026,
           "venue_group": "security"
         }
@@ -45105,6 +49361,18 @@
       "weight": 1
     },
     {
+      "source": "singapore-management-university",
+      "target": "university-sydney",
+      "papers": [
+        {
+          "id": "tosem26-irsan-patches",
+          "year": 2026,
+          "venue_group": null
+        }
+      ],
+      "weight": 1
+    },
+    {
       "source": "skl-cryptography-digital-economy-security",
       "target": "ucas",
       "papers": [
@@ -45290,6 +49558,66 @@
       "papers": [
         {
           "id": "usenix-sec26-huang-conset",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "the-college-of-michoacan",
+      "target": "the-george-washington-university",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "the-college-of-michoacan",
+      "target": "university-of-ibadan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "the-college-of-michoacan",
+      "target": "university-of-michigan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "the-george-washington-university",
+      "target": "university-of-ibadan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "the-george-washington-university",
+      "target": "university-of-michigan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
           "year": 2026,
           "venue_group": "security"
         }
@@ -45873,6 +50201,18 @@
       "weight": 1
     },
     {
+      "source": "university-of-ibadan",
+      "target": "university-of-michigan",
+      "papers": [
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
       "source": "university-of-maryland",
       "target": "university-pennsylvania",
       "papers": [
@@ -46018,6 +50358,269 @@
     }
   ],
   "publications": [
+    {
+      "id": "sp26-munyendo-advice",
+      "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
+      "year": 2026,
+      "venue": "IEEE S&P 2026",
+      "venue_group": "security",
+      "status": "accepted",
+      "first_seen": "2026-12-21",
+      "url": "https://doi.org/10.1109/sp63933.2026.00005",
+      "institutions": [
+        "the-george-washington-university",
+        "mpi-security-privacy",
+        "georgia-tech",
+        "university-of-michigan",
+        "lahore-university-of-management-sciences",
+        "indiana-university",
+        "sabanc-university",
+        "federal-center-for-technological-education-of-minas-gerais",
+        "hkust",
+        "university-of-ibadan",
+        "indian-institute-of-technology-gandhinagar",
+        "the-college-of-michoacan",
+        "boston-college",
+        "georgetown-university"
+      ],
+      "authors": [
+        "collins-w-munyendo",
+        "veronica-a-rivera",
+        "jackie-hu",
+        "emmanuel-tweneboah",
+        "amna-shahnawaz",
+        "karen-sowon",
+        "dilara-kekulluoglu",
+        "marcos-silva",
+        "yue-deng",
+        "mercy-omeiza",
+        "gayatri-priyadarsini-kancherla",
+        "maria-rosario-niniz-silva",
+        "abhishek-bichhawat",
+        "maryam-mustafa",
+        "francisco-marmolejo-cossio",
+        "elissa-m-redmiles",
+        "yixin-zou"
+      ]
+    },
+    {
+      "id": "cvpr26-jianglin-tridf",
+      "title": "TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection",
+      "year": 2026,
+      "venue": "CVPR 2026",
+      "venue_group": "ai",
+      "status": "accepted",
+      "first_seen": "2026-12-21",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.html",
+      "institutions": [
+        "ntu-taiwan",
+        "nycu",
+        "jilin-university",
+        "vinuniversity"
+      ],
+      "authors": [
+        "jian-yu-jiang-lin",
+        "kang-yang-huang",
+        "ling-zou",
+        "ling-lo",
+        "sheng-ping-yang",
+        "yu-wen-tseng",
+        "kun-hsiang-lin",
+        "chia-ling-chen",
+        "yu-ting-ta",
+        "yan-tsung-wang",
+        "po-ching-chen",
+        "hongxia-xie",
+        "hong-han-shuai",
+        "wen-huang-cheng"
+      ]
+    },
+    {
+      "id": "tosem26-alecci-taskflow",
+      "title": "TaskFlow: LLMs for Android Taint Specification",
+      "year": 2026,
+      "venue": "TOSEM",
+      "venue_group": null,
+      "status": "accepted",
+      "first_seen": "2026-12-21",
+      "url": "https://doi.org/10.1145/3815184",
+      "institutions": [
+        "university-luxembourg",
+        "fraunhofer-institute-for-secure-information-technology"
+      ],
+      "authors": [
+        "marco-alecci-luxembourg",
+        "jordan-samhi-luxembourg",
+        "marc-miltenberger",
+        "steven-arzt",
+        "tegawende-bissyande-luxembourg",
+        "jacques-klein-luxembourg"
+      ]
+    },
+    {
+      "id": "tosem26-irsan-patches",
+      "title": "Revisiting Vulnerability Patch Identification on Data in the Wild",
+      "year": 2026,
+      "venue": "TOSEM",
+      "venue_group": null,
+      "status": "accepted",
+      "first_seen": "2026-12-21",
+      "url": "https://doi.org/10.1145/3806044",
+      "institutions": [
+        "singapore-management-university",
+        "monash-university",
+        "university-sydney"
+      ],
+      "authors": [
+        "ivana-clairine-irsan",
+        "ratnadira-widyasari",
+        "ting-zhang",
+        "huihui-huang",
+        "ferdian-thung",
+        "yikun-li",
+        "lwin-khin-shar",
+        "eng-lieh-ouh",
+        "hong-jin-kang",
+        "david-lo-smu"
+      ]
+    },
+    {
+      "id": "ndss26-hao-pathprob",
+      "title": "PathProb: Probabilistic Inference and Path Scoring for Enhanced and Flexible BGP Route Leak Detection",
+      "year": 2026,
+      "venue": "NDSS 2026",
+      "venue_group": "security",
+      "status": "accepted",
+      "first_seen": "2026-12-21",
+      "url": "https://www.ndss-symposium.org/ndss-paper/pathprob-probabilistic-inference-and-path-scoring-for-enhanced-and-flexible-bgp-route-leak-detection/",
+      "institutions": [
+        "cnic-cas",
+        "ucas"
+      ],
+      "authors": [
+        "yingqian-hao",
+        "hui-zou",
+        "lu-zhou",
+        "yuxuan-chen",
+        "yanbiao-li"
+      ]
+    },
+    {
+      "id": "ccs26-hublet-lex",
+      "title": "Lex: Turning Laws into Enforceable Security Policies",
+      "year": 2026,
+      "venue": "ACM CCS 2026",
+      "venue_group": "security",
+      "status": "accepted",
+      "first_seen": "2026-12-21",
+      "url": "https://doi.org/10.1145/3830454.3846777",
+      "institutions": [
+        "eth-zurich",
+        "university-of-copenhagen"
+      ],
+      "authors": [
+        "francois-hublet",
+        "jakob-merane",
+        "jonas-degelo",
+        "wei-en-hsieh",
+        "srdan-krstic",
+        "david-basin"
+      ]
+    },
+    {
+      "id": "osdi26-zhang-policies",
+      "title": "Extracting Database Access-Control Policies from Web Applications",
+      "year": 2026,
+      "venue": "USENIX OSDI 2026",
+      "venue_group": "software",
+      "status": "accepted",
+      "first_seen": "2026-12-21",
+      "url": "https://www.usenix.org/conference/osdi26/presentation/zhang-wen",
+      "institutions": [
+        "uc-berkeley",
+        "new-york-university",
+        "international-computer-science-institute"
+      ],
+      "authors": [
+        "wen-zhang",
+        "dev-bali",
+        "jamison-kerney",
+        "aurojit-panda",
+        "scott-shenker"
+      ]
+    },
+    {
+      "id": "tosem26-sridharkumar-protracted",
+      "title": "Detecting Protracted Vulnerabilities in Open Source Projects",
+      "year": 2026,
+      "venue": "TOSEM",
+      "venue_group": null,
+      "status": "accepted",
+      "first_seen": "2026-12-21",
+      "url": "https://doi.org/10.1145/3809490",
+      "institutions": [
+        "university-toronto",
+        "queens-university"
+      ],
+      "authors": [
+        "arjun-sridharkumar",
+        "sara-al-hajj-ibrahim",
+        "jiayuan-zhou",
+        "yuliang-wang",
+        "safwat-hassan",
+        "ahmed-e-hassan",
+        "shurui-zhou"
+      ]
+    },
+    {
+      "id": "acl26-li-contextlens",
+      "title": "ContextLens: Modeling Imperfect Privacy and Safety Context for Legal Compliance",
+      "year": 2026,
+      "venue": "ACL 2026",
+      "venue_group": "ai",
+      "status": "accepted",
+      "first_seen": "2026-12-21",
+      "url": "https://aclanthology.org/2026.acl-long.294/",
+      "institutions": [
+        "beihang-university",
+        "hkust",
+        "national-university-of-singapore",
+        "university-of-macau"
+      ],
+      "authors": [
+        "haoran-li-contextlens",
+        "yulin-chen",
+        "huihao-jing",
+        "wenbin-hu",
+        "tsz-ho-li",
+        "chanhou-lou",
+        "hong-ting-tsang",
+        "sirui-han",
+        "yangqiu-song"
+      ]
+    },
+    {
+      "id": "usenix-sec26-badola-anchors",
+      "title": "Anchors that Don't Lift: Understanding Supply Chain Driven Kernel Lock-In and Governance-Mediated Mitigation Strategies in SOHO Devices",
+      "year": 2026,
+      "venue": "USENIX Security 2026",
+      "venue_group": "security",
+      "status": "accepted",
+      "first_seen": "2026-12-21",
+      "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/badola",
+      "institutions": [
+        "indian-institute-of-technology-madras",
+        "indian-institute-of-technology-kharagpur",
+        "indian-institute-of-information-technology-kottayam"
+      ],
+      "authors": [
+        "ritwik-badola",
+        "rajdeep-ghosh",
+        "ashita-gupta",
+        "chester-rebeiro",
+        "mainack-mondal"
+      ]
+    },
     {
       "id": "sigmod27-gu-vpjoin",
       "title": "VPJoin: Verifiable and Privacy-Preserving Multi-Way Join Verification via Zero-Knowledge Proofs",
@@ -47553,6 +52156,30 @@
       ]
     },
     {
+      "id": "fse26-yuan-secure-logging",
+      "title": "Towards Secure Logging: Characterizing and Benchmarking Logging Code Security Issues with LLMs",
+      "year": 2026,
+      "venue": "ACM FSE 2026",
+      "venue_group": "software",
+      "status": "accepted",
+      "first_seen": "2026-10-12",
+      "url": "https://doi.org/10.1145/3797129",
+      "institutions": [
+        "university-of-york",
+        "hkust-guangzhou",
+        "university-waterloo",
+        "university-of-alberta"
+      ],
+      "authors": [
+        "he-yang-yuan-york",
+        "xin-wang-hkust-gz",
+        "kundi-yao-waterloo",
+        "an-ran-chen-alberta",
+        "zishuo-ding-hkust-gz",
+        "zhenhao-li-york"
+      ]
+    },
+    {
       "id": "aaai26-shao-offensive-agents",
       "title": "Towards Effective Offensive Security LLM Agents: Hyperparameter Tuning, LLM as a Judge, and a Lightweight CTF Benchmark",
       "year": 2026,
@@ -47583,32 +52210,8 @@
       ]
     },
     {
-      "id": "fse26-yuan-secure-logging",
-      "title": "Secure Logging in Practice: A Taxonomy, Benchmark, and LLM-Based Analysis",
-      "year": 2026,
-      "venue": "ACM FSE 2026",
-      "venue_group": "software",
-      "status": "accepted",
-      "first_seen": "2026-10-12",
-      "url": "https://doi.org/10.1145/3797129",
-      "institutions": [
-        "university-of-york",
-        "hkust-guangzhou",
-        "university-waterloo",
-        "university-of-alberta"
-      ],
-      "authors": [
-        "he-yang-yuan-york",
-        "xin-wang-hkust-gz",
-        "kundi-yao-waterloo",
-        "an-ran-chen-alberta",
-        "zishuo-ding-hkust-gz",
-        "zhenhao-li-york"
-      ]
-    },
-    {
       "id": "fse26-simsek-pocgen",
-      "title": "PoCGen: Generating Proof-of-Concept Exploits for Vulnerable npm Packages",
+      "title": "PoCGen: Generating Proof-of-Concept Exploits for Vulnerabilities in Npm Packages",
       "year": 2026,
       "venue": "ACM FSE 2026",
       "venue_group": "software",
@@ -47724,7 +52327,7 @@
     },
     {
       "id": "ndss26-kubo-action-required",
-      "title": "Action Required: The State of GitHub Actions Security in the Wild",
+      "title": "Action Required: A Mixed-Methods Study of Security Practices in GitHub Actions",
       "year": 2026,
       "venue": "NDSS 2026",
       "venue_group": "security",

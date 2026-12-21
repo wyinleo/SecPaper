@@ -1724,5 +1724,71 @@
     "evidence_basis": "指定哈希样本的代码逆向、组件通信图、协议结构与 IOC；另引用 Google 的既有分析。",
     "limitations": "本次未取得或运行恶意样本；技术描述限定于报告中的版本。Storm-2453 与 Secret Blizzard 的子群对应被微软标为中等置信度，受害范围也来自厂商调查。",
     "commercial_interest": "发布方销售 Defender 与 Security Copilot，文中产品检测能力未获独立对照验证。"
+  },
+  {
+    "id": "unit42-cloud-identities",
+    "title": "云端身份调查如何串起两台终端的活动",
+    "source": "Unit 42",
+    "source_type": "威胁情报与咨询",
+    "content_type": "事件调查",
+    "published_at": "2026-12-18",
+    "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+    "topics": [
+      "云身份",
+      "事件响应"
+    ],
+    "summary": "Unit 42 从两起勒索调查中还原了企业身份被滥用后的跨应用访问过程。防守方可以按用户和会话关联原本分散的记录。",
+    "highlights": [
+      "报告区分了长期跟踪的六组活动与具体展示的两起事件。",
+      "在其中一台终端上，调查者将登录与约 11 分钟后的浏览器写入记录对齐。",
+      "调查人员核对了终端间传输痕迹，再评估文件来自浏览器下载的解释。"
+    ],
+    "evidence_basis": "事件时间线、登录记录和终端遥测。",
+    "limitations": "两例来自厂商调查，底层企业日志未公开。活动归属及文件来源包含分析人员推断。",
+    "commercial_interest": "发布方提供安全产品和事件响应服务，产品效果未独立评测。"
+  },
+  {
+    "id": "unit42-openvsx-solidity",
+    "title": "能正常检查代码的扩展，也要核对发布来源",
+    "source": "Unit 42",
+    "source_type": "威胁情报与咨询",
+    "content_type": "事件调查",
+    "published_at": "2026-12-15",
+    "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+    "topics": [
+      "编辑器扩展",
+      "软件供应链"
+    ],
+    "summary": "Unit 42 调查的 16 个 Open VSX 扩展仿冒常用 Solidity 工具，具备正常检查能力，同时包含额外的后台行为。",
+    "highlights": [
+      "作者称调查开始时扩展已下架，仍需检查本地历史安装记录。",
+      "市场累计安装量超过 20 万次，研究者怀疑数字遭到人为放大。",
+      "核验时可把发布者身份和工作站实际行为与功能测试分开。"
+    ],
+    "evidence_basis": "报告列出扩展标识，结合 Windows 样本和公开交易记录分析。",
+    "limitations": "安装计数无法换算成受影响人数。技术分析集中在 Windows，其他平台行为需要另行验证。",
+    "commercial_interest": "发布方提供安全产品和事件响应服务，产品效果未独立评测。"
+  },
+  {
+    "id": "cisa-kev-dec18-2026",
+    "title": "CISA 将十项已有利用证据的问题加入修补清单",
+    "source": "CISA",
+    "source_type": "标准与公共机构",
+    "content_type": "安全通告",
+    "published_at": "2026-12-18",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+    "topics": [
+      "漏洞治理",
+      "修补优先级"
+    ],
+    "summary": "CISA 于 12 月 18 日公布十条新增 KEV 记录，可用来调整受影响资产的修补顺序。",
+    "highlights": [
+      "公告列出八项涉及 Mitel 产品的记录和两项 Acronis Backup 记录。",
+      "先把清单与实际部署版本对应，再依据厂商通告检查更新。",
+      "同一产品可能对应多条记录，验收时应逐项核对覆盖范围。"
+    ],
+    "evidence_basis": "CISA 当日公告逐项列出编号，链接到 https://www.cisa.gov/known-exploited-vulnerabilities-catalog 。",
+    "limitations": "公告提供纳入依据，没有逐条披露事件数量或各机构的暴露程度。",
+    "commercial_interest": "公共机构公告，未见产品销售诉求。"
   }
 ]

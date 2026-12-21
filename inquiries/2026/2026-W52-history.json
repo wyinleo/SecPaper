@@ -1,0 +1,3633 @@
+{
+  "checked_at": "2026-12-21T10:49:16.324275+08:00",
+  "scope": "248 条历史项中未接收、有 arXiv 编号、内部排除或早于 2026-09-22",
+  "verified": 211,
+  "pending": [],
+  "records": [
+    {
+      "id": "usenix-sec26-kim-agentic",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/kim-juhee-agentic",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-wang-masleak",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/wang-liwen",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-jeong-network-agent",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/jeong",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-vlummens-bridges",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/vlummens",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-liu-ios",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/liu-yijing",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-jannett-passkeys",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/jannett",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-chen-vulgenie",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/chen-bofei",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-merget-opossum",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/merget",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-chang-retrieval-barrier",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/chang-hongyan",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "issta26-chen-insecure-memory",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2607.17619",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Mon, 20 Jul 2026"
+      ],
+      "comments": "Accepted to the 35th ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA 2026)",
+      "verified": true
+    },
+    {
+      "id": "arxiv-2607-05120-agent-data-injection",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2607.05120",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Mon, 6 Jul 2026"
+      ],
+      "comments": "19 pages, 19 figures, 7 tables",
+      "verified": true
+    },
+    {
+      "id": "arxiv-2607-18063-adaptive-adversaries",
+      "status": "workshop",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2607.18063",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Mon, 20 Jul 2026",
+        "[v2] Fri, 11 Sep 2026"
+      ],
+      "comments": "Second Workshop on Agents in the Wild: Safety, Security, and Beyond",
+      "verified": true
+    },
+    {
+      "id": "arxiv-2607-14611-bad-memory",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2607.14611",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Thu, 16 Jul 2026"
+      ],
+      "comments": "Preprint",
+      "verified": true
+    },
+    {
+      "id": "arxiv-2607-17986-self-state-attacks",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2607.17986",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Mon, 20 Jul 2026",
+        "[v2] Thu, 17 Sep 2026"
+      ],
+      "comments": "21 pages, 3 figures",
+      "verified": true
+    },
+    {
+      "id": "arxiv-2607-16487-fuzz-emup",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2607.16487",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Fri, 17 Jul 2026"
+      ],
+      "comments": "",
+      "verified": true
+    },
+    {
+      "id": "usenix-sec25-liu-agentfuzz",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity25/presentation/liu-fengyu",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec25-ayzenshteyn-cheat",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity25/presentation/ayzenshteyn",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec25-beer-taptrap",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity25/presentation/beer",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec25-shi-xssky",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity25/presentation/shi-youkun",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "arxiv-2607-20759-issuetrojanbench",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2607.20759",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Wed, 22 Jul 2026"
+      ],
+      "comments": "10 pages, 4 figures, 4 tables",
+      "verified": true
+    },
+    {
+      "id": "arxiv-2607-18575-receipt",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2607.18575",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Mon, 20 Jul 2026"
+      ],
+      "comments": "",
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-liu-malicious-skills",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2602.06547",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Fri, 6 Feb 2026",
+        "[v2] Sat, 14 Mar 2026",
+        "[v3] Mon, 1 Jun 2026",
+        "[v4] Wed, 10 Jun 2026"
+      ],
+      "comments": "Accepted to the 35th USENIX Security Symposium (USENIX Security 2026)",
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-zhang-resume-injection",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2605.28999",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Wed, 27 May 2026"
+      ],
+      "comments": "Published in USENIX Security Symposium 2026; Code and artifacts are available at this https URL",
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-huang-conset",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2604.04283",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Sun, 5 Apr 2026"
+      ],
+      "comments": "To appear in the 35th USENIX Security Symposium (USENIX Security 2026)",
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-guo-pyguard",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2601.16463",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Fri, 23 Jan 2026",
+        "[v2] Tue, 27 Jan 2026"
+      ],
+      "comments": "",
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-gegenhuber-transcript",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2607.27510",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Wed, 29 Jul 2026"
+      ],
+      "comments": "Accepted to USENIX Security 2026; Artifacts available at this https URL USENIX Security 2026",
+      "verified": true
+    },
+    {
+      "id": "arxiv-2607-26719-lily",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2607.26719",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Wed, 29 Jul 2026"
+      ],
+      "comments": "41st IEEE/ACM International Conference on Automated Software Engineering (ASE 2026), Oct 2026, Munich (Allemagne), Germany",
+      "verified": true
+    },
+    {
+      "id": "arxiv-2607-27080-memsecbench",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2607.27080",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Wed, 29 Jul 2026"
+      ],
+      "comments": "",
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-luo-agent-dos",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/luo",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-pasquini-aiops",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/pasquini",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-jia-pangolin",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/jia-zhipeng",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-duong-firmrebugger",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/duong",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-ben-simhon-dns",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/ben-simhon",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-xu-dalens",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/xu-liwen",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-kim-timeslice-sandwich",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/kim-hodong",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-klix-silicon-heist",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/klix",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-zhang-stackwarp",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/zhang-ruiyi",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "arxiv-2608-08939-not-a11y",
+      "status": "accepted-workshop",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2608.08939",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Sun, 9 Aug 2026"
+      ],
+      "comments": "Proceedings of the 1st Workshop on Security, Privacy, and Safety of Agentic AI Systems (AGENT-SEC '26), pp. 25-36, ACM, 2026 https://doi.org/10.1145/3847320.3847397 Focus to learn more DOI(s) linking to related resources",
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-liu-picklecloak",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/liu-tong",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-bach-webrtc",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/bach",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-trujillo-tontou",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/trujillo",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-peng-kintsugi",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/peng-yihao",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-koschel-copykat",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/koschel",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-nguyen-menta",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/nguyen-nguyen",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-kumar-tile",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/kumar-akshaya",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-crow-boeing-implant",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/crow",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-beer-webview-http",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/beer",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-li-aliasleap",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/li-ruixuan",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-hu-confundo",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/hu-haoyang",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-karanjai-loginject",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/karanjai",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-syros-muzzle",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/syros",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-he-attriguard",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/he-yu",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-liu-carjacking",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/liu-yangyang",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-xiao-payments",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/xiao",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-zhu-wild",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/zhu-changjia",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-braunsdorf-safeffi",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/braunsdorf",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-pan-fragjam",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/pan",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-zhao-waved",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/zhao-yizhou",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-luo-agentic-concolic",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00003",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp63933.2026.00003",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            18
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-wu-agent-permissions",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2511.17959",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Sat, 22 Nov 2025"
+      ],
+      "comments": "Accepted by the IEEE Symposium on Security and Privacy (S&P) 2026 The IEEE Symposium on Security and Privacy (S&P) 2026 https://doi.org/10.1109/SP63933.2026.00018 Focus to learn more DOI(s) linking to related resources",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-kaya-web-chatbot",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2511.05797",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Sat, 8 Nov 2025"
+      ],
+      "comments": "At IEEE S&P 2026",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-liang-graphrag",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2501.14050",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Thu, 23 Jan 2025",
+        "[v2] Thu, 24 Apr 2025",
+        "[v3] Sat, 7 Jun 2025",
+        "[v4] Tue, 14 Oct 2025"
+      ],
+      "comments": "13 pages. Accepted by IEEE Symposium on Security and Privacy 2026 (S&P 2026)",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-hosseyni-audience-injection",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://sp2026.ieee-security.org/accepted-papers.html",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-duttagupta-fast-pair",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00210",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp63933.2026.00210",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            18
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-androutsopoulos-deepsurf",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2506.15648",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Wed, 18 Jun 2025",
+        "[v2] Fri, 24 Oct 2025"
+      ],
+      "comments": "At IEEE S&P 2026",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-tystahl-cosseter",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00067",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp63933.2026.00067",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            18
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-hertogh-rain",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00063",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp63933.2026.00063",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            18
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-xu-resolver-profiler",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00261",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp63933.2026.00261",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            18
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-espiritu-leafblower",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00008",
+          429
+        ],
+        [
+          "https://sp2026.ieee-security.org/accepted-papers.html",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-li-ip-leasing",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00012",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp63933.2026.00012",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            18
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-zhang-appare",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00013",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp63933.2026.00013",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            18
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-trujillo-register-hiding",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00015",
+          429
+        ],
+        [
+          "https://sp2026.ieee-security.org/accepted-papers.html",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-peng-apiecho",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00016",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp63933.2026.00016",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            5
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-wang-smufuzz",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00011",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp63933.2026.00011",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            18
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-li-webcloak",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00025",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp63933.2026.00025",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            18
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-de-meulemeester-battering-ram",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00052",
+          429
+        ],
+        [
+          "https://sp2026.ieee-security.org/accepted-papers.html",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-roh-ghost",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00047",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp63933.2026.00047",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            18
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-graf-vmscape",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00046",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp63933.2026.00046",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            18
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-arquint-diodon",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2507.00595",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Tue, 1 Jul 2025",
+        "[v2] Tue, 18 Nov 2025"
+      ],
+      "comments": "https://doi.org/10.1109/SP63933.2026.00026 Focus to learn more DOI(s) linking to related resources",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-takahashi-zkfuzz",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2504.11961",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Wed, 16 Apr 2025",
+        "[v2] Fri, 10 Oct 2025",
+        "[v3] Sat, 23 May 2026"
+      ],
+      "comments": "",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-zhang-ragorigin",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2509.13772",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Wed, 17 Sep 2025",
+        "[v2] Sat, 18 Oct 2025"
+      ],
+      "comments": "To appear in the IEEE Symposium on Security and Privacy, 2026",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-wu-enchtable",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2511.09880",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Thu, 13 Nov 2025",
+        "[v2] Wed, 16 Dec 2026"
+      ],
+      "comments": "Accepted by IEEE Symposium on Security and Privacy (S&P) 2026",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-wang-jailbreak-guardrails",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2506.10597",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Thu, 12 Jun 2025",
+        "[v2] Thu, 16 Oct 2025"
+      ],
+      "comments": "Accepted by IEEE S&P 2026 Cycle 1",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-ersoy-dark-patterns",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2510.18113",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Mon, 20 Oct 2025"
+      ],
+      "comments": "At IEEE S&P 2026",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-suri-trojanclimb",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2507.08983",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Fri, 11 Jul 2025"
+      ],
+      "comments": "",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-chen-compiler-backdoor",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2509.11173",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Sun, 14 Sep 2025",
+        "[v2] Tue, 16 Sep 2025",
+        "[v3] Mon, 27 Oct 2025"
+      ],
+      "comments": "This paper is accepted to IEEE S&P 2026, the code is available at this https URL",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-ye-llm-unlearning",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2506.07795",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Mon, 9 Jun 2025"
+      ],
+      "comments": "",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-corrias-maya",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2504.16651",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Wed, 23 Apr 2025",
+        "[v2] Thu, 12 Jun 2025",
+        "[v3] Mon, 15 Sep 2025",
+        "[v4] Fri, 17 Oct 2025"
+      ],
+      "comments": "Paper accepted at the 47th IEEE Symposium on Security and Privacy (S&P 2026)",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-li-portgpt",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2510.22396",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Sat, 25 Oct 2025"
+      ],
+      "comments": "Accepted by IEEE S&P 2026",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-zhai-revelio",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2506.12344",
+          200
+        ],
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00030",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Sat, 14 Jun 2025"
+      ],
+      "comments": "18 pages, 16 figures, IEEE Transaction format",
+      "doi": "10.1109/sp63933.2026.00030",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            18
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-li-cosmic",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2512.22789",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Sun, 28 Dec 2025"
+      ],
+      "comments": "Accepted by the IEEE Symposium on Security and Privacy (S&P) 2026",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-liu-generate-verify",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2504.21199",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Tue, 29 Apr 2025",
+        "[v2] Wed, 11 Jun 2025"
+      ],
+      "comments": "First two authors contributed equally. Remaining authors are ordered alphabetically",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-wang-transient-architectural-execution",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00066",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp63933.2026.00066",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            18
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-dutly-aex-nstep",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2510.14675",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Thu, 16 Oct 2025"
+      ],
+      "comments": "Author's version, to appear, 2026 IEEE Symposium on Security and Privacy (SP)",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-reittinger-passkey-field-study",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00022",
+          429
+        ],
+        [
+          "https://sp2026.ieee-security.org/accepted-papers.html",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-he-chinese-smart-home-privacy",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2506.06591",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Fri, 6 Jun 2025",
+        "[v2] Tue, 28 Oct 2025"
+      ],
+      "comments": "Paper accepted for presentation at IEEE Symposium on Security and Privacy (S&P) 2026",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-li-sator",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2406.15055",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Fri, 21 Jun 2024",
+        "[v2] Thu, 23 Jan 2025",
+        "[v3] Thu, 19 Jun 2025",
+        "[v4] Wed, 13 May 2026"
+      ],
+      "comments": "",
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-pennekamp-hidden-secrets-arxiv",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2604.20927",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Wed, 22 Apr 2026"
+      ],
+      "comments": "20 pages, accepted at 47th IEEE Symposium on Security and Privacy (SP '26) https://doi.org/10.1109/SP63933.2026.00217 Focus to learn more DOI(s) linking to related resources",
+      "verified": true
+    },
+    {
+      "id": "ccs25-todt-bfid",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1145/3719027.3765062",
+          200
+        ]
+      ],
+      "doi": "10.1145/3719027.3765062",
+      "publication": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            19
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ccs25-zhang-uabscan",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1145/3719027.3765199",
+          200
+        ]
+      ],
+      "doi": "10.1145/3719027.3765199",
+      "publication": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            19
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ndss26-li-ace",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.14722/ndss.2026.230352",
+          200
+        ]
+      ],
+      "doi": "10.14722/ndss.2026.230352",
+      "publication": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ndss26-sacchetti-blerp",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.14722/ndss.2026.240121",
+          200
+        ]
+      ],
+      "doi": "10.14722/ndss.2026.240121",
+      "publication": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "issta26-wei-linux-config",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2608.15225",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Sat, 15 Aug 2026"
+      ],
+      "comments": "22 pages, 7 figures. Accepted to ISSTA 2026",
+      "verified": true
+    },
+    {
+      "id": "issta26-huang-secretron",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2608.04523",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Wed, 5 Aug 2026"
+      ],
+      "comments": "The ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA) 2026 https://doi.org/10.1145/3832207 Focus to learn more DOI(s) linking to related resources",
+      "verified": true
+    },
+    {
+      "id": "ase26-ni-triage-nodejs",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2510.20739",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Thu, 23 Oct 2025",
+        "[v2] Mon, 10 Aug 2026"
+      ],
+      "comments": "Accepted at the 41st IEEE/ACM International Conference on Automated Software Engineering (ASE 2026). The version of record is available at this https URL https://doi.org/10.1145/3832783.3837503 Focus to learn more DOI(s) linking to related resources",
+      "verified": true
+    },
+    {
+      "id": "neurips25-zou-agent-red-team-competition",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.52202/085713-2676",
+          200
+        ]
+      ],
+      "doi": "10.52202/085713-2676",
+      "publication": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "neurips25-nie-secodeplt",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.52202/085713-0447",
+          200
+        ]
+      ],
+      "doi": "10.52202/085713-0447",
+      "publication": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "neurips25-aichberger-mip-agent",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2503.10809",
+          200
+        ]
+      ],
+      "versions": [
+        "[v1] Thu, 13 Mar 2025",
+        "[v2] Tue, 4 Nov 2025",
+        "[v3] Tue, 27 Jan 2026"
+      ],
+      "comments": "NeurIPS 2025",
+      "verified": true
+    },
+    {
+      "id": "ccs25-hao-syzspec",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1145/3719027.3744811",
+          200
+        ]
+      ],
+      "doi": "10.1145/3719027.3744811",
+      "publication": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            19
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ndss26-wu-email-aliases",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.14722/ndss.2026.230148",
+          200
+        ]
+      ],
+      "doi": "10.14722/ndss.2026.230148",
+      "publication": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ndss26-migliorelli-pcplost",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.14722/ndss.2026.240862",
+          200
+        ]
+      ],
+      "doi": "10.14722/ndss.2026.240862",
+      "publication": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-liu-wormholes",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/liu-yongheng",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "issta26-alecci-secrets-unlocked",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/49/Secrets-Unlocked-Evaluating-LLMs-for-Secrets-Detection-in-Android-Apps",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "acl26-pham-parasite",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.18653/v1/2026.acl-long.668",
+          200
+        ]
+      ],
+      "doi": "10.18653/v1/2026.acl-long.668",
+      "publication": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "icml26-ye-role-confusion",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://proceedings.mlr.press/v306/ye26b.html",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "cvpr26-chen-dualmirage",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_DualMirage_Hunting_Stealthy_Multimodal_LLM_Agents_via_CAPTCHAs_with_Contour_CVPR_2026_paper.html",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "ccs25-kim-jenga",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1145/3719027.3765217",
+          200
+        ]
+      ],
+      "doi": "10.1145/3719027.3765217",
+      "publication": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            19
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ndss26-kubo-action-required",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.14722/ndss.2026.240483",
+          200
+        ],
+        [
+          "https://doi.org/10.14722/ndss.2026.240483",
+          200
+        ]
+      ],
+      "doi": "10.14722/ndss.2026.240483",
+      "publication": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "verified": true,
+      "retry": "200",
+      "source": "https://api.crossref.org/works/10.14722/ndss.2026.240483",
+      "previous": "Action Required: The State of GitHub Actions Security in the Wild",
+      "corrected": "Action Required: A Mixed-Methods Study of Security Practices in GitHub Actions"
+    },
+    {
+      "id": "ndss26-xiao-modelspy",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.14722/ndss.2026.230141",
+          200
+        ]
+      ],
+      "doi": "10.14722/ndss.2026.230141",
+      "publication": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-lermen-deanonymization",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/lermen",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "fse26-simsek-pocgen",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2506.04962",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1145/3808178",
+          200
+        ],
+        [
+          "https://doi.org/10.1145/3808178",
+          403
+        ]
+      ],
+      "doi": "10.1145/3808178",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            30
+          ]
+        ]
+      },
+      "verified": true,
+      "retry": "000",
+      "source": "https://api.crossref.org/works/10.1145/3808178",
+      "previous": "PoCGen: Generating Proof-of-Concept Exploits for Vulnerable npm Packages",
+      "corrected": "PoCGen: Generating Proof-of-Concept Exploits for Vulnerabilities in Npm Packages"
+    },
+    {
+      "id": "fse26-yuan-secure-logging",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2604.20211",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1145/3797129",
+          200
+        ],
+        [
+          "https://doi.org/10.1145/3797129",
+          403
+        ]
+      ],
+      "doi": "10.1145/3797129",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            30
+          ]
+        ]
+      },
+      "verified": true,
+      "retry": "000",
+      "source": "https://api.crossref.org/works/10.1145/3797129",
+      "previous": "Secure Logging in Practice: A Taxonomy, Benchmark, and LLM-Based Analysis",
+      "corrected": "Towards Secure Logging: Characterizing and Benchmarking Logging Code Security Issues with LLMs"
+    },
+    {
+      "id": "ase26-guo-npm-detectors",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2603.27549",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1145/3832783.3837427",
+          200
+        ]
+      ],
+      "doi": "10.1145/3832783.3837427",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            7
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "neurips25-kuntz-os-harm",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.52202/085713-1502",
+          200
+        ]
+      ],
+      "doi": "10.52202/085713-1502",
+      "publication": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "aaai26-shao-offensive-agents",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2508.05674",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1609/aaai.v40i35.40210",
+          200
+        ]
+      ],
+      "doi": "10.1609/aaai.v40i35.40210",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            14
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "iccv25-dong-vpr-cloak",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://openaccess.thecvf.com/content/ICCV2025/html/Dong_VPR-Cloak_A_First_Look_at_Privacy_Cloak_Against_Visual_Place_ICCV_2025_paper.html",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "ieee-sp26-li-nanotag",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2509.22027",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00231",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp63933.2026.00231",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            18
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ccs25-baumer-ssh-strict-kex",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2509.10895",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1145/3719027.3765208",
+          "ReadTimeout"
+        ],
+        [
+          "https://doi.org/10.1145/3719027.3765208",
+          403
+        ]
+      ],
+      "verified": true,
+      "retry": "000",
+      "source": "https://api.crossref.org/works/10.1145/3719027.3765208"
+    },
+    {
+      "id": "cvpr26-ying-agentsafe",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2506.14697",
+          "SSLError"
+        ],
+        [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Ying_AGENTSAFE_Benchmarking_the_Safety_of_Embodied_Agents_on_Hazardous_Instructions_CVPR_2026_paper.html",
+          "ReadTimeout"
+        ]
+      ],
+      "verified": true,
+      "retry": "000",
+      "source": "https://arxiv.org/abs/2506.14697",
+      "method": "arXiv browser metadata",
+      "latest": "v3 2025-10-19"
+    },
+    {
+      "id": "ndss26-wang-obliinjection",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2512.09321",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.14722/ndss.2026.240702",
+          200
+        ]
+      ],
+      "doi": "10.14722/ndss.2026.240702",
+      "publication": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "fse26-guo-bcs",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2606.28870",
+          "SSLError"
+        ],
+        [
+          "https://conf.researchr.org/track/fse-2026/fse-2026-research-papers",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "neurips25-lee-sec-bench",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2506.11791",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.52202/085713-3878",
+          200
+        ]
+      ],
+      "doi": "10.52202/085713-3878",
+      "publication": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "aaai26-wang-mcptox",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2508.14925",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1609/aaai.v40i42.40895",
+          200
+        ]
+      ],
+      "doi": "10.1609/aaai.v40i42.40895",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            14
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "neurips25-evtimov-wasp",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2504.18575",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.52202/085713-0666",
+          200
+        ]
+      ],
+      "doi": "10.52202/085713-0666",
+      "publication": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ndss26-syros-saga",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2504.21034",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.14722/ndss.2026.230869",
+          200
+        ]
+      ],
+      "doi": "10.14722/ndss.2026.230869",
+      "publication": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "osdi26-yin-ucsan",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/osdi26/presentation/yin",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "neurips24-debenedetti-agentdojo",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.52202/079017-2636",
+          200
+        ]
+      ],
+      "doi": "10.52202/079017-2636",
+      "publication": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "satml26-debenedetti-camel",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2503.18813",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1109/SaTML68715.2026.00040",
+          200
+        ]
+      ],
+      "doi": "10.1109/satml68715.2026.00040",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            3
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "iclr24-liu-autodan",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2310.04451",
+          "SSLError"
+        ],
+        [
+          "https://proceedings.iclr.cc/paper_files/paper/2024/hash/f83cb637e159e789f5576ff6848874de-Abstract-Conference.html",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "000",
+      "source": "https://arxiv.org/abs/2310.04451",
+      "method": "arXiv browser metadata",
+      "latest": "v2 2024-03-20"
+    },
+    {
+      "id": "icml24-mazeika-harmbench",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2402.04249",
+          "SSLError"
+        ],
+        [
+          "https://proceedings.mlr.press/v235/mazeika24a.html",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "sp18-chen-angora",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/1803.01307",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1109/SP.2018.00017",
+          200
+        ],
+        [
+          "https://www.ieee-security.org/TC/SP2018/program.html",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp.2018.00017",
+      "publication": {
+        "date-parts": [
+          [
+            2018,
+            5
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "usenix-sec24-baumer-terrapin",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2312.12422",
+          "SSLError"
+        ],
+        [
+          "https://www.usenix.org/conference/usenixsecurity24/presentation/b%C3%A4umer",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "icse19-wang-superion",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/1812.01197",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1109/ICSE.2019.00081",
+          200
+        ]
+      ],
+      "doi": "10.1109/icse.2019.00081",
+      "publication": {
+        "date-parts": [
+          [
+            2019,
+            5
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "acl24-xu-safedecoding",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2402.08983",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.18653/v1/2024.acl-long.303",
+          200
+        ]
+      ],
+      "doi": "10.18653/v1/2024.acl-long.303",
+      "publication": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "aaai25-gong-figstep",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2311.05608",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1609/aaai.v39i22.34568",
+          200
+        ]
+      ],
+      "doi": "10.1609/aaai.v39i22.34568",
+      "publication": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            11
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "sp19-kocher-spectre",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/1801.01203",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1109/SP.2019.00002",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp.2019.00002",
+      "publication": {
+        "date-parts": [
+          [
+            2019,
+            5
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "neurips23-wei-jailbroken",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2307.02483",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.52202/075280-3508",
+          200
+        ]
+      ],
+      "doi": "10.52202/075280-3508",
+      "publication": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "icml24-bailey-image-hijacks",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2309.00236",
+          "SSLError"
+        ],
+        [
+          "https://proceedings.mlr.press/v235/bailey24a.html",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "arxiv-2610-38438-rolefuzzer",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2610.38438",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2610.38438v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "000",
+      "source": "https://export.arxiv.org/abs/2610.38438",
+      "versions": [
+        "[v1] Wed, 28 Oct 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2610-36603-maven-lifecycle",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2610.36603",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2610.36603v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "000",
+      "source": "https://export.arxiv.org/abs/2610.36603",
+      "versions": [
+        "[v1] Tue, 27 Oct 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2610-36612-silent-blindness",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2610.36612",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2610.36612v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "000",
+      "source": "https://export.arxiv.org/abs/2610.36612",
+      "versions": [
+        "[v1] Tue, 27 Oct 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2610-41642-tadp",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2610.41642",
+          "SSLError"
+        ],
+        [
+          "https://wacv.thecvf.com/Conferences/2027/AcceptedPapers",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "arxiv-2611-09808-agent-patch-path",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.09808",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.09808v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "000",
+      "source": "https://export.arxiv.org/abs/2611.09808",
+      "versions": [
+        "[v1] Fri, 6 Nov 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2611-09026-harpoon",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.09026",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.09026v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Fri, 6 Nov 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2611-10099-enmo-safety",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.10099",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.10099v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Fri, 6 Nov 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2611-04672-context-dimensions",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.04672",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.04672v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Tue, 3 Nov 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2611-17012-search-anonymization",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.17012",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.17012v1",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.17012v2",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Thu, 12 Nov 2026",
+        "[v2] Mon, 23 Nov 2026",
+        "[v3] Thu, 17 Dec 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2610-40716-module-shadowing",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2610.40716",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2610.40716v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Thu, 29 Oct 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2610-40744-clic",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2610.40744",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2610.40744v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Thu, 29 Oct 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2610-41307-erase",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2610.41307",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2610.41307v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Fri, 30 Oct 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2610-38789-federated-selection",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2610.38789",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2610.38789v1",
+          "SSLError"
+        ],
+        [
+          "https://neurips.cc/Downloads/2026",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "arxiv-2610-38595-risk-landscape",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2610.38595",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2610.38595v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Wed, 28 Oct 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2610-38543-privacy-assessment",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2610.38543",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2610.38543v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Wed, 28 Oct 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2611-06135-sbvul",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.06135",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.06135v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Wed, 4 Nov 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2611-08281-multimodal-sea",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.08281",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.08281v1",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.08281v2",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Thu, 5 Nov 2026",
+        "[v2] Tue, 1 Dec 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2611-08811-thought-injection",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.08811",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.08811v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Fri, 6 Nov 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2611-08884-audience-privacy",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.08884",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.08884v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Fri, 6 Nov 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2611-11305-intent-auditing",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.11305",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.11305v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Sun, 8 Nov 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2611-06629-glasswing-evidence",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.06629",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.06629v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Wed, 4 Nov 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2611-18442-cantraj",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.18442",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.18442v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Fri, 13 Nov 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2611-18312-magnetic-rail",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.18312",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1145/3830454.3846554",
+          200
+        ]
+      ],
+      "doi": "10.1145/3830454.3846554",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            14
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "arxiv-2611-18293-privacypr",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.18293",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.18293v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Fri, 13 Nov 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2611-17123-codeql-rewrites",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.17123",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.17123v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Thu, 12 Nov 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2611-18133-linera",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.18133",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.18133v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Fri, 13 Nov 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2611-17115-caplite",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.17115",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.17115v1",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Thu, 12 Nov 2026"
+      ]
+    },
+    {
+      "id": "arxiv-2611-17520-weakest-agent",
+      "status": "workshop",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.17520",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.17520v1",
+          "SSLError"
+        ],
+        [
+          "https://meta-agents-workshop.github.io/",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "arxiv-2611-16493-rea-bench",
+      "status": "preprint-unreviewed",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.16493",
+          "SSLError"
+        ],
+        [
+          "https://arxiv.org/abs/2611.16493v1",
+          "SSLError"
+        ],
+        [
+          "https://huggingface.co/datasets/Alibaba-AAIG/ReA-Bench",
+          "SSLError"
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Thu, 12 Nov 2026",
+        "[v2] Mon, 16 Nov 2026",
+        "[v3] Mon, 30 Nov 2026",
+        "[v4] Fri, 4 Dec 2026",
+        "[v5] Mon, 7 Dec 2026",
+        "[v6] Mon, 14 Dec 2026"
+      ]
+    },
+    {
+      "id": "tosem26-sajadi-ai-patches",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2507.02976",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1145/3861341",
+          "ReadTimeout"
+        ],
+        [
+          "https://doi.org/10.1145/3861341",
+          403
+        ]
+      ],
+      "verified": true,
+      "retry": "200",
+      "versions": [
+        "[v1] Mon, 30 Jun 2025",
+        "[v2] Thu, 24 Jul 2025",
+        "[v3] Mon, 29 Dec 2025",
+        "[v4] Sun, 1 Nov 2026"
+      ]
+    },
+    {
+      "id": "conext26-stoeger-authenticated-browsing",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1145/3856957",
+          200
+        ]
+      ],
+      "doi": "10.1145/3856957",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            19
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ozchi26-nansen-age-verification",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2605.00368",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1145/3847401.3847421",
+          200
+        ]
+      ],
+      "doi": "10.1145/3847401.3847421",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            20
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "tosem26-mccormack-unsafe-rust",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2404.02230",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1145/3798277",
+          200
+        ]
+      ],
+      "doi": "10.1145/3798277",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            18
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "tosem26-li-state-update",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2508.06192",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1145/3798052",
+          200
+        ]
+      ],
+      "doi": "10.1145/3798052",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            18
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ccs26-liu-drip",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2511.00447",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1145/3830454.3832577",
+          200
+        ]
+      ],
+      "doi": "10.1145/3830454.3832577",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            14
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "icml26-hagag-architecture",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://proceedings.mlr.press/v306/hagag26a.html",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "icml26-hermon-secfid",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://proceedings.mlr.press/v306/hermon26a.html",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "osdi26-sharma-mohabi",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/osdi26/presentation/sharma",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "tops26-schiele-attack-tree-distance",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2503.02499",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1145/3850236",
+          200
+        ]
+      ],
+      "doi": "10.1145/3850236",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            28
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "aiethics26-hafeez-safecalib",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1007/s43681-026-01561-x",
+          200
+        ]
+      ],
+      "doi": "10.1007/s43681-026-01561-x",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            24
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ndss26-weissteiner-dns-monitoring",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.14722/ndss.2026.242287",
+          429
+        ],
+        [
+          "https://www.ndss-symposium.org/ndss-paper/continuous-user-behavior-monitoring-using-dns-cache-timing-attacks/",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "sp26-luo-oauth-linking",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00128",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp63933.2026.00128",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            5
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-li-nfc-forgery",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/li-yilin",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "fm26-ceragioli-mordente",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1007/978-3-032-26204-2_24",
+          200
+        ]
+      ],
+      "doi": "10.1007/978-3-032-26204-2_24",
+      "publication": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "osdi26-lai-janus",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/osdi26/presentation/lai",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "cvpr26-lu-argus",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Lu_ARGUS_Defending_Against_Multimodal_Indirect_Prompt_Injection_via_Steering_Instruction-Following_CVPR_2026_paper.html",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "acl26-goel-privacy-collapse",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.18653/v1/2026.acl-long.400",
+          200
+        ]
+      ],
+      "doi": "10.18653/v1/2026.acl-long.400",
+      "publication": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ndss26-zhang-bacnet",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.14722/ndss.2026.230794",
+          200
+        ]
+      ],
+      "doi": "10.14722/ndss.2026.230794",
+      "publication": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ccs26-zhou-porta",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2611.33015",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1145/3830454.3846557",
+          200
+        ]
+      ],
+      "doi": "10.1145/3830454.3846557",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            14
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "sp26-thomas-riscy",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00192",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp63933.2026.00192",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            18
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-spyridakis-health",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/spyridakis",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "pldi26-hansen-memory-safety",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2507.11282",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1145/3808260",
+          200
+        ]
+      ],
+      "doi": "10.1145/3808260",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            8
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "oopsla26-ziad-cufuzz",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2603.12485",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1145/3798231",
+          200
+        ]
+      ],
+      "doi": "10.1145/3798231",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            10
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "iclr26-chang-chatinject",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2509.22830",
+          "SSLError"
+        ],
+        [
+          "https://iclr.cc/virtual/2026/poster/10009048",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "icml26-kim-causalarmor",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2602.07918",
+          "SSLError"
+        ],
+        [
+          "https://proceedings.mlr.press/v306/kim26bj.html",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "tosem26-yang-training-privacy",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2512.07814",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1145/3864446",
+          200
+        ]
+      ],
+      "doi": "10.1145/3864446",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "ccs26-galletta-bpfence",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2609.13930",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1145/3830454.3846689",
+          200
+        ]
+      ],
+      "doi": "10.1145/3830454.3846689",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            14
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "sp26-ma-camveil",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.1109/SP63933.2026.00002",
+          200
+        ]
+      ],
+      "doi": "10.1109/sp63933.2026.00002",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            18
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "usenix-sec26-erinola-quic",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://www.usenix.org/conference/usenixsecurity26/presentation/erinola",
+          200
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "id": "ndss26-zhou-airsnitch",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.14722/ndss.2026.241282",
+          200
+        ]
+      ],
+      "doi": "10.14722/ndss.2026.241282",
+      "publication": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "fse26-buhler-agentbound",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://arxiv.org/abs/2510.21236",
+          "SSLError"
+        ],
+        [
+          "https://api.crossref.org/works/10.1145/3808103",
+          200
+        ]
+      ],
+      "doi": "10.1145/3808103",
+      "publication": {
+        "date-parts": [
+          [
+            2026,
+            6,
+            30
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "acl26-hui-privacyr1",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://api.crossref.org/works/10.18653/v1/2026.acl-long.2130",
+          200
+        ]
+      ],
+      "doi": "10.18653/v1/2026.acl-long.2130",
+      "publication": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "verified": true
+    },
+    {
+      "id": "cvpr26-chen-adapaction",
+      "status": "accepted",
+      "attempts": [
+        [
+          "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_AdapAction_Adaptive_Target_Action_Backdoor_Attack_against_GUI_Agents_CVPR_2026_paper.html",
+          200
+        ]
+      ],
+      "verified": true
+    }
+  ]
+}

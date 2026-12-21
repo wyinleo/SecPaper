@@ -1,5 +1,5 @@
 {
-  "version": "1.12.19",
+  "version": "1.12.20",
   "reference_systems": [
     {
       "name": "ACM Computing Classification System",
@@ -631,6 +631,16 @@
     "sigmod27-gu-vpjoin": "identity-privacy",
     "acl26-hui-privacyr1": "ai-security",
     "cvpr26-chen-adapaction": "ai-security",
-    "icml26-yu-bkdattr": "ai-security"
+    "icml26-yu-bkdattr": "ai-security",
+    "tosem26-alecci-taskflow": "mobile-iot-security",
+    "tosem26-irsan-patches": "software-application-security",
+    "tosem26-sridharkumar-protracted": "software-application-security",
+    "ndss26-hao-pathprob": "network-communication-security",
+    "sp26-munyendo-advice": "identity-privacy",
+    "usenix-sec26-badola-anchors": "systems-hardware-security",
+    "ccs26-hublet-lex": "identity-privacy",
+    "osdi26-zhang-policies": "systems-hardware-security",
+    "acl26-li-contextlens": "ai-security",
+    "cvpr26-jianglin-tridf": "ai-security"
   }
 }

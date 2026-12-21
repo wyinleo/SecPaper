@@ -1,5 +1,5 @@
 {
-  "version": "1.12.19",
+  "version": "1.12.20",
   "policy": {
     "zh": "中国单位使用官方中文全称；中国学者仅在权威来源可核验中文姓名时使用中文。",
     "other": "非中文单位和学者保留官方拉丁字母名称，不自行翻译。",
@@ -548,6 +548,160 @@
       "display_name": "Squirrel Ai Learning",
       "language": "en",
       "source": "https://proceedings.mlr.press/v306/yu26bw.html"
+    },
+    "Fraunhofer Institute for Secure Information Technology": {
+      "id": "fraunhofer-institute-for-secure-information-technology",
+      "display_name": "Fraunhofer Institute for Secure Information Technology",
+      "language": "en",
+      "source": "https://orbilu.uni.lu/bitstream/10993/68470/1/TOSEM2025_TaskFlow.pdf",
+      "country_code": "DEU"
+    },
+    "Monash University": {
+      "id": "monash-university",
+      "display_name": "Monash University",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2603.17266v1",
+      "country_code": "AUS"
+    },
+    "中国科学院计算机网络信息中心": {
+      "id": "cnic-cas",
+      "display_name": "中国科学院计算机网络信息中心",
+      "language": "zh",
+      "source": "https://www.cnic.cas.cn/yjsjy/202506/t20250612_7802398.html",
+      "country_code": "CHN"
+    },
+    "The George Washington University": {
+      "id": "the-george-washington-university",
+      "display_name": "The George Washington University",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "country_code": "USA"
+    },
+    "University of Michigan": {
+      "id": "university-of-michigan",
+      "display_name": "University of Michigan",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "country_code": "USA"
+    },
+    "Lahore University of Management Sciences": {
+      "id": "lahore-university-of-management-sciences",
+      "display_name": "Lahore University of Management Sciences",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "country_code": "PAK"
+    },
+    "Sabancı University": {
+      "id": "sabanc-university",
+      "display_name": "Sabancı University",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "country_code": "TUR"
+    },
+    "Federal Center for Technological Education of Minas Gerais": {
+      "id": "federal-center-for-technological-education-of-minas-gerais",
+      "display_name": "Federal Center for Technological Education of Minas Gerais",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "country_code": "BRA"
+    },
+    "University of Ibadan": {
+      "id": "university-of-ibadan",
+      "display_name": "University of Ibadan",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "country_code": "NGA"
+    },
+    "Indian Institute of Technology Gandhinagar": {
+      "id": "indian-institute-of-technology-gandhinagar",
+      "display_name": "Indian Institute of Technology Gandhinagar",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "country_code": "IND"
+    },
+    "The College of Michoacán": {
+      "id": "the-college-of-michoacan",
+      "display_name": "The College of Michoacán",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "country_code": "MEX"
+    },
+    "Boston College": {
+      "id": "boston-college",
+      "display_name": "Boston College",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "country_code": "USA"
+    },
+    "Indian Institute of Technology Madras": {
+      "id": "indian-institute-of-technology-madras",
+      "display_name": "Indian Institute of Technology Madras",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/usenixsecurity26-badola.pdf",
+      "country_code": "IND"
+    },
+    "Indian Institute of Technology Kharagpur": {
+      "id": "indian-institute-of-technology-kharagpur",
+      "display_name": "Indian Institute of Technology Kharagpur",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/usenixsecurity26-badola.pdf",
+      "country_code": "IND"
+    },
+    "Indian Institute of Information Technology Kottayam": {
+      "id": "indian-institute-of-information-technology-kottayam",
+      "display_name": "Indian Institute of Information Technology Kottayam",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/usenixsecurity26-badola.pdf",
+      "country_code": "IND"
+    },
+    "University of Copenhagen": {
+      "id": "university-of-copenhagen",
+      "display_name": "University of Copenhagen",
+      "language": "en",
+      "source": "https://krledmno1.github.io/assets/papers/ccs26-lex.pdf",
+      "country_code": "DNK"
+    },
+    "International Computer Science Institute": {
+      "id": "international-computer-science-institute",
+      "display_name": "International Computer Science Institute",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/osdi26-zhang-wen.pdf",
+      "country_code": "USA"
+    },
+    "澳門大學": {
+      "id": "university-of-macau",
+      "display_name": "澳門大學",
+      "language": "zh-Hant",
+      "source": "https://www.um.edu.mo/zh-hant/",
+      "country_code": "CHN"
+    },
+    "國立臺灣大學": {
+      "id": "ntu-taiwan",
+      "display_name": "國立臺灣大學",
+      "language": "zh-Hant",
+      "source": "https://www.csie.ntu.edu.tw/zh_tw/member/Faculty",
+      "country_code": "CHN"
+    },
+    "國立陽明交通大學": {
+      "id": "nycu",
+      "display_name": "國立陽明交通大學",
+      "language": "zh-Hant",
+      "source": "https://scholar.nycu.edu.tw/zh/persons/hong-han-shuai/",
+      "country_code": "CHN"
+    },
+    "吉林大学": {
+      "id": "jilin-university",
+      "display_name": "吉林大学",
+      "language": "zh",
+      "source": "https://sai.jlu.edu.cn/info/1094/3448.htm",
+      "country_code": "CHN"
+    },
+    "VinUniversity": {
+      "id": "vinuniversity",
+      "display_name": "VinUniversity",
+      "language": "en",
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf",
+      "country_code": "VNM"
     }
   },
   "scholars": {
@@ -1623,10 +1777,24 @@
     "Yuzhou He": {"id": "yuzhou-he-fudan", "display_name": "Yuzhou He", "publication_name": "Yuzhou He", "language": "en", "source": "https://www.usenix.org/conference/usenixsecurity26/presentation/liu-yongheng"},
     "Michael Tegegn": {"id": "michael-tegegn-ubc", "display_name": "Michael Tegegn", "publication_name": "Michael Tegegn", "language": "en", "source": "https://doi.org/10.1145/3832233"},
     "Julia Rubin": {"id": "julia-rubin-ubc", "display_name": "Julia Rubin", "publication_name": "Julia Rubin", "language": "en", "homepage": "https://people.ece.ubc.ca/mjulia/", "source": "https://people.ece.ubc.ca/mjulia/"},
-    "Marco Alecci": {"id": "marco-alecci-luxembourg", "display_name": "Marco Alecci", "publication_name": "Marco Alecci", "language": "it", "source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/49/Secrets-Unlocked-Evaluating-LLMs-for-Secrets-Detection-in-Android-Apps"},
+    "Marco Alecci": {
+      "id": "marco-alecci-luxembourg",
+      "display_name": "Marco Alecci",
+      "publication_name": "Marco Alecci",
+      "language": "it",
+      "source": "https://orbilu.uni.lu/profile?uid=50065122",
+      "homepage": "https://orbilu.uni.lu/profile?uid=50065122"
+    },
     "Jordan Samhi": {"id": "jordan-samhi-luxembourg", "display_name": "Jordan Samhi", "publication_name": "Jordan Samhi", "language": "en", "homepage": "https://jordansamhi.com/", "source": "https://jordansamhi.com/"},
     "Tegawendé F. Bissyandé": {"id": "tegawende-bissyande-luxembourg", "display_name": "Tegawendé F. Bissyandé", "publication_name": "Tegawendé F. Bissyandé", "language": "fr", "source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/49/Secrets-Unlocked-Evaluating-LLMs-for-Secrets-Detection-in-Android-Apps"},
-    "Jacques Klein": {"id": "jacques-klein-luxembourg", "display_name": "Jacques Klein", "publication_name": "Jacques Klein", "language": "fr", "source": "https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/49/Secrets-Unlocked-Evaluating-LLMs-for-Secrets-Detection-in-Android-Apps"},
+    "Jacques Klein": {
+      "id": "jacques-klein-luxembourg",
+      "display_name": "Jacques Klein",
+      "publication_name": "Jacques Klein",
+      "language": "fr",
+      "source": "https://jacquesklein2302.github.io/publications/publicationsPerYear",
+      "homepage": "https://jacquesklein2302.github.io/publications/publicationsPerYear"
+    },
     "Wenyuan Xu": {"id": "wenyuan-xu-aarhus", "display_name": "Wenyuan Xu", "publication_name": "Wenyuan Xu", "language": "en", "source": "https://doi.org/10.1145/3832783.3837491"},
     "Anders Møller": {"id": "anders-moller-aarhus", "display_name": "Anders Møller", "publication_name": "Anders Møller", "language": "da", "homepage": "https://cs.au.dk/~amoeller/", "source": "https://cs.au.dk/~amoeller/"},
     "Viet Pham": {"id": "viet-pham-indiana", "display_name": "Viet Pham", "publication_name": "Viet Pham", "language": "en", "source": "https://doi.org/10.18653/v1/2026.acl-long.668"},
@@ -2699,6 +2867,561 @@
       "language": "en",
       "source": "https://qingsongedu.github.io/",
       "homepage": "https://qingsongedu.github.io/"
+    },
+    "Marc Miltenberger": {
+      "id": "marc-miltenberger",
+      "display_name": "Marc Miltenberger",
+      "publication_name": "Marc Miltenberger",
+      "language": "en",
+      "source": "https://orbilu.uni.lu/bitstream/10993/68470/1/TOSEM2025_TaskFlow.pdf"
+    },
+    "Ivana Clairine Irsan": {
+      "id": "ivana-clairine-irsan",
+      "display_name": "Ivana Clairine Irsan",
+      "publication_name": "Ivana Clairine Irsan",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2603.17266v1"
+    },
+    "Ratnadira Widyasari": {
+      "id": "ratnadira-widyasari",
+      "display_name": "Ratnadira Widyasari",
+      "publication_name": "Ratnadira Widyasari",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2603.17266v1"
+    },
+    "Ting Zhang": {
+      "id": "ting-zhang",
+      "display_name": "Ting Zhang",
+      "publication_name": "Ting Zhang",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2603.17266v1"
+    },
+    "Huihui Huang": {
+      "id": "huihui-huang",
+      "display_name": "Huihui Huang",
+      "publication_name": "Huihui Huang",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2603.17266v1"
+    },
+    "Ferdian Thung": {
+      "id": "ferdian-thung",
+      "display_name": "Ferdian Thung",
+      "publication_name": "Ferdian Thung",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2603.17266v1"
+    },
+    "Yikun Li": {
+      "id": "yikun-li",
+      "display_name": "Yikun Li",
+      "publication_name": "Yikun Li",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2603.17266v1"
+    },
+    "Lwin Khin Shar": {
+      "id": "lwin-khin-shar",
+      "display_name": "Lwin Khin Shar",
+      "publication_name": "Lwin Khin Shar",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2603.17266v1"
+    },
+    "Eng Lieh Ouh": {
+      "id": "eng-lieh-ouh",
+      "display_name": "Eng Lieh Ouh",
+      "publication_name": "Eng Lieh Ouh",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2603.17266v1"
+    },
+    "Hong Jin Kang": {
+      "id": "hong-jin-kang",
+      "display_name": "Hong Jin Kang",
+      "publication_name": "Hong Jin Kang",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2603.17266v1"
+    },
+    "Arjun Sridharkumar": {
+      "id": "arjun-sridharkumar",
+      "display_name": "Arjun Sridharkumar",
+      "publication_name": "Arjun Sridharkumar",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2603.27067v1"
+    },
+    "Sara Al Hajj Ibrahim": {
+      "id": "sara-al-hajj-ibrahim",
+      "display_name": "Sara Al Hajj Ibrahim",
+      "publication_name": "Sara Al Hajj Ibrahim",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2603.27067v1"
+    },
+    "Jiayuan Zhou": {
+      "id": "jiayuan-zhou",
+      "display_name": "Jiayuan Zhou",
+      "publication_name": "Jiayuan Zhou",
+      "language": "en",
+      "source": "https://www.jiayuanzhou.com/",
+      "homepage": "https://www.jiayuanzhou.com/"
+    },
+    "Yuliang Wang": {
+      "id": "yuliang-wang",
+      "display_name": "Yuliang Wang",
+      "publication_name": "Yuliang Wang",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2603.27067v1"
+    },
+    "Safwat Hassan": {
+      "id": "safwat-hassan",
+      "display_name": "Safwat Hassan",
+      "publication_name": "Safwat Hassan",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2603.27067v1"
+    },
+    "Ahmed E. Hassan": {
+      "id": "ahmed-e-hassan",
+      "display_name": "Ahmed E. Hassan",
+      "publication_name": "Ahmed E. Hassan",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2603.27067v1"
+    },
+    "Shurui Zhou": {
+      "id": "shurui-zhou",
+      "display_name": "Shurui Zhou",
+      "publication_name": "Shurui Zhou",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2603.27067v1"
+    },
+    "Yingqian Hao": {
+      "id": "yingqian-hao",
+      "display_name": "Yingqian Hao",
+      "publication_name": "Yingqian Hao",
+      "language": "en",
+      "source": "https://www.ndss-symposium.org/wp-content/uploads/2026-f1691-paper.pdf"
+    },
+    "Hui Zou": {
+      "id": "hui-zou",
+      "display_name": "邹慧",
+      "publication_name": "Hui Zou",
+      "language": "zh",
+      "source": "https://www.cnic.cas.cn/yjsjy/202506/t20250612_7802398.html",
+      "homepage": "https://www.cnic.cas.cn/yjsjy/202506/t20250612_7802398.html"
+    },
+    "Lu Zhou": {
+      "id": "lu-zhou",
+      "display_name": "Lu Zhou",
+      "publication_name": "Lu Zhou",
+      "language": "en",
+      "source": "https://www.ndss-symposium.org/wp-content/uploads/2026-f1691-paper.pdf"
+    },
+    "Yuxuan Chen": {
+      "id": "yuxuan-chen",
+      "display_name": "Yuxuan Chen",
+      "publication_name": "Yuxuan Chen",
+      "language": "en",
+      "source": "https://www.ndss-symposium.org/wp-content/uploads/2026-f1691-paper.pdf"
+    },
+    "Yanbiao Li": {
+      "id": "yanbiao-li",
+      "display_name": "李彦彪",
+      "publication_name": "Yanbiao Li",
+      "language": "zh",
+      "source": "https://english.cnic.cas.cn/scientists/",
+      "homepage": "https://english.cnic.cas.cn/scientists/202610/t20261015_1203761.html"
+    },
+    "Collins W. Munyendo": {
+      "id": "collins-w-munyendo",
+      "display_name": "Collins W. Munyendo",
+      "publication_name": "Collins W. Munyendo",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/publications.html",
+      "homepage": "https://collinsmunyendo.github.io/publications.html"
+    },
+    "Veronica A. Rivera": {
+      "id": "veronica-a-rivera",
+      "display_name": "Veronica A. Rivera",
+      "publication_name": "Veronica A. Rivera",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf"
+    },
+    "Jackie Hu": {
+      "id": "jackie-hu",
+      "display_name": "Jackie Hu",
+      "publication_name": "Jackie Hu",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf"
+    },
+    "Emmanuel Tweneboah": {
+      "id": "emmanuel-tweneboah",
+      "display_name": "Emmanuel Tweneboah",
+      "publication_name": "Emmanuel Tweneboah",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf"
+    },
+    "Amna Shahnawaz": {
+      "id": "amna-shahnawaz",
+      "display_name": "Amna Shahnawaz",
+      "publication_name": "Amna Shahnawaz",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf"
+    },
+    "Karen Sowon": {
+      "id": "karen-sowon",
+      "display_name": "Karen Sowon",
+      "publication_name": "Karen Sowon",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf"
+    },
+    "Dilara Keküllüoğlu": {
+      "id": "dilara-kekulluoglu",
+      "display_name": "Dilara Keküllüoğlu",
+      "publication_name": "Dilara Keküllüoğlu",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf"
+    },
+    "Marcos Silva": {
+      "id": "marcos-silva",
+      "display_name": "Marcos Silva",
+      "publication_name": "Marcos Silva",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf"
+    },
+    "Yue Deng": {
+      "id": "yue-deng",
+      "display_name": "Yue Deng",
+      "publication_name": "Yue Deng",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf"
+    },
+    "Mercy Omeiza": {
+      "id": "mercy-omeiza",
+      "display_name": "Mercy Omeiza",
+      "publication_name": "Mercy Omeiza",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf"
+    },
+    "Gayatri Priyadarsini Kancherla": {
+      "id": "gayatri-priyadarsini-kancherla",
+      "display_name": "Gayatri Priyadarsini Kancherla",
+      "publication_name": "Gayatri Priyadarsini Kancherla",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf"
+    },
+    "Maria Rosario Niniz Silva": {
+      "id": "maria-rosario-niniz-silva",
+      "display_name": "Maria Rosario Niniz Silva",
+      "publication_name": "Maria Rosario Niniz Silva",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf"
+    },
+    "Abhishek Bichhawat": {
+      "id": "abhishek-bichhawat",
+      "display_name": "Abhishek Bichhawat",
+      "publication_name": "Abhishek Bichhawat",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf"
+    },
+    "Maryam Mustafa": {
+      "id": "maryam-mustafa",
+      "display_name": "Maryam Mustafa",
+      "publication_name": "Maryam Mustafa",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf"
+    },
+    "Francisco Marmolejo-Cossio": {
+      "id": "francisco-marmolejo-cossio",
+      "display_name": "Francisco Marmolejo-Cossio",
+      "publication_name": "Francisco Marmolejo-Cossio",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf"
+    },
+    "Elissa M. Redmiles": {
+      "id": "elissa-m-redmiles",
+      "display_name": "Elissa M. Redmiles",
+      "publication_name": "Elissa M. Redmiles",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf"
+    },
+    "Yixin Zou": {
+      "id": "yixin-zou",
+      "display_name": "Yixin Zou",
+      "publication_name": "Yixin Zou",
+      "language": "en",
+      "source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf"
+    },
+    "Ritwik Badola": {
+      "id": "ritwik-badola",
+      "display_name": "Ritwik Badola",
+      "publication_name": "Ritwik Badola",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/usenixsecurity26-badola.pdf"
+    },
+    "Rajdeep Ghosh": {
+      "id": "rajdeep-ghosh",
+      "display_name": "Rajdeep Ghosh",
+      "publication_name": "Rajdeep Ghosh",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/usenixsecurity26-badola.pdf"
+    },
+    "Ashita Gupta": {
+      "id": "ashita-gupta",
+      "display_name": "Ashita Gupta",
+      "publication_name": "Ashita Gupta",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/usenixsecurity26-badola.pdf"
+    },
+    "Chester Rebeiro": {
+      "id": "chester-rebeiro",
+      "display_name": "Chester Rebeiro",
+      "publication_name": "Chester Rebeiro",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/usenixsecurity26-badola.pdf"
+    },
+    "Mainack Mondal": {
+      "id": "mainack-mondal",
+      "display_name": "Mainack Mondal",
+      "publication_name": "Mainack Mondal",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/usenixsecurity26-badola.pdf"
+    },
+    "François Hublet": {
+      "id": "francois-hublet",
+      "display_name": "François Hublet",
+      "publication_name": "François Hublet",
+      "language": "en",
+      "source": "https://krledmno1.github.io/assets/papers/ccs26-lex.pdf"
+    },
+    "Jakob Merane": {
+      "id": "jakob-merane",
+      "display_name": "Jakob Merane",
+      "publication_name": "Jakob Merane",
+      "language": "en",
+      "source": "https://krledmno1.github.io/assets/papers/ccs26-lex.pdf"
+    },
+    "Jonas Degelo": {
+      "id": "jonas-degelo",
+      "display_name": "Jonas Degelo",
+      "publication_name": "Jonas Degelo",
+      "language": "en",
+      "source": "https://krledmno1.github.io/assets/papers/ccs26-lex.pdf"
+    },
+    "Wei-En Hsieh": {
+      "id": "wei-en-hsieh",
+      "display_name": "Wei-En Hsieh",
+      "publication_name": "Wei-En Hsieh",
+      "language": "en",
+      "source": "https://krledmno1.github.io/assets/papers/ccs26-lex.pdf"
+    },
+    "Srđan Krstić": {
+      "id": "srdan-krstic",
+      "display_name": "Srđan Krstić",
+      "publication_name": "Srđan Krstić",
+      "language": "en",
+      "source": "https://krledmno1.github.io/assets/papers/ccs26-lex.pdf"
+    },
+    "David Basin": {
+      "id": "david-basin",
+      "display_name": "David Basin",
+      "publication_name": "David Basin",
+      "language": "en",
+      "source": "https://krledmno1.github.io/assets/papers/ccs26-lex.pdf"
+    },
+    "Wen Zhang": {
+      "id": "wen-zhang",
+      "display_name": "Wen Zhang",
+      "publication_name": "Wen Zhang",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/osdi26-zhang-wen.pdf"
+    },
+    "Dev Bali": {
+      "id": "dev-bali",
+      "display_name": "Dev Bali",
+      "publication_name": "Dev Bali",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/osdi26-zhang-wen.pdf"
+    },
+    "Jamison Kerney": {
+      "id": "jamison-kerney",
+      "display_name": "Jamison Kerney",
+      "publication_name": "Jamison Kerney",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/osdi26-zhang-wen.pdf"
+    },
+    "Aurojit Panda": {
+      "id": "aurojit-panda",
+      "display_name": "Aurojit Panda",
+      "publication_name": "Aurojit Panda",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/osdi26-zhang-wen.pdf"
+    },
+    "Scott Shenker": {
+      "id": "scott-shenker",
+      "display_name": "Scott Shenker",
+      "publication_name": "Scott Shenker",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/osdi26-zhang-wen.pdf"
+    },
+    "Haoran Li [ContextLens]": {
+      "id": "haoran-li-contextlens",
+      "display_name": "李浩然",
+      "publication_name": "Haoran Li",
+      "language": "zh",
+      "source": "https://teapotliid.github.io/",
+      "homepage": "https://teapotliid.github.io/"
+    },
+    "Yulin Chen": {
+      "id": "yulin-chen",
+      "display_name": "Yulin Chen",
+      "publication_name": "Yulin Chen",
+      "language": "en",
+      "source": "https://aclanthology.org/2026.acl-long.294.pdf"
+    },
+    "Huihao Jing": {
+      "id": "huihao-jing",
+      "display_name": "Huihao Jing",
+      "publication_name": "Huihao Jing",
+      "language": "en",
+      "source": "https://aclanthology.org/2026.acl-long.294.pdf"
+    },
+    "Wenbin Hu": {
+      "id": "wenbin-hu",
+      "display_name": "Wenbin Hu",
+      "publication_name": "Wenbin Hu",
+      "language": "en",
+      "source": "https://aclanthology.org/2026.acl-long.294.pdf"
+    },
+    "Tsz Ho Li": {
+      "id": "tsz-ho-li",
+      "display_name": "Tsz Ho Li",
+      "publication_name": "Tsz Ho Li",
+      "language": "en",
+      "source": "https://aclanthology.org/2026.acl-long.294.pdf"
+    },
+    "Chanhou Lou": {
+      "id": "chanhou-lou",
+      "display_name": "Chanhou Lou",
+      "publication_name": "Chanhou Lou",
+      "language": "en",
+      "source": "https://aclanthology.org/2026.acl-long.294.pdf"
+    },
+    "Hong Ting Tsang": {
+      "id": "hong-ting-tsang",
+      "display_name": "Hong Ting Tsang",
+      "publication_name": "Hong Ting Tsang",
+      "language": "en",
+      "source": "https://aclanthology.org/2026.acl-long.294.pdf"
+    },
+    "Sirui Han": {
+      "id": "sirui-han",
+      "display_name": "韓斯睿",
+      "publication_name": "Sirui Han",
+      "language": "zh",
+      "source": "https://researchportal.hkust.edu.hk/en/persons/sirui-han/",
+      "homepage": "https://researchportal.hkust.edu.hk/en/persons/sirui-han/"
+    },
+    "Yangqiu Song": {
+      "id": "yangqiu-song",
+      "display_name": "宋陽秋",
+      "publication_name": "Yangqiu Song",
+      "language": "zh",
+      "source": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yqsong?u=yqsong",
+      "homepage": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yqsong?u=yqsong"
+    },
+    "Jian-Yu Jiang-Lin": {
+      "id": "jian-yu-jiang-lin",
+      "display_name": "Jian-Yu Jiang-Lin",
+      "publication_name": "Jian-Yu Jiang-Lin",
+      "language": "en",
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf"
+    },
+    "Kang-Yang Huang": {
+      "id": "kang-yang-huang",
+      "display_name": "黃康洋",
+      "publication_name": "Kang-Yang Huang",
+      "language": "zh",
+      "source": "https://aimm.cmlab.csie.ntu.edu.tw/member.html"
+    },
+    "Ling Zou": {
+      "id": "ling-zou",
+      "display_name": "Ling Zou",
+      "publication_name": "Ling Zou",
+      "language": "en",
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf"
+    },
+    "Ling Lo": {
+      "id": "ling-lo",
+      "display_name": "Ling Lo",
+      "publication_name": "Ling Lo",
+      "language": "en",
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf"
+    },
+    "Sheng-Ping Yang": {
+      "id": "sheng-ping-yang",
+      "display_name": "Sheng-Ping Yang",
+      "publication_name": "Sheng-Ping Yang",
+      "language": "en",
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf"
+    },
+    "Yu-Wen Tseng": {
+      "id": "yu-wen-tseng",
+      "display_name": "曾昱文",
+      "publication_name": "Yu-Wen Tseng",
+      "language": "zh",
+      "source": "https://aimm.cmlab.csie.ntu.edu.tw/member.html"
+    },
+    "Kun-Hsiang Lin": {
+      "id": "kun-hsiang-lin",
+      "display_name": "Kun-Hsiang Lin",
+      "publication_name": "Kun-Hsiang Lin",
+      "language": "en",
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf"
+    },
+    "Chia-Ling Chen": {
+      "id": "chia-ling-chen",
+      "display_name": "Chia-Ling Chen",
+      "publication_name": "Chia-Ling Chen",
+      "language": "en",
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf"
+    },
+    "Yu-Ting Ta": {
+      "id": "yu-ting-ta",
+      "display_name": "Yu-Ting Ta",
+      "publication_name": "Yu-Ting Ta",
+      "language": "en",
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf"
+    },
+    "Yan-Tsung Wang": {
+      "id": "yan-tsung-wang",
+      "display_name": "Yan-Tsung Wang",
+      "publication_name": "Yan-Tsung Wang",
+      "language": "en",
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf"
+    },
+    "Po-Ching Chen": {
+      "id": "po-ching-chen",
+      "display_name": "Po-Ching Chen",
+      "publication_name": "Po-Ching Chen",
+      "language": "en",
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf"
+    },
+    "Hongxia Xie": {
+      "id": "hongxia-xie",
+      "display_name": "Hongxia Xie",
+      "publication_name": "Hongxia Xie",
+      "language": "en",
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf"
+    },
+    "Hong-Han Shuai": {
+      "id": "hong-han-shuai",
+      "display_name": "帥宏翰",
+      "publication_name": "Hong-Han Shuai",
+      "language": "zh",
+      "source": "https://scholar.nycu.edu.tw/zh/persons/hong-han-shuai/",
+      "homepage": "https://scholar.nycu.edu.tw/zh/persons/hong-han-shuai/"
+    },
+    "Wen-Huang Cheng": {
+      "id": "wen-huang-cheng",
+      "display_name": "鄭文皇",
+      "publication_name": "Wen-Huang Cheng",
+      "language": "zh",
+      "source": "https://www.csie.ntu.edu.tw/~wenhuang/",
+      "homepage": "https://www.csie.ntu.edu.tw/~wenhuang/"
     }
   },
   "paper_scholar_overrides": {
@@ -2708,6 +3431,9 @@
     },
     "icml26-yu-bkdattr": {
       "Kun Wang": "Kun Wang [NTU]"
+    },
+    "acl26-li-contextlens": {
+      "Haoran Li": "Haoran Li [ContextLens]"
     }
   }
 }

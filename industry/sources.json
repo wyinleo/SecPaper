@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "selection_policy": {
     "include": "优先收录有原创方法、数据、事件证据、漏洞细节或可复用工程经验的公开内容。",
     "exclude": "默认排除纯营销软文、无方法说明的预测、只有二手转述或无法访问正文的内容。",
@@ -15,6 +15,8 @@
     {"id": "tencent-keen", "name": "腾讯科恩实验室", "type": "安全研究实验室", "priority": 1, "url": "https://keenlab.tencent.com/zh/", "focus": ["移动安全", "车联网", "系统安全"]},
     {"id": "anthropic-research", "name": "Anthropic Research / Frontier Red Team", "type": "模型机构研究", "priority": 1, "url": "https://www.anthropic.com/research", "focus": ["智能体安全", "网络安全能力", "红队评测"]},
     {"id": "openai-security", "name": "OpenAI Security Research", "type": "模型机构研究", "priority": 1, "url": "https://openai.com/research/", "focus": ["智能体安全", "模型安全", "软件安全"]},
+    {"id": "openai-investigations", "name": "OpenAI / Disrupting malicious uses of AI", "type": "模型机构一手调查", "priority": 1, "url": "https://openai.com/index/disrupting-malicious-uses-of-ai/", "focus": ["平台滥用调查", "处置案例", "威胁报告"]},
+    {"id": "anthropic-investigations", "name": "Anthropic (Claude) / Threat Intelligence", "type": "模型机构一手调查", "priority": 1, "url": "https://www.anthropic.com/threat-intelligence", "focus": ["Claude 滥用调查", "威胁情报", "处置案例"]},
     {"id": "nist", "name": "NIST Cybersecurity", "type": "标准与公共机构", "priority": 2, "url": "https://www.nist.gov/cybersecurity", "focus": ["标准", "风险治理", "技术指南"]},
     {"id": "cisa", "name": "CISA", "type": "标准与公共机构", "priority": 2, "url": "https://www.cisa.gov/news-events/cybersecurity-advisories", "focus": ["安全通告", "已利用漏洞", "防御指南"]},
     {"id": "gartner", "name": "Gartner", "type": "行业咨询", "priority": 3, "url": "https://www.gartner.com/en/cybersecurity", "focus": ["市场趋势", "治理"]},

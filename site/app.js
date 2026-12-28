@@ -382,8 +382,15 @@
     return papers;
   }
 
+  function readingIssue(paper) {
+    const week = /^\d{4}-W\d{2}$/.test(paper.week) ? paper.week : "论文精读";
+    return paper.details?.intro && paper.weekly_selection?.kind === "supplement"
+      ? week + " · 补充阅读" : week;
+  }
+
   function paperSummary(paper) {
-    return paper.details?.question
+    return paper.details?.intro
+      || paper.details?.question
       || paper.details?.recommendation
       || `${paper.authors.slice(0, 3).join("、")}${paper.authors.length > 3 ? " 等" : ""}`;
   }
@@ -396,8 +403,11 @@
     return `<section class="detail-section glossary-section"><h3>名词解释</h3><dl>${rows}</dl></section>`;
   }
 
-  function scholarButton(name, extraClass = "") {
-    const scholarId = scholarIdsByName.get(name);
+  function scholarButton(name, extraClass = "", candidates) {
+    const scholarId = candidates?.find(id => {
+      const person = scholarsById.get(id);
+      return person && (person.name === name || person.publication_name === name);
+    }) || scholarIdsByName.get(name);
     if (!scholarId) return `<span>${escapeHtml(name)}</span>`;
     const scholar = scholarsById.get(scholarId);
     return `<button class="scholar-link ${extraClass}" type="button" data-open-scholar="${escapeHtml(scholarId)}">${escapeHtml(scholar?.name || name)}</button>`;
@@ -421,7 +431,7 @@
     return `
       <article class="paper-card" data-paper="${escapeHtml(paper.id)}">
         <div class="card-meta">
-          <strong>${escapeHtml(/^\d{4}-W\d{2}$/.test(paper.week) ? paper.week : "论文精读")}</strong>
+          <strong>${escapeHtml(readingIssue(paper))}</strong>
           <span>${escapeHtml((paper.venues || []).join(" · "))}</span><br>
           <span title="${escapeHtml(paper.card_date?.label || "论文公开时间")}">${dateText(paper.card_date?.value)}</span>
         </div>
@@ -597,6 +607,7 @@
       state.academicInstitution = countryInstitutions[0]?.id || "";
     }
     const selected = institutions.find((item) => item.id === state.academicInstitution);
+    const institutionScholarIds = selected?.papers.flatMap(id => scholarIdsByPaperId.get(id) || []);
     const partners = selected
       ? edges.filter((edge) => edge.source === selected.id || edge.target === selected.id)
         .map((edge) => ({
@@ -628,7 +639,7 @@
             <div><p class="eyebrow">SELECTED GROUP</p><h3>${escapeHtml(selected.name)}</h3>
               <p>${selected.score} 分 · ${selected.papers.filter(id => matchingIds.has(id)).length} 篇当前筛选论文 · ${selected.scholars.length} 位关联学者</p>
             </div>
-            <div><strong>关联学者</strong><p>${selected.scholars.slice(0, 16).map((name) => scholarButton(name)).join("、")}</p></div>
+            <div><strong>关联学者</strong><p>${selected.scholars.slice(0, 16).map((name) => scholarButton(name, "", institutionScholarIds)).join("、")}</p></div>
             <div><strong>主要合作单位</strong><p>${partners.length ? partners.map((item) => `<button class="scholar-link" type="button" data-map-institution="${escapeHtml(item.id)}">${escapeHtml(item.name)}（${item.weight}）</button>`).join("、") : "当前筛选下暂无跨单位合作边"}</p></div>
           </article>` : ""}
         ${renderWorldMap(institutions, edges, academic.publications || [])}
@@ -656,7 +667,7 @@
           <div class="subsection-heading compact"><div><p class="eyebrow">SCHOLARS</p><h3>学者优先检索序列</h3></div></div>
           <ol class="ranking-list">
             ${scholars.slice(0, 10).map((item, index) => `
-              <li><span>${String(index + 1).padStart(2, "0")}</span><div><strong>${scholarButton(item.name, "ranking-scholar-link")}</strong>
+              <li><span>${String(index + 1).padStart(2, "0")}</span><div><strong>${scholarButtonById(item.id, "ranking-scholar-link")}</strong>
               <small>${item.institutions.map(escapeHtml).join(" · ")}</small></div><b>${item.score}</b></li>
             `).join("")}
           </ol>
@@ -742,14 +753,37 @@
     return value ? `<section class="detail-section"><h3>${label}</h3><p>${escapeHtml(value)}</p></section>` : "";
   }
 
-  function affiliationSection(value) {
+  function affiliationSection(value, paperId) {
     if (!value) return "";
     const rows = value.split("；").map((row) => {
       const [institution, authorText = ""] = row.split("：", 2);
-      const authors = authorText.split("、").filter(Boolean).map((name) => scholarButton(name)).join("、");
+      const authors = authorText.split("、").filter(Boolean).map((name) => scholarButton(name, "", scholarIdsByPaperId.get(paperId))).join("、");
       return `<li><strong>${escapeHtml(institution)}</strong>${authors ? `：${authors}` : ""}</li>`;
     });
     return `<ul class="affiliation-list dialog-affiliations" aria-label="作者所属单位">${rows.join("")}</ul>`;
+  }
+
+  function easycatchSection(details) {
+    const short = details.easycatch;
+    if (!short?.length) return "";
+    const turns = details.easycatch_dialogue;
+    if (!turns?.length) {
+      return `<section class="detail-section easycatch"><h3>Easycatch</h3>${short.map(paragraph => `<p>${escapeHtml(paragraph)}</p>`).join("")}</section>`;
+    }
+    const dialogue = turns.map(({ speaker, text }) => {
+      if (speaker === "图表") return `<aside class="easycatch-note">${escapeHtml(text)}</aside>`;
+      return `<div class="easycatch-turn"><b>${escapeHtml(speaker)}</b><p>${escapeHtml(text)}</p></div>`;
+    }).join("");
+    return `<section class="detail-section easycatch easycatch-v5">
+      <h3>EasyCatch · 短版</h3>
+      <p>${escapeHtml(short[0])}</p>
+      <p class="easycatch-question">${escapeHtml(short[1])}</p>
+      <p>${escapeHtml(short[2])}</p>
+      <details class="easycatch-long">
+        <summary>EasyCatch 长版 · 跟着对话读论文</summary>
+        ${dialogue}
+      </details>
+    </section>`;
   }
 
   function renderPaperDialog(id) {
@@ -763,13 +797,13 @@
           url,
         }));
     elements.dialogContent.innerHTML = `
-      <p class="eyebrow">${escapeHtml(paper.theme_label)} · ${escapeHtml(/^\d{4}-W\d{2}$/.test(paper.week) ? paper.week : "论文精读")}</p>
+      <p class="eyebrow">${escapeHtml(paper.theme_label)} · ${escapeHtml(readingIssue(paper))}</p>
       <h2 class="dialog-title">${escapeHtml(paper.title)}</h2>
-      ${details.author_affiliations ? affiliationSection(details.author_affiliations) : `<p class="dialog-affiliations">${paperAuthorButtons(paper)}</p>`}
+      ${details.author_affiliations ? affiliationSection(details.author_affiliations, id) : `<p class="dialog-affiliations">${paperAuthorButtons(paper)}</p>`}
       <p class="dialog-byline">
         ${escapeHtml(details.venue_status || `${(paper.venues || []).join(" · ")} · ${paperStatusLabel(paper)}`)}
       </p>
-      ${details.easycatch?.length ? `<section class="detail-section easycatch"><h3>Easycatch</h3>${details.easycatch.map(paragraph => `<p>${escapeHtml(paragraph)}</p>`).join("")}</section>` : ""}
+      ${easycatchSection(details)}
       ${detailSection("方向", details.direction)}
       ${detailSection("关键词", details.keywords)}
       ${glossaryMarkup(details.glossary)}
@@ -781,6 +815,11 @@
       ${detailSection("局限与风险", details.limitations)}
       ${detailSection("实践关系", details.practice)}
       ${detailSection("推荐理由", details.recommendation)}
+      ${details.evidence_links?.length ? `<details class="detail-section reading-sources">
+        <summary>原文出处</summary>
+        ${details.evidence_links.map(({label, url}) =>
+          `<a target="_blank" rel="noopener noreferrer" href="${escapeHtml(url)}">${escapeHtml(label)} ↗</a>`).join("")}
+      </details>` : ""}
       ${!paper.cached ? detailSection("缓存状态", "索引中已有元数据，但当前周报缓存里尚无对应精读。") : ""}
       <div class="dialog-actions">
         ${sourceLinks.map((link, index) => `

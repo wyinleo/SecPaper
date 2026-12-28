@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T10:51:43+08:00",
+  "generated_at": "2026-12-28T18:30:47+08:00",
   "coverage": {
     "basis": "SecPaper 已收录且周报中具有可解析“单位与作者”字段的论文",
     "score_definition": "年度评价分数为库内经正式接收核验的网络与信息安全、软件工程与系统、人工智能领域 CCF-A 会议论文数；当前是已核验下界，不代表单位完整产出。",
-    "indexed_papers": 217,
-    "papers_with_affiliations": 217,
-    "scored_top_venue_papers": 209
+    "indexed_papers": 227,
+    "papers_with_affiliations": 227,
+    "scored_top_venue_papers": 219
   },
   "categories": [
     {
@@ -221,6 +221,7 @@
       "papers": [
         "aaai25-gong-figstep",
         "iccv25-dong-vpr-cloak",
+        "icml26-wen-contextprivacy",
         "ieee-sp26-peng-apiecho",
         "ndss26-wu-email-aliases",
         "sp26-ma-camveil",
@@ -263,6 +264,7 @@
         "Yizhou Zhao",
         "Yu Jiang",
         "Yuanliang Chen",
+        "Yule Wen",
         "Yunyi Zhang",
         "Zijian Ling",
         "Zizhen Zhu",
@@ -273,8 +275,8 @@
         "2026": {
           "security": 9,
           "software": 0,
-          "ai": 0,
-          "total": 9
+          "ai": 1,
+          "total": 10
         },
         "2025": {
           "security": 0,
@@ -283,7 +285,7 @@
           "total": 2
         }
       },
-      "verified_score": 11
+      "verified_score": 12
     },
     {
       "id": "nanyang-technological-university",
@@ -709,6 +711,91 @@
       "verified_score": 6
     },
     {
+      "id": "independent-researcher",
+      "name": "Independent Researcher",
+      "country_code": "",
+      "affiliation_names": [
+        "Independent Researcher"
+      ],
+      "papers": [
+        "icml26-ye-role-confusion",
+        "ieee-sp26-zhang-ragorigin",
+        "ndss26-cai-xr",
+        "neurips25-evtimov-wasp",
+        "sp19-kocher-spectre",
+        "usenix-sec26-li-nfc-forgery"
+      ],
+      "scholars": [
+        "Aaron Grattafiori",
+        "Chaoshun Zuo",
+        "Charles Ye",
+        "Jasmine Cui",
+        "Paul Kocher",
+        "Xun Chen",
+        "Yuxi Chen"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 3,
+          "software": 0,
+          "ai": 1,
+          "total": 4
+        },
+        "2019": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        },
+        "2025": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 6
+    },
+    {
+      "id": "northeastern-university",
+      "name": "Northeastern University",
+      "country_code": "USA",
+      "affiliation_names": [
+        "Northeastern University"
+      ],
+      "papers": [
+        "arxiv-2610-38789-federated-selection",
+        "ieee-sp26-suri-trojanclimb",
+        "ndss26-cai-xr",
+        "ndss26-li-ace",
+        "ndss26-syros-saga",
+        "usenix-sec26-syros-muzzle"
+      ],
+      "scholars": [
+        "Alina Oprea",
+        "Anshuman Suri",
+        "Cristina Nita-Rotaru",
+        "Evan Li",
+        "Evan Rose",
+        "Georgios Syros",
+        "Harsh Chaudhari",
+        "Huy L. Nguyen",
+        "Jacob Ginesin",
+        "Tianshi Li",
+        "Tushin Mallick",
+        "William Robertson"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 5,
+          "software": 0,
+          "ai": 1,
+          "total": 6
+        }
+      },
+      "verified_score": 6
+    },
+    {
       "id": "university-oxford",
       "name": "University of Oxford",
       "country_code": "GBR",
@@ -838,44 +925,42 @@
       "verified_score": 5
     },
     {
-      "id": "independent-researcher",
-      "name": "Independent Researcher",
-      "country_code": "",
+      "id": "georgia-tech",
+      "name": "Georgia Institute of Technology",
+      "country_code": "USA",
       "affiliation_names": [
-        "Independent Researcher"
+        "Georgia Institute of Technology"
       ],
       "papers": [
-        "icml26-ye-role-confusion",
-        "ieee-sp26-zhang-ragorigin",
-        "neurips25-evtimov-wasp",
-        "sp19-kocher-spectre",
-        "usenix-sec26-li-nfc-forgery"
+        "icml26-wen-contextprivacy",
+        "ieee-sp26-ersoy-dark-patterns",
+        "sp26-munyendo-advice",
+        "usenix-sec18-yun-qsym",
+        "usenix-sec26-kumar-tile"
       ],
       "scholars": [
-        "Aaron Grattafiori",
-        "Chaoshun Zuo",
-        "Charles Ye",
-        "Jasmine Cui",
-        "Paul Kocher",
-        "Yuxi Chen"
+        "Akshaya Kumar",
+        "Anna Raymaker",
+        "Insu Yun",
+        "Meng Xu",
+        "Michael A. Specter",
+        "Muhammad Ibrahim",
+        "Sangho Lee",
+        "Taesoo Kim",
+        "Veronica A. Rivera",
+        "Yanzhe Zhang"
       ],
       "annual_scores": {
         "2026": {
-          "security": 2,
+          "security": 3,
           "software": 0,
           "ai": 1,
-          "total": 3
+          "total": 4
         },
-        "2019": {
+        "2018": {
           "security": 1,
           "software": 0,
           "ai": 0,
-          "total": 1
-        },
-        "2025": {
-          "security": 0,
-          "software": 0,
-          "ai": 1,
           "total": 1
         }
       },
@@ -929,37 +1014,73 @@
       "verified_score": 5
     },
     {
-      "id": "northeastern-university",
-      "name": "Northeastern University",
-      "country_code": "USA",
+      "id": "mpi-security-privacy",
+      "name": "Max Planck Institute for Security and Privacy",
+      "country_code": "DEU",
       "affiliation_names": [
-        "Northeastern University"
+        "Max Planck Institute for Security and Privacy"
       ],
       "papers": [
-        "arxiv-2610-38789-federated-selection",
-        "ieee-sp26-suri-trojanclimb",
-        "ndss26-li-ace",
-        "ndss26-syros-saga",
-        "usenix-sec26-syros-muzzle"
+        "ieee-sp26-wang-smufuzz",
+        "ndss26-wang-anota",
+        "sp26-munyendo-advice",
+        "sp26-tran-inclusive",
+        "usenix-sec26-klix-silicon-heist"
       ],
       "scholars": [
-        "Alina Oprea",
-        "Anshuman Suri",
-        "Cristina Nita-Rotaru",
-        "Evan Li",
-        "Evan Rose",
-        "Georgios Syros",
-        "Harsh Chaudhari",
-        "Huy L. Nguyen",
-        "Jacob Ginesin",
-        "Tushin Mallick",
-        "William Robertson"
+        "Christof Paar",
+        "Collins W. Munyendo",
+        "Emmanuel Tweneboah",
+        "Felix Hahn",
+        "Jackie Hu",
+        "Maik Ender",
+        "Marcos Silva",
+        "Mindy Tran",
+        "Nils Albartus",
+        "Simon Klix",
+        "Thorsten Holz",
+        "Veronica A. Rivera",
+        "Xinru Tang",
+        "Yixin Zou",
+        "Yue Deng"
       ],
       "annual_scores": {
         "2026": {
-          "security": 4,
+          "security": 5,
           "software": 0,
-          "ai": 1,
+          "ai": 0,
+          "total": 5
+        }
+      },
+      "verified_score": 5
+    },
+    {
+      "id": "stanford-university",
+      "name": "Stanford University",
+      "country_code": "USA",
+      "affiliation_names": [
+        "Stanford University"
+      ],
+      "papers": [
+        "icml26-overman-oversight",
+        "icml26-wen-contextprivacy",
+        "oopsla26-ziad-cufuzz",
+        "osdi26-cottone-acumen",
+        "osdi26-sharma-mohabi"
+      ],
+      "scholars": [
+        "Christos Kozyrakis",
+        "Diyi Yang",
+        "Mohsen Bayati",
+        "Ryan Cottone",
+        "William Overman",
+        "Zachary Yedidia"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 3,
+          "ai": 2,
           "total": 5
         }
       },
@@ -1017,41 +1138,42 @@
       "verified_score": 5
     },
     {
-      "id": "georgia-tech",
-      "name": "Georgia Institute of Technology",
+      "id": "columbia-university",
+      "name": "Columbia University",
       "country_code": "USA",
       "affiliation_names": [
-        "Georgia Institute of Technology"
+        "Columbia University"
       ],
       "papers": [
-        "ieee-sp26-ersoy-dark-patterns",
-        "sp26-munyendo-advice",
-        "usenix-sec18-yun-qsym",
-        "usenix-sec26-kumar-tile"
+        "ieee-sp26-chen-compiler-backdoor",
+        "ieee-sp26-li-nanotag",
+        "ieee-sp26-takahashi-zkfuzz",
+        "sosp26-tholoniat-bigbird"
       ],
       "scholars": [
-        "Akshaya Kumar",
-        "Anna Raymaker",
-        "Insu Yun",
-        "Meng Xu",
-        "Michael A. Specter",
-        "Muhammad Ibrahim",
-        "Sangho Lee",
-        "Taesoo Kim",
-        "Veronica A. Rivera"
+        "Alison Caulfield",
+        "Asaf Cidon",
+        "Baishakhi Ray",
+        "Giorgio Cavicchioli",
+        "Hang Ye",
+        "Hideaki Takahashi",
+        "Jihwan Kim",
+        "Jinjun Peng",
+        "Junfeng Yang",
+        "Mark Chen",
+        "Mingkai Li",
+        "Pierre Tholoniat",
+        "Roxana Geambasu",
+        "Simin Chen",
+        "Suman Jana",
+        "Tanvir Ahmed Khan"
       ],
       "annual_scores": {
         "2026": {
           "security": 3,
-          "software": 0,
+          "software": 1,
           "ai": 0,
-          "total": 3
-        },
-        "2018": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
+          "total": 4
         }
       },
       "verified_score": 4
@@ -1117,44 +1239,6 @@
         "Sayon Duttagupta",
         "Seppe Wyns",
         "Tim Vlummens"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 4,
-          "software": 0,
-          "ai": 0,
-          "total": 4
-        }
-      },
-      "verified_score": 4
-    },
-    {
-      "id": "mpi-security-privacy",
-      "name": "Max Planck Institute for Security and Privacy",
-      "country_code": "DEU",
-      "affiliation_names": [
-        "Max Planck Institute for Security and Privacy"
-      ],
-      "papers": [
-        "ieee-sp26-wang-smufuzz",
-        "ndss26-wang-anota",
-        "sp26-munyendo-advice",
-        "usenix-sec26-klix-silicon-heist"
-      ],
-      "scholars": [
-        "Christof Paar",
-        "Collins W. Munyendo",
-        "Emmanuel Tweneboah",
-        "Felix Hahn",
-        "Jackie Hu",
-        "Maik Ender",
-        "Marcos Silva",
-        "Nils Albartus",
-        "Simon Klix",
-        "Thorsten Holz",
-        "Veronica A. Rivera",
-        "Yixin Zou",
-        "Yue Deng"
       ],
       "annual_scores": {
         "2026": {
@@ -1486,6 +1570,44 @@
       "verified_score": 4
     },
     {
+      "id": "singapore-management-university",
+      "name": "Singapore Management University",
+      "country_code": "SGP",
+      "affiliation_names": [
+        "Singapore Management University"
+      ],
+      "papers": [
+        "ase26-guo-npm-detectors",
+        "icse26-wang-agentspec",
+        "issta26-chen-insecure-memory",
+        "tosem26-irsan-patches"
+      ],
+      "scholars": [
+        "Christopher M. Poskitt",
+        "David Lo",
+        "Eng Lieh Ouh",
+        "Ferdian Thung",
+        "Haoyu Wang",
+        "Huihui Huang",
+        "Ivana Clairine Irsan",
+        "Jun Sun",
+        "Lwin Khin Shar",
+        "Ratnadira Widyasari",
+        "Shiwen Song",
+        "Weifeng Sun",
+        "Yikun Li"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 3,
+          "ai": 0,
+          "total": 3
+        }
+      },
+      "verified_score": 3
+    },
+    {
       "id": "university-luxembourg",
       "name": "University of Luxembourg",
       "country_code": "LUX",
@@ -1601,40 +1723,6 @@
       "verified_score": 3
     },
     {
-      "id": "columbia-university",
-      "name": "Columbia University",
-      "country_code": "USA",
-      "affiliation_names": [
-        "Columbia University"
-      ],
-      "papers": [
-        "ieee-sp26-chen-compiler-backdoor",
-        "ieee-sp26-li-nanotag",
-        "ieee-sp26-takahashi-zkfuzz"
-      ],
-      "scholars": [
-        "Baishakhi Ray",
-        "Hang Ye",
-        "Hideaki Takahashi",
-        "Jihwan Kim",
-        "Jinjun Peng",
-        "Junfeng Yang",
-        "Mingkai Li",
-        "Simin Chen",
-        "Suman Jana",
-        "Tanvir Ahmed Khan"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 3,
-          "software": 0,
-          "ai": 0,
-          "total": 3
-        }
-      },
-      "verified_score": 3
-    },
-    {
       "id": "imperial-global-singapore",
       "name": "Imperial Global Singapore",
       "country_code": "SGP",
@@ -1700,28 +1788,37 @@
       "verified_score": 3
     },
     {
-      "id": "stanford-university",
-      "name": "Stanford University",
+      "id": "microsoft-corporation",
+      "name": "Microsoft Corporation",
       "country_code": "USA",
       "affiliation_names": [
-        "Stanford University"
+        "Microsoft Corporation"
       ],
       "papers": [
-        "oopsla26-ziad-cufuzz",
-        "osdi26-cottone-acumen",
-        "osdi26-sharma-mohabi"
+        "icml24-mazeika-harmbench",
+        "icml26-wen-contextprivacy",
+        "usenix-sec26-ling-swhisper"
       ],
       "scholars": [
-        "Christos Kozyrakis",
-        "Ryan Cottone",
-        "Zachary Yedidia"
+        "Bin Benjamin Zhu",
+        "Dongmei Zhang",
+        "Elham Sakhaee",
+        "Jianxun Lian",
+        "Xiaoyuan Yi",
+        "Xing Xie"
       ],
       "annual_scores": {
         "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 1,
+          "total": 2
+        },
+        "2024": {
           "security": 0,
-          "software": 3,
-          "ai": 0,
-          "total": 3
+          "software": 0,
+          "ai": 1,
+          "total": 1
         }
       },
       "verified_score": 3
@@ -1863,6 +1960,71 @@
       "verified_score": 3
     },
     {
+      "id": "university-california-irvine",
+      "name": "University of California, Irvine",
+      "country_code": "USA",
+      "affiliation_names": [
+        "University of California, Irvine"
+      ],
+      "papers": [
+        "ccs25-hao-syzspec",
+        "ieee-sp26-wu-agent-permissions",
+        "sp26-tran-inclusive"
+      ],
+      "scholars": [
+        "Ardalan Amiri Sani",
+        "Ke Yang",
+        "Xinru Tang"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 2,
+          "software": 0,
+          "ai": 0,
+          "total": 2
+        },
+        "2025": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 3
+    },
+    {
+      "id": "ucla",
+      "name": "University of California, Los Angeles",
+      "country_code": "USA",
+      "affiliation_names": [
+        "UCLA",
+        "University of California, Los Angeles"
+      ],
+      "papers": [
+        "ieee-sp26-li-cosmic",
+        "ndss26-cai-xr",
+        "osdi26-liu-osprey"
+      ],
+      "scholars": [
+        "Harry Xu",
+        "Jinghuai Zhang",
+        "Kunlin Cai",
+        "Sam Kumar",
+        "Yicheng Liu",
+        "Ying Li",
+        "Yuan Tian"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 2,
+          "software": 1,
+          "ai": 0,
+          "total": 3
+        }
+      },
+      "verified_score": 3
+    },
+    {
       "id": "university-california-riverside",
       "name": "University of California, Riverside",
       "country_code": "USA",
@@ -1967,6 +2129,69 @@
           "security": 3,
           "software": 0,
           "ai": 0,
+          "total": 3
+        }
+      },
+      "verified_score": 3
+    },
+    {
+      "id": "ut-arlington",
+      "name": "University of Texas at Arlington",
+      "country_code": "USA",
+      "affiliation_names": [
+        "University of Texas at Arlington"
+      ],
+      "papers": [
+        "ccs26-putra-emicro",
+        "ieee-sp26-li-cosmic",
+        "osdi26-lai-janus"
+      ],
+      "scholars": [
+        "Faysal Hossain Shezan",
+        "Hui Lu",
+        "Jia Rao",
+        "Yuede Ji"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 2,
+          "software": 1,
+          "ai": 0,
+          "total": 3
+        }
+      },
+      "verified_score": 3
+    },
+    {
+      "id": "virginia-tech",
+      "name": "Virginia Tech",
+      "country_code": "USA",
+      "affiliation_names": [
+        "Virginia Tech"
+      ],
+      "papers": [
+        "ccs26-putra-emicro",
+        "icml26-yu-minim",
+        "ieee-sp26-li-ip-leasing"
+      ],
+      "scholars": [
+        "Chaoyu Zhang",
+        "Heng Jin",
+        "Hexuan Yu",
+        "Peng Gao",
+        "Rizky Ramadhana Putra",
+        "Saimon Amanuel Tsegai",
+        "Taejoong Chung",
+        "Weitong Li",
+        "Wenjing Lou",
+        "Y. Thomas Hou",
+        "Yongzhe Xu"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 2,
+          "software": 0,
+          "ai": 1,
           "total": 3
         }
       },
@@ -2130,40 +2355,6 @@
         }
       },
       "verified_score": 3
-    },
-    {
-      "id": "singapore-management-university",
-      "name": "Singapore Management University",
-      "country_code": "SGP",
-      "affiliation_names": [
-        "Singapore Management University"
-      ],
-      "papers": [
-        "ase26-guo-npm-detectors",
-        "issta26-chen-insecure-memory",
-        "tosem26-irsan-patches"
-      ],
-      "scholars": [
-        "David Lo",
-        "Eng Lieh Ouh",
-        "Ferdian Thung",
-        "Huihui Huang",
-        "Ivana Clairine Irsan",
-        "Lwin Khin Shar",
-        "Ratnadira Widyasari",
-        "Shiwen Song",
-        "Weifeng Sun",
-        "Yikun Li"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 0,
-          "software": 2,
-          "ai": 0,
-          "total": 2
-        }
-      },
-      "verified_score": 2
     },
     {
       "id": "university-toronto",
@@ -2347,6 +2538,35 @@
       "verified_score": 2
     },
     {
+      "id": "george-mason-university",
+      "name": "George Mason University",
+      "country_code": "USA",
+      "affiliation_names": [
+        "George Mason University"
+      ],
+      "papers": [
+        "usenix-sec26-chen-culpa",
+        "usenix-sec26-pasquini-aiops"
+      ],
+      "scholars": [
+        "Bo Lu",
+        "Evgenios M. Kornaropoulos",
+        "Giuseppe Ateniese",
+        "Hung-Mao Chen",
+        "Kun Sun",
+        "Xiaokuan Zhang"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 2,
+          "software": 0,
+          "ai": 0,
+          "total": 2
+        }
+      },
+      "verified_score": 2
+    },
+    {
       "id": "georgetown-university",
       "name": "Georgetown University",
       "country_code": "USA",
@@ -2442,6 +2662,38 @@
           "software": 0,
           "ai": 0,
           "total": 1
+        }
+      },
+      "verified_score": 2
+    },
+    {
+      "id": "ibm-research",
+      "name": "IBM Research",
+      "country_code": "",
+      "affiliation_names": [
+        "IBM Research"
+      ],
+      "papers": [
+        "ccs26-putra-emicro",
+        "iclr26-levy-stweb"
+      ],
+      "scholars": [
+        "Alon Oved",
+        "Avi Yaeli",
+        "Ben Wiesel",
+        "Frederico Araujo",
+        "Ido Levy",
+        "Nir Mashkif",
+        "Sami Marreed",
+        "Segev Shlomov",
+        "Teryl Taylor"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 1,
+          "total": 2
         }
       },
       "verified_score": 2
@@ -2617,33 +2869,28 @@
       "verified_score": 2
     },
     {
-      "id": "microsoft-corporation",
-      "name": "Microsoft Corporation",
-      "country_code": "USA",
+      "id": "mozilla",
+      "name": "Mozilla",
+      "country_code": "",
       "affiliation_names": [
-        "Microsoft Corporation"
+        "Mozilla"
       ],
       "papers": [
-        "icml24-mazeika-harmbench",
-        "usenix-sec26-ling-swhisper"
+        "osdi26-sharma-mohabi",
+        "sosp26-tholoniat-bigbird"
       ],
       "scholars": [
-        "Bin Benjamin Zhu",
-        "Dongmei Zhang",
-        "Elham Sakhaee"
+        "Iain Ireland",
+        "Jan de Mooij",
+        "Martin Thomson",
+        "Matthew Gaudet"
       ],
       "annual_scores": {
-        "2024": {
-          "security": 0,
-          "software": 0,
-          "ai": 1,
-          "total": 1
-        },
         "2026": {
-          "security": 1,
-          "software": 0,
+          "security": 0,
+          "software": 2,
           "ai": 0,
-          "total": 1
+          "total": 2
         }
       },
       "verified_score": 2
@@ -2829,6 +3076,58 @@
       "verified_score": 2
     },
     {
+      "id": "the-george-washington-university",
+      "name": "The George Washington University",
+      "country_code": "USA",
+      "affiliation_names": [
+        "The George Washington University"
+      ],
+      "papers": [
+        "sp26-munyendo-advice",
+        "sp26-tran-inclusive"
+      ],
+      "scholars": [
+        "Adam J. Aviv",
+        "Adryana Hutchinson",
+        "Collins W. Munyendo"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 2,
+          "software": 0,
+          "ai": 0,
+          "total": 2
+        }
+      },
+      "verified_score": 2
+    },
+    {
+      "id": "university-british-columbia",
+      "name": "The University of British Columbia",
+      "country_code": "CAN",
+      "affiliation_names": [
+        "The University of British Columbia"
+      ],
+      "papers": [
+        "issta26-tegegn-illusion-success",
+        "sosp26-tholoniat-bigbird"
+      ],
+      "scholars": [
+        "Julia Rubin",
+        "Mathias Lécuyer",
+        "Michael Tegegn"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 2,
+          "ai": 0,
+          "total": 2
+        }
+      },
+      "verified_score": 2
+    },
+    {
       "id": "university-at-buffalo",
       "name": "University at Buffalo",
       "country_code": "USA",
@@ -2940,67 +3239,6 @@
         "2026": {
           "security": 2,
           "software": 0,
-          "ai": 0,
-          "total": 2
-        }
-      },
-      "verified_score": 2
-    },
-    {
-      "id": "university-california-irvine",
-      "name": "University of California, Irvine",
-      "country_code": "USA",
-      "affiliation_names": [
-        "University of California, Irvine"
-      ],
-      "papers": [
-        "ccs25-hao-syzspec",
-        "ieee-sp26-wu-agent-permissions"
-      ],
-      "scholars": [
-        "Ardalan Amiri Sani",
-        "Ke Yang"
-      ],
-      "annual_scores": {
-        "2025": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        },
-        "2026": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 2
-    },
-    {
-      "id": "ucla",
-      "name": "University of California, Los Angeles",
-      "country_code": "USA",
-      "affiliation_names": [
-        "UCLA",
-        "University of California, Los Angeles"
-      ],
-      "papers": [
-        "ieee-sp26-li-cosmic",
-        "osdi26-liu-osprey"
-      ],
-      "scholars": [
-        "Harry Xu",
-        "Kunlin Cai",
-        "Sam Kumar",
-        "Yicheng Liu",
-        "Ying Li",
-        "Yuan Tian"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 1,
           "ai": 0,
           "total": 2
         }
@@ -3130,6 +3368,34 @@
       "verified_score": 2
     },
     {
+      "id": "university-of-michigan",
+      "name": "University of Michigan",
+      "country_code": "USA",
+      "affiliation_names": [
+        "University of Michigan"
+      ],
+      "papers": [
+        "osdi26-rosenblum-timelock",
+        "sp26-munyendo-advice"
+      ],
+      "scholars": [
+        "Jackie Hu",
+        "Jonah Rosenblum",
+        "Juechu Dong",
+        "Peter M. Chen",
+        "Satish Narayanasamy"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 1,
+          "ai": 0,
+          "total": 2
+        }
+      },
+      "verified_score": 2
+    },
+    {
       "id": "university-of-north-texas",
       "name": "University of North Texas",
       "country_code": "USA",
@@ -3244,32 +3510,6 @@
       "verified_score": 2
     },
     {
-      "id": "ut-arlington",
-      "name": "University of Texas at Arlington",
-      "country_code": "USA",
-      "affiliation_names": [
-        "University of Texas at Arlington"
-      ],
-      "papers": [
-        "ieee-sp26-li-cosmic",
-        "osdi26-lai-janus"
-      ],
-      "scholars": [
-        "Faysal Hossain Shezan",
-        "Hui Lu",
-        "Jia Rao"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 1,
-          "ai": 0,
-          "total": 2
-        }
-      },
-      "verified_score": 2
-    },
-    {
       "id": "university-of-vienna",
       "name": "University of Vienna",
       "country_code": "AUT",
@@ -3351,37 +3591,6 @@
           "security": 1,
           "software": 1,
           "ai": 0,
-          "total": 2
-        }
-      },
-      "verified_score": 2
-    },
-    {
-      "id": "virginia-tech",
-      "name": "Virginia Tech",
-      "country_code": "USA",
-      "affiliation_names": [
-        "Virginia Tech"
-      ],
-      "papers": [
-        "icml26-yu-minim",
-        "ieee-sp26-li-ip-leasing"
-      ],
-      "scholars": [
-        "Chaoyu Zhang",
-        "Heng Jin",
-        "Hexuan Yu",
-        "Taejoong Chung",
-        "Weitong Li",
-        "Wenjing Lou",
-        "Y. Thomas Hou",
-        "Yongzhe Xu"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 0,
-          "ai": 1,
           "total": 2
         }
       },
@@ -3744,6 +3953,31 @@
       "scholars": [
         "Seny Kamara",
         "Tomás Dougan"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
+      "id": "king-abdulaziz-university",
+      "name": "King Abdulaziz University",
+      "country_code": "SAU",
+      "affiliation_names": [
+        "King Abdulaziz University"
+      ],
+      "papers": [
+        "ccs26-putra-emicro",
+        "tosem26-mccormack-unsafe-rust"
+      ],
+      "scholars": [
+        "Hanan Hibshi",
+        "Osama Bajaber"
       ],
       "annual_scores": {
         "2026": {
@@ -4451,30 +4685,6 @@
       "verified_score": 1
     },
     {
-      "id": "george-mason-university",
-      "name": "George Mason University",
-      "country_code": "USA",
-      "affiliation_names": [
-        "George Mason University"
-      ],
-      "papers": [
-        "usenix-sec26-pasquini-aiops"
-      ],
-      "scholars": [
-        "Evgenios M. Kornaropoulos",
-        "Giuseppe Ateniese"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1
-    },
-    {
       "id": "google-cloud-ai-research",
       "name": "Google Cloud AI Research",
       "country_code": "",
@@ -5146,6 +5356,29 @@
       "verified_score": 1
     },
     {
+      "id": "meta-platforms-inc",
+      "name": "Meta Platforms, Inc.",
+      "country_code": "",
+      "affiliation_names": [
+        "Meta Platforms, Inc."
+      ],
+      "papers": [
+        "sosp26-tholoniat-bigbird"
+      ],
+      "scholars": [
+        "Benjamin Case"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
       "id": "mbzuai",
       "name": "Mohamed bin Zayed University of Artificial Intelligence",
       "country_code": "ARE",
@@ -5190,31 +5423,6 @@
         "2026": {
           "security": 1,
           "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1
-    },
-    {
-      "id": "mozilla",
-      "name": "Mozilla",
-      "country_code": "",
-      "affiliation_names": [
-        "Mozilla"
-      ],
-      "papers": [
-        "osdi26-sharma-mohabi"
-      ],
-      "scholars": [
-        "Iain Ireland",
-        "Jan de Mooij",
-        "Matthew Gaudet"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 0,
-          "software": 1,
           "ai": 0,
           "total": 1
         }
@@ -6038,53 +6246,6 @@
       "verified_score": 1
     },
     {
-      "id": "the-george-washington-university",
-      "name": "The George Washington University",
-      "country_code": "USA",
-      "affiliation_names": [
-        "The George Washington University"
-      ],
-      "papers": [
-        "sp26-munyendo-advice"
-      ],
-      "scholars": [
-        "Collins W. Munyendo"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1
-    },
-    {
-      "id": "university-british-columbia",
-      "name": "The University of British Columbia",
-      "country_code": "CAN",
-      "affiliation_names": [
-        "The University of British Columbia"
-      ],
-      "papers": [
-        "issta26-tegegn-illusion-success"
-      ],
-      "scholars": [
-        "Julia Rubin",
-        "Michael Tegegn"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 0,
-          "software": 1,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1
-    },
-    {
       "id": "telecom-paris",
       "name": "Télécom Paris",
       "country_code": "FRA",
@@ -6458,29 +6619,6 @@
       "verified_score": 1
     },
     {
-      "id": "university-of-michigan",
-      "name": "University of Michigan",
-      "country_code": "USA",
-      "affiliation_names": [
-        "University of Michigan"
-      ],
-      "papers": [
-        "sp26-munyendo-advice"
-      ],
-      "scholars": [
-        "Jackie Hu"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1
-    },
-    {
       "id": "unsw",
       "name": "University of New South Wales",
       "country_code": "AUS",
@@ -6680,6 +6818,29 @@
       "verified_score": 1
     },
     {
+      "id": "university-of-virginia",
+      "name": "University of Virginia",
+      "country_code": "USA",
+      "affiliation_names": [
+        "University of Virginia"
+      ],
+      "papers": [
+        "ndss26-cai-xr"
+      ],
+      "scholars": [
+        "Zhiyuan Wang"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
       "id": "university-warwick",
       "name": "University of Warwick",
       "country_code": "GBR",
@@ -6863,6 +7024,29 @@
           "security": 0,
           "software": 0,
           "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1
+    },
+    {
+      "id": "visa-inc",
+      "name": "Visa Inc.",
+      "country_code": "",
+      "affiliation_names": [
+        "Visa Inc."
+      ],
+      "papers": [
+        "usenix-sec26-chen-culpa"
+      ],
+      "scholars": [
+        "Xu He"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
           "total": 1
         }
       },
@@ -8001,22 +8185,6 @@
       "scholars": [
         "Marc Miltenberger",
         "Steven Arzt"
-      ],
-      "annual_scores": {},
-      "verified_score": 0
-    },
-    {
-      "id": "king-abdulaziz-university",
-      "name": "King Abdulaziz University",
-      "country_code": "SAU",
-      "affiliation_names": [
-        "King Abdulaziz University"
-      ],
-      "papers": [
-        "tosem26-mccormack-unsafe-rust"
-      ],
-      "scholars": [
-        "Hanan Hibshi"
       ],
       "annual_scores": {},
       "verified_score": 0
@@ -10906,6 +11074,45 @@
       ]
     },
     {
+      "id": "kunlin-cai-ucla",
+      "name": "Kunlin Cai",
+      "publication_name": "Kunlin Cai",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/abs/2512.22789",
+      "institutions": [
+        "University of California, Los Angeles"
+      ],
+      "papers": [
+        "ieee-sp26-li-cosmic",
+        "ndss26-cai-xr"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 2,
+          "software": 0,
+          "ai": 0,
+          "total": 2
+        }
+      },
+      "verified_score": 2,
+      "recent_papers": [
+        {
+          "id": "ndss26-cai-xr",
+          "title": "From Perception to Protection: A Developer-Centered Study of Security and Privacy Threats in Extended Reality (XR)",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/from-perception-to-protection-a-developer-centered-study-of-security-and-privacy-threats-in-extended-reality-xr/"
+        },
+        {
+          "id": "ieee-sp26-li-cosmic",
+          "title": "Breaking the Illusion: Automated Reasoning of GDPR Consent Violations",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
       "id": "letterio-galletta",
       "name": "Letterio Galletta",
       "publication_name": "Letterio Galletta",
@@ -12161,6 +12368,45 @@
       ]
     },
     {
+      "id": "ying-li-ucla",
+      "name": "Ying Li",
+      "publication_name": "Ying Li",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/abs/2512.22789",
+      "institutions": [
+        "University of California, Los Angeles"
+      ],
+      "papers": [
+        "ieee-sp26-li-cosmic",
+        "ndss26-cai-xr"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 2,
+          "software": 0,
+          "ai": 0,
+          "total": 2
+        }
+      },
+      "verified_score": 2,
+      "recent_papers": [
+        {
+          "id": "ndss26-cai-xr",
+          "title": "From Perception to Protection: A Developer-Centered Study of Security and Privacy Threats in Extended Reality (XR)",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/from-perception-to-protection-a-developer-centered-study-of-security-and-privacy-threats-in-extended-reality-xr/"
+        },
+        {
+          "id": "ieee-sp26-li-cosmic",
+          "title": "Breaking the Illusion: Automated Reasoning of GDPR Consent Violations",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
       "id": "yiran-zhang-ntu",
       "name": "Yiran Zhang",
       "publication_name": "Yiran Zhang",
@@ -12196,6 +12442,84 @@
           "year": 2026,
           "venue": "ACM OOPSLA 2026",
           "url": "https://doi.org/10.1145/3798272"
+        }
+      ]
+    },
+    {
+      "id": "yixin-zou",
+      "name": "Yixin Zou",
+      "publication_name": "Yixin Zou",
+      "homepage": "",
+      "profile_source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
+      "institutions": [
+        "Max Planck Institute for Security and Privacy"
+      ],
+      "papers": [
+        "sp26-munyendo-advice",
+        "sp26-tran-inclusive"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 2,
+          "software": 0,
+          "ai": 0,
+          "total": 2
+        }
+      },
+      "verified_score": 2,
+      "recent_papers": [
+        {
+          "id": "sp26-tran-inclusive",
+          "title": "Toward Inclusive Security and Privacy for Deaf and Hard-of-Hearing People: A Community-Based Interview Study",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/SP63933.2026.00027"
+        },
+        {
+          "id": "sp26-munyendo-advice",
+          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/sp63933.2026.00005"
+        }
+      ]
+    },
+    {
+      "id": "yuan-tian-ucla",
+      "name": "Yuan Tian",
+      "publication_name": "Yuan Tian",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/abs/2512.22789",
+      "institutions": [
+        "University of California, Los Angeles"
+      ],
+      "papers": [
+        "ieee-sp26-li-cosmic",
+        "ndss26-cai-xr"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 2,
+          "software": 0,
+          "ai": 0,
+          "total": 2
+        }
+      },
+      "verified_score": 2,
+      "recent_papers": [
+        {
+          "id": "ndss26-cai-xr",
+          "title": "From Perception to Protection: A Developer-Centered Study of Security and Privacy Threats in Extended Reality (XR)",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/from-perception-to-protection-a-developer-centered-study-of-security-and-privacy-threats-in-extended-reality-xr/"
+        },
+        {
+          "id": "ieee-sp26-li-cosmic",
+          "title": "Breaking the Illusion: Automated Reasoning of GDPR Consent Violations",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://sp2026.ieee-security.org/accepted-papers.html"
         }
       ]
     },
@@ -12961,6 +13285,37 @@
       ]
     },
     {
+      "id": "scholar:adamjaviv",
+      "name": "Adam J. Aviv",
+      "publication_name": "Adam J. Aviv",
+      "homepage": "",
+      "profile_source": "https://xinrutang.github.io/file/SP26-Deaf/SP26-Deaf.pdf",
+      "institutions": [
+        "The George Washington University"
+      ],
+      "papers": [
+        "sp26-tran-inclusive"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-tran-inclusive",
+          "title": "Toward Inclusive Security and Privacy for Deaf and Hard-of-Hearing People: A Community-Based Interview Study",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/SP63933.2026.00027"
+        }
+      ]
+    },
+    {
       "id": "adam-smith-bu",
       "name": "Adam Smith",
       "publication_name": "Adam Smith",
@@ -13081,6 +13436,37 @@
           "year": 2011,
           "venue": "ACM CCS 2011",
           "url": "https://doi.org/10.1145/2046707.2046779"
+        }
+      ]
+    },
+    {
+      "id": "scholar:adryanahutchinson",
+      "name": "Adryana Hutchinson",
+      "publication_name": "Adryana Hutchinson",
+      "homepage": "",
+      "profile_source": "https://xinrutang.github.io/file/SP26-Deaf/SP26-Deaf.pdf",
+      "institutions": [
+        "The George Washington University"
+      ],
+      "papers": [
+        "sp26-tran-inclusive"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-tran-inclusive",
+          "title": "Toward Inclusive Security and Privacy for Deaf and Hard-of-Hearing People: A Community-Based Interview Study",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/SP63933.2026.00027"
         }
       ]
     },
@@ -13519,6 +13905,37 @@
       ]
     },
     {
+      "id": "scholar:alisoncaulfield",
+      "name": "Alison Caulfield",
+      "publication_name": "Alison Caulfield",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2506.05290v4",
+      "institutions": [
+        "Columbia University"
+      ],
+      "papers": [
+        "sosp26-tholoniat-bigbird"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sosp26-tholoniat-bigbird",
+          "title": "Big Bird: Resilient Privacy Budgeting Across Untrusted Web Domains",
+          "year": 2026,
+          "venue": "ACM SOSP 2026",
+          "url": "https://doi.org/10.1145/3830418.3843897"
+        }
+      ]
+    },
+    {
       "id": "aljosha-judmayer",
       "name": "Aljosha Judmayer",
       "publication_name": "Aljosha Judmayer",
@@ -13546,6 +13963,37 @@
           "year": 2026,
           "venue": "USENIX Security 2026",
           "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/gegenhuber"
+        }
+      ]
+    },
+    {
+      "id": "scholar:alonoved",
+      "name": "Alon Oved",
+      "publication_name": "Alon Oved",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2410.06703",
+      "institutions": [
+        "IBM Research"
+      ],
+      "papers": [
+        "iclr26-levy-stweb"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "iclr26-levy-stweb",
+          "title": "ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents",
+          "year": 2026,
+          "venue": "ICLR 2026",
+          "url": "https://iclr.cc/virtual/2026/poster/10009904"
         }
       ]
     },
@@ -14359,6 +14807,37 @@
       ]
     },
     {
+      "id": "scholar:asafcidon",
+      "name": "Asaf Cidon",
+      "publication_name": "Asaf Cidon",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2506.05290v4",
+      "institutions": [
+        "Columbia University"
+      ],
+      "papers": [
+        "sosp26-tholoniat-bigbird"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sosp26-tholoniat-bigbird",
+          "title": "Big Bird: Resilient Privacy Budgeting Across Untrusted Web Domains",
+          "year": 2026,
+          "venue": "ACM SOSP 2026",
+          "url": "https://doi.org/10.1145/3830418.3843897"
+        }
+      ]
+    },
+    {
       "id": "ashita-gupta",
       "name": "Ashita Gupta",
       "publication_name": "Ashita Gupta",
@@ -14510,6 +14989,37 @@
           "year": 2020,
           "venue": "USENIX Security 2020",
           "url": "https://www.usenix.org/conference/usenixsecurity20/presentation/poeplau"
+        }
+      ]
+    },
+    {
+      "id": "scholar:aviyaeli",
+      "name": "Avi Yaeli",
+      "publication_name": "Avi Yaeli",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2410.06703",
+      "institutions": [
+        "IBM Research"
+      ],
+      "papers": [
+        "iclr26-levy-stweb"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "iclr26-levy-stweb",
+          "title": "ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents",
+          "year": 2026,
+          "venue": "ICLR 2026",
+          "url": "https://iclr.cc/virtual/2026/poster/10009904"
         }
       ]
     },
@@ -14733,6 +15243,68 @@
       ]
     },
     {
+      "id": "scholar:benwiesel",
+      "name": "Ben Wiesel",
+      "publication_name": "Ben Wiesel",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2410.06703",
+      "institutions": [
+        "IBM Research"
+      ],
+      "papers": [
+        "iclr26-levy-stweb"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "iclr26-levy-stweb",
+          "title": "ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents",
+          "year": 2026,
+          "venue": "ICLR 2026",
+          "url": "https://iclr.cc/virtual/2026/poster/10009904"
+        }
+      ]
+    },
+    {
+      "id": "scholar:benjamincase",
+      "name": "Benjamin Case",
+      "publication_name": "Benjamin Case",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2506.05290v4",
+      "institutions": [
+        "Meta Platforms, Inc."
+      ],
+      "papers": [
+        "sosp26-tholoniat-bigbird"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sosp26-tholoniat-bigbird",
+          "title": "Big Bird: Resilient Privacy Budgeting Across Untrusted Web Domains",
+          "year": 2026,
+          "venue": "ACM SOSP 2026",
+          "url": "https://doi.org/10.1145/3830418.3843897"
+        }
+      ]
+    },
+    {
       "id": "biao-yi-nankai",
       "name": "Biao Yi",
       "publication_name": "Biao Yi",
@@ -14853,6 +15425,37 @@
           "year": 2026,
           "venue": "ICML 2026",
           "url": "https://proceedings.mlr.press/v306/yu26bw.html"
+        }
+      ]
+    },
+    {
+      "id": "scholar:bolu",
+      "name": "Bo Lu",
+      "publication_name": "Bo Lu",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/usenixsecurity26-chen-hung-mao.pdf",
+      "institutions": [
+        "George Mason University"
+      ],
+      "papers": [
+        "usenix-sec26-chen-culpa"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "usenix-sec26-chen-culpa",
+          "title": "CULPA: Universal Detection of Memory-Safety Bugs in Unsafe Rust Through the Lens of Safety Requirements",
+          "year": 2026,
+          "venue": "USENIX Security 2026",
+          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/chen-hung-mao"
         }
       ]
     },
@@ -15942,6 +16545,37 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
+      "id": "scholar:christophermposkitt",
+      "name": "Christopher M. Poskitt",
+      "publication_name": "Christopher M. Poskitt",
+      "homepage": "",
+      "profile_source": "https://cposkitt.github.io/files/publications/agentspec_llm_enforcement_icse26.pdf",
+      "institutions": [
+        "Singapore Management University"
+      ],
+      "papers": [
+        "icse26-wang-agentspec"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icse26-wang-agentspec",
+          "title": "AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents",
+          "year": 2026,
+          "venue": "ICSE 2026",
+          "url": "https://doi.org/10.1145/3744916.3764546"
         }
       ]
     },
@@ -17127,6 +17761,37 @@
           "year": 2026,
           "venue": "ASE 2026",
           "url": "https://doi.org/10.1145/3832783.3834352"
+        }
+      ]
+    },
+    {
+      "id": "scholar:diyiyang",
+      "name": "Diyi Yang",
+      "publication_name": "Diyi Yang",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wen26k/wen26k.pdf",
+      "institutions": [
+        "Stanford University"
+      ],
+      "papers": [
+        "icml26-wen-contextprivacy"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-wen-contextprivacy",
+          "title": "Contextualized Privacy Defense for LLM Agents",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/wen26k.html"
         }
       ]
     },
@@ -18591,6 +19256,37 @@
       ]
     },
     {
+      "id": "scholar:fredericoaraujo",
+      "name": "Frederico Araujo",
+      "publication_name": "Frederico Araujo",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2608.05300v1",
+      "institutions": [
+        "IBM Research"
+      ],
+      "papers": [
+        "ccs26-putra-emicro"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ccs26-putra-emicro",
+          "title": "eMicro: Real-Time Multi-Hop Access Control for Microservices with eBPF",
+          "year": 2026,
+          "venue": "ACM CCS 2026",
+          "url": "https://doi.org/10.1145/3830454.3832688"
+        }
+      ]
+    },
+    {
       "id": "frederik-zuiderveen-borgesius-radboud",
       "name": "Frederik Zuiderveen Borgesius",
       "publication_name": "Frederik Zuiderveen Borgesius",
@@ -18897,6 +19593,37 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
+      "id": "scholar:giorgiocavicchioli",
+      "name": "Giorgio Cavicchioli",
+      "publication_name": "Giorgio Cavicchioli",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2506.05290v4",
+      "institutions": [
+        "Columbia University"
+      ],
+      "papers": [
+        "sosp26-tholoniat-bigbird"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sosp26-tholoniat-bigbird",
+          "title": "Big Bird: Resilient Privacy Budgeting Across Untrusted Web Domains",
+          "year": 2026,
+          "venue": "ACM SOSP 2026",
+          "url": "https://doi.org/10.1145/3830418.3843897"
         }
       ]
     },
@@ -20020,6 +20747,37 @@
       ]
     },
     {
+      "id": "scholar:haoyu-wang-smu",
+      "name": "Haoyu Wang",
+      "publication_name": "Haoyu Wang",
+      "homepage": "",
+      "profile_source": "https://cposkitt.github.io/files/publications/agentspec_llm_enforcement_icse26.pdf",
+      "institutions": [
+        "Singapore Management University"
+      ],
+      "papers": [
+        "icse26-wang-agentspec"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icse26-wang-agentspec",
+          "title": "AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents",
+          "year": 2026,
+          "venue": "ICSE 2026",
+          "url": "https://doi.org/10.1145/3744916.3764546"
+        }
+      ]
+    },
+    {
       "id": "haoyu-wang-hust",
       "name": "Haoyu Wang",
       "publication_name": "Haoyu Wang",
@@ -20890,6 +21648,37 @@
       ]
     },
     {
+      "id": "scholar:hungmaochen",
+      "name": "Hung-Mao Chen",
+      "publication_name": "Hung-Mao Chen",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/usenixsecurity26-chen-hung-mao.pdf",
+      "institutions": [
+        "George Mason University"
+      ],
+      "papers": [
+        "usenix-sec26-chen-culpa"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "usenix-sec26-chen-culpa",
+          "title": "CULPA: Universal Detection of Memory-Safety Bugs in Unsafe Rust Through the Lens of Safety Requirements",
+          "year": 2026,
+          "venue": "USENIX Security 2026",
+          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/chen-hung-mao"
+        }
+      ]
+    },
+    {
       "id": "huy-l-nguyen",
       "name": "Huy L. Nguyen",
       "publication_name": "Huy L. Nguyen",
@@ -21103,6 +21892,37 @@
           "year": 2026,
           "venue": "USENIX OSDI 2026",
           "url": "https://www.usenix.org/conference/osdi26/presentation/sharma"
+        }
+      ]
+    },
+    {
+      "id": "scholar:idolevy",
+      "name": "Ido Levy",
+      "publication_name": "Ido Levy",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2410.06703",
+      "institutions": [
+        "IBM Research"
+      ],
+      "papers": [
+        "iclr26-levy-stweb"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "iclr26-levy-stweb",
+          "title": "ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents",
+          "year": 2026,
+          "venue": "ICLR 2026",
+          "url": "https://iclr.cc/virtual/2026/poster/10009904"
         }
       ]
     },
@@ -22255,6 +23075,37 @@
       ]
     },
     {
+      "id": "scholar:jianxunlian",
+      "name": "Jianxun Lian",
+      "publication_name": "Jianxun Lian",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wen26k/wen26k.pdf",
+      "institutions": [
+        "Microsoft Corporation"
+      ],
+      "papers": [
+        "icml26-wen-contextprivacy"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-wen-contextprivacy",
+          "title": "Contextualized Privacy Defense for LLM Agents",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/wen26k.html"
+        }
+      ]
+    },
+    {
       "id": "jiatao-chen-fudan",
       "name": "Jiatao Chen",
       "publication_name": "Jiatao Chen",
@@ -22594,6 +23445,37 @@
           "year": 2026,
           "venue": "ACM FSE 2026",
           "url": "https://arxiv.org/abs/2606.28870"
+        }
+      ]
+    },
+    {
+      "id": "scholar:jinghuaizhang",
+      "name": "Jinghuai Zhang",
+      "publication_name": "Jinghuai Zhang",
+      "homepage": "",
+      "profile_source": "https://www.ndss-symposium.org/wp-content/uploads/2026-s807-paper.pdf",
+      "institutions": [
+        "University of California, Los Angeles"
+      ],
+      "papers": [
+        "ndss26-cai-xr"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ndss26-cai-xr",
+          "title": "From Perception to Protection: A Developer-Centered Study of Security and Privacy Threats in Extended Reality (XR)",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/from-perception-to-protection-a-developer-centered-study-of-security-and-privacy-threats-in-extended-reality-xr/"
         }
       ]
     },
@@ -23064,6 +23946,37 @@
       ]
     },
     {
+      "id": "scholar:jonahrosenblum",
+      "name": "Jonah Rosenblum",
+      "publication_name": "Jonah Rosenblum",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/osdi26-rosenblum.pdf",
+      "institutions": [
+        "University of Michigan"
+      ],
+      "papers": [
+        "osdi26-rosenblum-timelock"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "osdi26-rosenblum-timelock",
+          "title": "Timelock Drive: Isolated Time-Based Defense for Storage Systems",
+          "year": 2026,
+          "venue": "USENIX OSDI 2026",
+          "url": "https://www.usenix.org/conference/osdi26/presentation/rosenblum"
+        }
+      ]
+    },
+    {
       "id": "jonas-degelo",
       "name": "Jonas Degelo",
       "publication_name": "Jonas Degelo",
@@ -23313,6 +24226,37 @@
       ]
     },
     {
+      "id": "scholar:juechudong",
+      "name": "Juechu Dong",
+      "publication_name": "Juechu Dong",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/osdi26-rosenblum.pdf",
+      "institutions": [
+        "University of Michigan"
+      ],
+      "papers": [
+        "osdi26-rosenblum-timelock"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "osdi26-rosenblum-timelock",
+          "title": "Timelock Drive: Isolated Time-Based Defense for Storage Systems",
+          "year": 2026,
+          "venue": "USENIX OSDI 2026",
+          "url": "https://www.usenix.org/conference/osdi26/presentation/rosenblum"
+        }
+      ]
+    },
+    {
       "id": "juhee-kim-ucb-snu",
       "name": "Juhee Kim",
       "publication_name": "Juhee Kim",
@@ -23528,6 +24472,37 @@
           "year": 2026,
           "venue": "USENIX Security 2026",
           "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/li-ruixuan"
+        }
+      ]
+    },
+    {
+      "id": "scholar:junsun",
+      "name": "Jun Sun",
+      "publication_name": "Jun Sun",
+      "homepage": "",
+      "profile_source": "https://cposkitt.github.io/files/publications/agentspec_llm_enforcement_icse26.pdf",
+      "institutions": [
+        "Singapore Management University"
+      ],
+      "papers": [
+        "icse26-wang-agentspec"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icse26-wang-agentspec",
+          "title": "AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents",
+          "year": 2026,
+          "venue": "ICSE 2026",
+          "url": "https://doi.org/10.1145/3744916.3764546"
         }
       ]
     },
@@ -24588,6 +25563,37 @@
       ]
     },
     {
+      "id": "scholar:kunsun",
+      "name": "Kun Sun",
+      "publication_name": "Kun Sun",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/usenixsecurity26-chen-hung-mao.pdf",
+      "institutions": [
+        "George Mason University"
+      ],
+      "papers": [
+        "usenix-sec26-chen-culpa"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "usenix-sec26-chen-culpa",
+          "title": "CULPA: Universal Detection of Memory-Safety Bugs in Unsafe Rust Through the Lens of Safety Requirements",
+          "year": 2026,
+          "venue": "USENIX Security 2026",
+          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/chen-hung-mao"
+        }
+      ]
+    },
+    {
       "id": "kun-wang-ntu",
       "name": "Kun Wang",
       "publication_name": "Kun Wang",
@@ -24708,37 +25714,6 @@
           "year": 2026,
           "venue": "ACM FSE 2026",
           "url": "https://doi.org/10.1145/3797129"
-        }
-      ]
-    },
-    {
-      "id": "kunlin-cai-ucla",
-      "name": "Kunlin Cai",
-      "publication_name": "Kunlin Cai",
-      "homepage": "",
-      "profile_source": "https://arxiv.org/abs/2512.22789",
-      "institutions": [
-        "University of California, Los Angeles"
-      ],
-      "papers": [
-        "ieee-sp26-li-cosmic"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1,
-      "recent_papers": [
-        {
-          "id": "ieee-sp26-li-cosmic",
-          "title": "Breaking the Illusion: Automated Reasoning of GDPR Consent Violations",
-          "year": 2026,
-          "venue": "IEEE S&P 2026",
-          "url": "https://sp2026.ieee-security.org/accepted-papers.html"
         }
       ]
     },
@@ -26175,6 +27150,37 @@
       ]
     },
     {
+      "id": "scholar:markchen",
+      "name": "Mark Chen",
+      "publication_name": "Mark Chen",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2506.05290v4",
+      "institutions": [
+        "Columbia University"
+      ],
+      "papers": [
+        "sosp26-tholoniat-bigbird"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sosp26-tholoniat-bigbird",
+          "title": "Big Bird: Resilient Privacy Budgeting Across Untrusted Web Domains",
+          "year": 2026,
+          "venue": "ACM SOSP 2026",
+          "url": "https://doi.org/10.1145/3830418.3843897"
+        }
+      ]
+    },
+    {
       "id": "marten-van-dijk",
       "name": "Marten van Dijk",
       "publication_name": "Marten van Dijk",
@@ -26330,6 +27336,37 @@
       ]
     },
     {
+      "id": "scholar:martinthomson",
+      "name": "Martin Thomson",
+      "publication_name": "Martin Thomson",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2506.05290v4",
+      "institutions": [
+        "Mozilla"
+      ],
+      "papers": [
+        "sosp26-tholoniat-bigbird"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sosp26-tholoniat-bigbird",
+          "title": "Big Bird: Resilient Privacy Budgeting Across Untrusted Web Domains",
+          "year": 2026,
+          "venue": "ACM SOSP 2026",
+          "url": "https://doi.org/10.1145/3830418.3843897"
+        }
+      ]
+    },
+    {
       "id": "maryam-mustafa",
       "name": "Maryam Mustafa",
       "publication_name": "Maryam Mustafa",
@@ -26388,6 +27425,37 @@
           "year": 2026,
           "venue": "USENIX Security 2026",
           "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/duong"
+        }
+      ]
+    },
+    {
+      "id": "scholar:mathiaslecuyer",
+      "name": "Mathias Lécuyer",
+      "publication_name": "Mathias Lécuyer",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2506.05290v4",
+      "institutions": [
+        "The University of British Columbia"
+      ],
+      "papers": [
+        "sosp26-tholoniat-bigbird"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sosp26-tholoniat-bigbird",
+          "title": "Big Bird: Resilient Privacy Budgeting Across Untrusted Web Domains",
+          "year": 2026,
+          "venue": "ACM SOSP 2026",
+          "url": "https://doi.org/10.1145/3830418.3843897"
         }
       ]
     },
@@ -27264,6 +28332,37 @@
       ]
     },
     {
+      "id": "scholar:mindytran",
+      "name": "Mindy Tran",
+      "publication_name": "Mindy Tran",
+      "homepage": "",
+      "profile_source": "https://xinrutang.github.io/file/SP26-Deaf/SP26-Deaf.pdf",
+      "institutions": [
+        "Max Planck Institute for Security and Privacy"
+      ],
+      "papers": [
+        "sp26-tran-inclusive"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-tran-inclusive",
+          "title": "Toward Inclusive Security and Privacy for Deaf and Hard-of-Hearing People: A Community-Based Interview Study",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/SP63933.2026.00027"
+        }
+      ]
+    },
+    {
       "id": "ming-tang-sustech",
       "name": "Ming Tang",
       "publication_name": "Ming Tang",
@@ -27758,6 +28857,37 @@
           "year": 2026,
           "venue": "USENIX Security 2026",
           "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/zhang-mohan"
+        }
+      ]
+    },
+    {
+      "id": "scholar:mohsenbayati",
+      "name": "Mohsen Bayati",
+      "publication_name": "Mohsen Bayati",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/overman26b/overman26b.pdf",
+      "institutions": [
+        "Stanford University"
+      ],
+      "papers": [
+        "icml26-overman-oversight"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-overman-oversight",
+          "title": "The Oversight Game: Learning to Cooperatively Balance an AI Agent’s Safety and Autonomy",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/overman26b.html"
         }
       ]
     },
@@ -28540,6 +29670,37 @@
       ]
     },
     {
+      "id": "scholar:nirmashkif",
+      "name": "Nir Mashkif",
+      "publication_name": "Nir Mashkif",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2410.06703",
+      "institutions": [
+        "IBM Research"
+      ],
+      "papers": [
+        "iclr26-levy-stweb"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "iclr26-levy-stweb",
+          "title": "ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents",
+          "year": 2026,
+          "venue": "ICLR 2026",
+          "url": "https://iclr.cc/virtual/2026/poster/10009904"
+        }
+      ]
+    },
+    {
       "id": "nokimul-hasan-arif-ucf",
       "name": "Nokimul Hasan Arif",
       "publication_name": "Nokimul Hasan Arif",
@@ -28722,6 +29883,37 @@
           "year": 2026,
           "venue": "USENIX Security 2026",
           "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/ben-simhon"
+        }
+      ]
+    },
+    {
+      "id": "scholar:osamabajaber",
+      "name": "Osama Bajaber",
+      "publication_name": "Osama Bajaber",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2608.05300v1",
+      "institutions": [
+        "King Abdulaziz University"
+      ],
+      "papers": [
+        "ccs26-putra-emicro"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ccs26-putra-emicro",
+          "title": "eMicro: Real-Time Multi-Hop Access Control for Microservices with eBPF",
+          "year": 2026,
+          "venue": "ACM CCS 2026",
+          "url": "https://doi.org/10.1145/3830454.3832688"
         }
       ]
     },
@@ -28912,6 +30104,37 @@
       ]
     },
     {
+      "id": "scholar:penggao",
+      "name": "Peng Gao",
+      "publication_name": "Peng Gao",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2608.05300v1",
+      "institutions": [
+        "Virginia Tech"
+      ],
+      "papers": [
+        "ccs26-putra-emicro"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ccs26-putra-emicro",
+          "title": "eMicro: Real-Time Multi-Hop Access Control for Microservices with eBPF",
+          "year": 2026,
+          "venue": "ACM CCS 2026",
+          "url": "https://doi.org/10.1145/3830454.3832688"
+        }
+      ]
+    },
+    {
       "id": "peng-zhang-njust",
       "name": "Peng Zhang",
       "publication_name": "Peng Zhang",
@@ -29001,6 +30224,37 @@
           "year": 2010,
           "venue": "USENIX OSDI 2010",
           "url": "https://www.usenix.org/conference/osdi10/taintdroid-information-flow-tracking-system-realtime-privacy-monitoring"
+        }
+      ]
+    },
+    {
+      "id": "scholar:petermchen",
+      "name": "Peter M. Chen",
+      "publication_name": "Peter M. Chen",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/osdi26-rosenblum.pdf",
+      "institutions": [
+        "University of Michigan"
+      ],
+      "papers": [
+        "osdi26-rosenblum-timelock"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "osdi26-rosenblum-timelock",
+          "title": "Timelock Drive: Isolated Time-Based Defense for Storage Systems",
+          "year": 2026,
+          "venue": "USENIX OSDI 2026",
+          "url": "https://www.usenix.org/conference/osdi26/presentation/rosenblum"
         }
       ]
     },
@@ -29187,6 +30441,37 @@
           "year": 2026,
           "venue": "ACM CCS 2026",
           "url": "https://arxiv.org/abs/2611.18312v1"
+        }
+      ]
+    },
+    {
+      "id": "scholar:pierretholoniat",
+      "name": "Pierre Tholoniat",
+      "publication_name": "Pierre Tholoniat",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2506.05290v4",
+      "institutions": [
+        "Columbia University"
+      ],
+      "papers": [
+        "sosp26-tholoniat-bigbird"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sosp26-tholoniat-bigbird",
+          "title": "Big Bird: Resilient Privacy Budgeting Across Untrusted Web Domains",
+          "year": 2026,
+          "venue": "ACM SOSP 2026",
+          "url": "https://doi.org/10.1145/3830418.3843897"
         }
       ]
     },
@@ -30123,6 +31408,37 @@
       ]
     },
     {
+      "id": "scholar:rizkyramadhanaputra",
+      "name": "Rizky Ramadhana Putra",
+      "publication_name": "Rizky Ramadhana Putra",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2608.05300v1",
+      "institutions": [
+        "Virginia Tech"
+      ],
+      "papers": [
+        "ccs26-putra-emicro"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ccs26-putra-emicro",
+          "title": "eMicro: Real-Time Multi-Hop Access Control for Microservices with eBPF",
+          "year": 2026,
+          "venue": "ACM CCS 2026",
+          "url": "https://doi.org/10.1145/3830454.3832688"
+        }
+      ]
+    },
+    {
       "id": "robert-kirk-aisi",
       "name": "Robert Kirk",
       "publication_name": "Robert Kirk",
@@ -30243,6 +31559,37 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
+      "id": "scholar:roxanageambasu",
+      "name": "Roxana Geambasu",
+      "publication_name": "Roxana Geambasu",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2506.05290v4",
+      "institutions": [
+        "Columbia University"
+      ],
+      "papers": [
+        "sosp26-tholoniat-bigbird"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sosp26-tholoniat-bigbird",
+          "title": "Big Bird: Resilient Privacy Budgeting Across Untrusted Web Domains",
+          "year": 2026,
+          "venue": "ACM SOSP 2026",
+          "url": "https://doi.org/10.1145/3830418.3843897"
         }
       ]
     },
@@ -30619,6 +31966,37 @@
       ]
     },
     {
+      "id": "scholar:saimonamanueltsegai",
+      "name": "Saimon Amanuel Tsegai",
+      "publication_name": "Saimon Amanuel Tsegai",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2608.05300v1",
+      "institutions": [
+        "Virginia Tech"
+      ],
+      "papers": [
+        "ccs26-putra-emicro"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ccs26-putra-emicro",
+          "title": "eMicro: Real-Time Multi-Hop Access Control for Microservices with eBPF",
+          "year": 2026,
+          "venue": "ACM CCS 2026",
+          "url": "https://doi.org/10.1145/3830454.3832688"
+        }
+      ]
+    },
+    {
       "id": "saksham-aggarwal-nyu",
       "name": "Saksham Aggarwal",
       "publication_name": "Saksham Aggarwal",
@@ -30739,6 +32117,37 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
+      "id": "scholar:samimarreed",
+      "name": "Sami Marreed",
+      "publication_name": "Sami Marreed",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2410.06703",
+      "institutions": [
+        "IBM Research"
+      ],
+      "papers": [
+        "iclr26-levy-stweb"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "iclr26-levy-stweb",
+          "title": "ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents",
+          "year": 2026,
+          "venue": "ICLR 2026",
+          "url": "https://iclr.cc/virtual/2026/poster/10009904"
         }
       ]
     },
@@ -31053,6 +32462,37 @@
       ]
     },
     {
+      "id": "scholar:satishnarayanasamy",
+      "name": "Satish Narayanasamy",
+      "publication_name": "Satish Narayanasamy",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/osdi26-rosenblum.pdf",
+      "institutions": [
+        "University of Michigan"
+      ],
+      "papers": [
+        "osdi26-rosenblum-timelock"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 1,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "osdi26-rosenblum-timelock",
+          "title": "Timelock Drive: Isolated Time-Based Defense for Storage Systems",
+          "year": 2026,
+          "venue": "USENIX OSDI 2026",
+          "url": "https://www.usenix.org/conference/osdi26/presentation/rosenblum"
+        }
+      ]
+    },
+    {
       "id": "sayon-duttagupta-ku-leuven",
       "name": "Sayon Duttagupta",
       "publication_name": "Sayon Duttagupta",
@@ -31174,6 +32614,37 @@
           "year": 2020,
           "venue": "USENIX Security 2020",
           "url": "https://www.usenix.org/conference/usenixsecurity20/presentation/poeplau"
+        }
+      ]
+    },
+    {
+      "id": "scholar:segevshlomov",
+      "name": "Segev Shlomov",
+      "publication_name": "Segev Shlomov",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2410.06703",
+      "institutions": [
+        "IBM Research"
+      ],
+      "papers": [
+        "iclr26-levy-stweb"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "iclr26-levy-stweb",
+          "title": "ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents",
+          "year": 2026,
+          "venue": "ICLR 2026",
+          "url": "https://iclr.cc/virtual/2026/poster/10009904"
         }
       ]
     },
@@ -33665,6 +35136,37 @@
       ]
     },
     {
+      "id": "scholar:teryltaylor",
+      "name": "Teryl Taylor",
+      "publication_name": "Teryl Taylor",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2608.05300v1",
+      "institutions": [
+        "IBM Research"
+      ],
+      "papers": [
+        "ccs26-putra-emicro"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ccs26-putra-emicro",
+          "title": "eMicro: Real-Time Multi-Hop Access Control for Microservices with eBPF",
+          "year": 2026,
+          "venue": "ACM CCS 2026",
+          "url": "https://doi.org/10.1145/3830454.3832688"
+        }
+      ]
+    },
+    {
       "id": "thai-le-indiana",
       "name": "Thai Le",
       "publication_name": "Thai Le",
@@ -33940,6 +35442,37 @@
           "year": 2026,
           "venue": "USENIX Security 2026",
           "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/zhang-mohan"
+        }
+      ]
+    },
+    {
+      "id": "scholar:tianshili",
+      "name": "Tianshi Li",
+      "publication_name": "Tianshi Li",
+      "homepage": "",
+      "profile_source": "https://www.ndss-symposium.org/wp-content/uploads/2026-s807-paper.pdf",
+      "institutions": [
+        "Northeastern University"
+      ],
+      "papers": [
+        "ndss26-cai-xr"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ndss26-cai-xr",
+          "title": "From Perception to Protection: A Developer-Centered Study of Security and Privacy Threats in Extended Reality (XR)",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/from-perception-to-protection-a-developer-centered-study-of-security-and-privacy-threats-in-extended-reality-xr/"
         }
       ]
     },
@@ -35559,6 +37092,37 @@
       ]
     },
     {
+      "id": "scholar:williamoverman",
+      "name": "William Overman",
+      "publication_name": "William Overman",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/overman26b/overman26b.pdf",
+      "institutions": [
+        "Stanford University"
+      ],
+      "papers": [
+        "icml26-overman-oversight"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-overman-oversight",
+          "title": "The Oversight Game: Learning to Cooperatively Balance an AI Agent’s Safety and Autonomy",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/overman26b.html"
+        }
+      ]
+    },
+    {
       "id": "wing-cheong-lau",
       "name": "Wing Cheong Lau",
       "publication_name": "Wing Cheong Lau",
@@ -36026,6 +37590,37 @@
       ]
     },
     {
+      "id": "scholar:xiaokuanzhang",
+      "name": "Xiaokuan Zhang",
+      "publication_name": "Xiaokuan Zhang",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/usenixsecurity26-chen-hung-mao.pdf",
+      "institutions": [
+        "George Mason University"
+      ],
+      "papers": [
+        "usenix-sec26-chen-culpa"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "usenix-sec26-chen-culpa",
+          "title": "CULPA: Universal Detection of Memory-Safety Bugs in Unsafe Rust Through the Lens of Safety Requirements",
+          "year": 2026,
+          "venue": "USENIX Security 2026",
+          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/chen-hung-mao"
+        }
+      ]
+    },
+    {
       "id": "xiaolong-bai",
       "name": "Xiaolong Bai",
       "publication_name": "Xiaolong Bai",
@@ -36084,6 +37679,37 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
+      "id": "scholar:xiaoyuanyi",
+      "name": "Xiaoyuan Yi",
+      "publication_name": "Xiaoyuan Yi",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wen26k/wen26k.pdf",
+      "institutions": [
+        "Microsoft Corporation"
+      ],
+      "papers": [
+        "icml26-wen-contextprivacy"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-wen-contextprivacy",
+          "title": "Contextualized Privacy Defense for LLM Agents",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/wen26k.html"
         }
       ]
     },
@@ -36150,6 +37776,37 @@
           "year": 2026,
           "venue": "ACM FSE 2026",
           "url": "https://doi.org/10.1145/3797129"
+        }
+      ]
+    },
+    {
+      "id": "scholar:xingxie",
+      "name": "Xing Xie",
+      "publication_name": "Xing Xie",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wen26k/wen26k.pdf",
+      "institutions": [
+        "Microsoft Corporation"
+      ],
+      "papers": [
+        "icml26-wen-contextprivacy"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-wen-contextprivacy",
+          "title": "Contextualized Privacy Defense for LLM Agents",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/wen26k.html"
         }
       ]
     },
@@ -36278,6 +37935,38 @@
       ]
     },
     {
+      "id": "scholar:xinrutang",
+      "name": "Xinru Tang",
+      "publication_name": "Xinru Tang",
+      "homepage": "",
+      "profile_source": "https://xinrutang.github.io/file/SP26-Deaf/SP26-Deaf.pdf",
+      "institutions": [
+        "Max Planck Institute for Security and Privacy",
+        "University of California, Irvine"
+      ],
+      "papers": [
+        "sp26-tran-inclusive"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "sp26-tran-inclusive",
+          "title": "Toward Inclusive Security and Privacy for Deaf and Hard-of-Hearing People: A Community-Based Interview Study",
+          "year": 2026,
+          "venue": "IEEE S&P 2026",
+          "url": "https://doi.org/10.1109/SP63933.2026.00027"
+        }
+      ]
+    },
+    {
       "id": "xinwen-fu",
       "name": "Xinwen Fu",
       "publication_name": "Xinwen Fu",
@@ -36402,6 +38091,37 @@
       ]
     },
     {
+      "id": "scholar:xuhe",
+      "name": "Xu He",
+      "publication_name": "Xu He",
+      "homepage": "",
+      "profile_source": "https://www.usenix.org/system/files/usenixsecurity26-chen-hung-mao.pdf",
+      "institutions": [
+        "Visa Inc."
+      ],
+      "papers": [
+        "usenix-sec26-chen-culpa"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "usenix-sec26-chen-culpa",
+          "title": "CULPA: Universal Detection of Memory-Safety Bugs in Unsafe Rust Through the Lens of Safety Requirements",
+          "year": 2026,
+          "venue": "USENIX Security 2026",
+          "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/chen-hung-mao"
+        }
+      ]
+    },
+    {
       "id": "xu-wang",
       "name": "Xu Wang",
       "publication_name": "Xu Wang",
@@ -36492,6 +38212,37 @@
           "year": 2026,
           "venue": "USENIX Security 2026",
           "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/zhao-yizhou"
+        }
+      ]
+    },
+    {
+      "id": "scholar:xunchen",
+      "name": "Xun Chen",
+      "publication_name": "Xun Chen",
+      "homepage": "",
+      "profile_source": "https://www.ndss-symposium.org/wp-content/uploads/2026-s807-paper.pdf",
+      "institutions": [
+        "Independent Researcher"
+      ],
+      "papers": [
+        "ndss26-cai-xr"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ndss26-cai-xr",
+          "title": "From Perception to Protection: A Developer-Centered Study of Security and Privacy Threats in Extended Reality (XR)",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/from-perception-to-protection-a-developer-centered-study-of-security-and-privacy-threats-in-extended-reality-xr/"
         }
       ]
     },
@@ -36895,6 +38646,37 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://doi.org/10.1109/SP63933.2026.00002"
+        }
+      ]
+    },
+    {
+      "id": "scholar:yanzhezhang",
+      "name": "Yanzhe Zhang",
+      "publication_name": "Yanzhe Zhang",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wen26k/wen26k.pdf",
+      "institutions": [
+        "Georgia Institute of Technology"
+      ],
+      "papers": [
+        "icml26-wen-contextprivacy"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-wen-contextprivacy",
+          "title": "Contextualized Privacy Defense for LLM Agents",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/wen26k.html"
         }
       ]
     },
@@ -37583,37 +39365,6 @@
       ]
     },
     {
-      "id": "ying-li-ucla",
-      "name": "Ying Li",
-      "publication_name": "Ying Li",
-      "homepage": "",
-      "profile_source": "https://arxiv.org/abs/2512.22789",
-      "institutions": [
-        "University of California, Los Angeles"
-      ],
-      "papers": [
-        "ieee-sp26-li-cosmic"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1,
-      "recent_papers": [
-        {
-          "id": "ieee-sp26-li-cosmic",
-          "title": "Breaking the Illusion: Automated Reasoning of GDPR Consent Violations",
-          "year": 2026,
-          "venue": "IEEE S&P 2026",
-          "url": "https://sp2026.ieee-security.org/accepted-papers.html"
-        }
-      ]
-    },
-    {
       "id": "yingbin-jin-polyu",
       "name": "Yingbin Jin",
       "publication_name": "Yingbin Jin",
@@ -37828,37 +39579,6 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
-        }
-      ]
-    },
-    {
-      "id": "yixin-zou",
-      "name": "Yixin Zou",
-      "publication_name": "Yixin Zou",
-      "homepage": "",
-      "profile_source": "https://collinsmunyendo.github.io/papers/2026_Oakland_Security_Advice.pdf",
-      "institutions": [
-        "Max Planck Institute for Security and Privacy"
-      ],
-      "papers": [
-        "sp26-munyendo-advice"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1,
-      "recent_papers": [
-        {
-          "id": "sp26-munyendo-advice",
-          "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",
-          "year": 2026,
-          "venue": "IEEE S&P 2026",
-          "url": "https://doi.org/10.1109/sp63933.2026.00005"
         }
       ]
     },
@@ -38266,37 +39986,6 @@
       ]
     },
     {
-      "id": "yuan-tian-ucla",
-      "name": "Yuan Tian",
-      "publication_name": "Yuan Tian",
-      "homepage": "",
-      "profile_source": "https://arxiv.org/abs/2512.22789",
-      "institutions": [
-        "University of California, Los Angeles"
-      ],
-      "papers": [
-        "ieee-sp26-li-cosmic"
-      ],
-      "annual_scores": {
-        "2026": {
-          "security": 1,
-          "software": 0,
-          "ai": 0,
-          "total": 1
-        }
-      },
-      "verified_score": 1,
-      "recent_papers": [
-        {
-          "id": "ieee-sp26-li-cosmic",
-          "title": "Breaking the Illusion: Automated Reasoning of GDPR Consent Violations",
-          "year": 2026,
-          "venue": "IEEE S&P 2026",
-          "url": "https://sp2026.ieee-security.org/accepted-papers.html"
-        }
-      ]
-    },
-    {
       "id": "yuan-xiao-nju",
       "name": "Yuan Xiao",
       "publication_name": "Yuan Xiao",
@@ -38387,6 +40076,37 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://doi.org/10.1109/sp63933.2026.00005"
+        }
+      ]
+    },
+    {
+      "id": "scholar:yuedeji",
+      "name": "Yuede Ji",
+      "publication_name": "Yuede Ji",
+      "homepage": "",
+      "profile_source": "https://arxiv.org/pdf/2608.05300v1",
+      "institutions": [
+        "University of Texas at Arlington"
+      ],
+      "papers": [
+        "ccs26-putra-emicro"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ccs26-putra-emicro",
+          "title": "eMicro: Real-Time Multi-Hop Access Control for Microservices with eBPF",
+          "year": 2026,
+          "venue": "ACM CCS 2026",
+          "url": "https://doi.org/10.1145/3830454.3832688"
         }
       ]
     },
@@ -38728,6 +40448,37 @@
           "year": 2026,
           "venue": "IEEE S&P 2026",
           "url": "https://sp2026.ieee-security.org/accepted-papers.html"
+        }
+      ]
+    },
+    {
+      "id": "scholar:yulewen",
+      "name": "Yule Wen",
+      "publication_name": "Yule Wen",
+      "homepage": "",
+      "profile_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wen26k/wen26k.pdf",
+      "institutions": [
+        "清华大学"
+      ],
+      "papers": [
+        "icml26-wen-contextprivacy"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 0,
+          "software": 0,
+          "ai": 1,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "icml26-wen-contextprivacy",
+          "title": "Contextualized Privacy Defense for LLM Agents",
+          "year": 2026,
+          "venue": "ICML 2026",
+          "url": "https://proceedings.mlr.press/v306/wen26k.html"
         }
       ]
     },
@@ -40126,6 +41877,37 @@
           "year": 2026,
           "venue": "ACM CCS 2026",
           "url": "https://doi.org/10.1145/3830454.3832577"
+        }
+      ]
+    },
+    {
+      "id": "scholar:zhiyuanwang",
+      "name": "Zhiyuan Wang",
+      "publication_name": "Zhiyuan Wang",
+      "homepage": "",
+      "profile_source": "https://www.ndss-symposium.org/wp-content/uploads/2026-s807-paper.pdf",
+      "institutions": [
+        "University of Virginia"
+      ],
+      "papers": [
+        "ndss26-cai-xr"
+      ],
+      "annual_scores": {
+        "2026": {
+          "security": 1,
+          "software": 0,
+          "ai": 0,
+          "total": 1
+        }
+      },
+      "verified_score": 1,
+      "recent_papers": [
+        {
+          "id": "ndss26-cai-xr",
+          "title": "From Perception to Protection: A Developer-Centered Study of Security and Privacy Threats in Extended Reality (XR)",
+          "year": 2026,
+          "venue": "NDSS 2026",
+          "url": "https://www.ndss-symposium.org/ndss-paper/from-perception-to-protection-a-developer-centered-study-of-security-and-privacy-threats-in-extended-reality-xr/"
         }
       ]
     },
@@ -43085,6 +44867,40 @@
       "weight": 2
     },
     {
+      "source": "microsoft-corporation",
+      "target": "tsinghua-university",
+      "papers": [
+        {
+          "id": "icml26-wen-contextprivacy",
+          "year": 2026,
+          "venue_group": "ai"
+        },
+        {
+          "id": "usenix-sec26-ling-swhisper",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 2
+    },
+    {
+      "source": "mpi-security-privacy",
+      "target": "the-george-washington-university",
+      "papers": [
+        {
+          "id": "sp26-tran-inclusive",
+          "year": 2026,
+          "venue_group": "security"
+        },
+        {
+          "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 2
+    },
+    {
       "source": "nankai-university",
       "target": "nanyang-technological-university",
       "papers": [
@@ -44646,6 +46462,42 @@
     },
     {
       "source": "columbia-university",
+      "target": "meta-platforms-inc",
+      "papers": [
+        {
+          "id": "sosp26-tholoniat-bigbird",
+          "year": 2026,
+          "venue_group": "software"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "columbia-university",
+      "target": "mozilla",
+      "papers": [
+        {
+          "id": "sosp26-tholoniat-bigbird",
+          "year": 2026,
+          "venue_group": "software"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "columbia-university",
+      "target": "university-british-columbia",
+      "papers": [
+        {
+          "id": "sosp26-tholoniat-bigbird",
+          "year": 2026,
+          "venue_group": "software"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "columbia-university",
       "target": "university-of-southern-california",
       "papers": [
         {
@@ -45677,6 +47529,18 @@
       "weight": 1
     },
     {
+      "source": "george-mason-university",
+      "target": "visa-inc",
+      "papers": [
+        {
+          "id": "usenix-sec26-chen-culpa",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
       "source": "georgetown-university",
       "target": "georgia-tech",
       "papers": [
@@ -45894,6 +47758,18 @@
     },
     {
       "source": "georgia-tech",
+      "target": "microsoft-corporation",
+      "papers": [
+        {
+          "id": "icml26-wen-contextprivacy",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgia-tech",
       "target": "mpi-security-privacy",
       "papers": [
         {
@@ -45942,6 +47818,18 @@
     },
     {
       "source": "georgia-tech",
+      "target": "stanford-university",
+      "papers": [
+        {
+          "id": "icml26-wen-contextprivacy",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgia-tech",
       "target": "the-college-of-michoacan",
       "papers": [
         {
@@ -45960,6 +47848,18 @@
           "id": "sp26-munyendo-advice",
           "year": 2026,
           "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "georgia-tech",
+      "target": "tsinghua-university",
+      "papers": [
+        {
+          "id": "icml26-wen-contextprivacy",
+          "year": 2026,
+          "venue_group": "ai"
         }
       ],
       "weight": 1
@@ -46793,6 +48693,42 @@
       "weight": 1
     },
     {
+      "source": "ibm-research",
+      "target": "king-abdulaziz-university",
+      "papers": [
+        {
+          "id": "ccs26-putra-emicro",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "ibm-research",
+      "target": "ut-arlington",
+      "papers": [
+        {
+          "id": "ccs26-putra-emicro",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "ibm-research",
+      "target": "virginia-tech",
+      "papers": [
+        {
+          "id": "ccs26-putra-emicro",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
       "source": "ibm-research-europe",
       "target": "politecnico-di-milano",
       "papers": [
@@ -47022,6 +48958,18 @@
     },
     {
       "source": "independent-researcher",
+      "target": "northeastern-university",
+      "papers": [
+        {
+          "id": "ndss26-cai-xr",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "independent-researcher",
       "target": "rambus-cryptography-research-division",
       "papers": [
         {
@@ -47050,6 +48998,18 @@
       "papers": [
         {
           "id": "usenix-sec26-li-nfc-forgery",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "independent-researcher",
+      "target": "ucla",
+      "papers": [
+        {
+          "id": "ndss26-cai-xr",
           "year": 2026,
           "venue_group": "security"
         }
@@ -47098,6 +49058,18 @@
       "papers": [
         {
           "id": "ieee-sp26-zhang-ragorigin",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "independent-researcher",
+      "target": "university-of-virginia",
+      "papers": [
+        {
+          "id": "ndss26-cai-xr",
           "year": 2026,
           "venue_group": "security"
         }
@@ -47705,6 +49677,30 @@
       "weight": 1
     },
     {
+      "source": "king-abdulaziz-university",
+      "target": "ut-arlington",
+      "papers": [
+        {
+          "id": "ccs26-putra-emicro",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "king-abdulaziz-university",
+      "target": "virginia-tech",
+      "papers": [
+        {
+          "id": "ccs26-putra-emicro",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
       "source": "kings-college-london",
       "target": "university-st-andrews",
       "papers": [
@@ -47873,13 +49869,37 @@
       "weight": 1
     },
     {
-      "source": "microsoft-corporation",
-      "target": "tsinghua-university",
+      "source": "meta-platforms-inc",
+      "target": "mozilla",
       "papers": [
         {
-          "id": "usenix-sec26-ling-swhisper",
+          "id": "sosp26-tholoniat-bigbird",
           "year": 2026,
-          "venue_group": "security"
+          "venue_group": "software"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "meta-platforms-inc",
+      "target": "university-british-columbia",
+      "papers": [
+        {
+          "id": "sosp26-tholoniat-bigbird",
+          "year": 2026,
+          "venue_group": "software"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "microsoft-corporation",
+      "target": "stanford-university",
+      "papers": [
+        {
+          "id": "icml26-wen-contextprivacy",
+          "year": 2026,
+          "venue_group": "ai"
         }
       ],
       "weight": 1
@@ -48006,6 +50026,18 @@
     },
     {
       "source": "mozilla",
+      "target": "university-british-columbia",
+      "papers": [
+        {
+          "id": "sosp26-tholoniat-bigbird",
+          "year": 2026,
+          "venue_group": "software"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "mozilla",
       "target": "university-of-texas-at-austin",
       "papers": [
         {
@@ -48054,10 +50086,10 @@
     },
     {
       "source": "mpi-security-privacy",
-      "target": "the-george-washington-university",
+      "target": "uestc",
       "papers": [
         {
-          "id": "sp26-munyendo-advice",
+          "id": "ndss26-wang-anota",
           "year": 2026,
           "venue_group": "security"
         }
@@ -48066,10 +50098,10 @@
     },
     {
       "source": "mpi-security-privacy",
-      "target": "uestc",
+      "target": "university-california-irvine",
       "papers": [
         {
-          "id": "ndss26-wang-anota",
+          "id": "sp26-tran-inclusive",
           "year": 2026,
           "venue_group": "security"
         }
@@ -48678,10 +50710,34 @@
     },
     {
       "source": "northeastern-university",
+      "target": "ucla",
+      "papers": [
+        {
+          "id": "ndss26-cai-xr",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "northeastern-university",
       "target": "umass-amherst",
       "papers": [
         {
           "id": "ieee-sp26-suri-trojanclimb",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "northeastern-university",
+      "target": "university-of-virginia",
+      "papers": [
+        {
+          "id": "ndss26-cai-xr",
           "year": 2026,
           "venue_group": "security"
         }
@@ -49470,6 +51526,18 @@
     },
     {
       "source": "stanford-university",
+      "target": "tsinghua-university",
+      "papers": [
+        {
+          "id": "icml26-wen-contextprivacy",
+          "year": 2026,
+          "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "stanford-university",
       "target": "uc-berkeley",
       "papers": [
         {
@@ -49594,6 +51662,18 @@
       "papers": [
         {
           "id": "sp26-munyendo-advice",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "the-george-washington-university",
+      "target": "university-california-irvine",
+      "papers": [
+        {
+          "id": "sp26-tran-inclusive",
           "year": 2026,
           "venue_group": "security"
         }
@@ -49872,6 +51952,18 @@
           "id": "icml26-yu-bkdattr",
           "year": 2026,
           "venue_group": "ai"
+        }
+      ],
+      "weight": 1
+    },
+    {
+      "source": "ucla",
+      "target": "university-of-virginia",
+      "papers": [
+        {
+          "id": "ndss26-cai-xr",
+          "year": 2026,
+          "venue_group": "security"
         }
       ],
       "weight": 1
@@ -50333,6 +52425,18 @@
       "weight": 1
     },
     {
+      "source": "ut-arlington",
+      "target": "virginia-tech",
+      "papers": [
+        {
+          "id": "ccs26-putra-emicro",
+          "year": 2026,
+          "venue_group": "security"
+        }
+      ],
+      "weight": 1
+    },
+    {
       "source": "virginia-tech",
       "target": "washington-university-st-louis",
       "papers": [
@@ -50358,6 +52462,226 @@
     }
   ],
   "publications": [
+    {
+      "id": "ccs26-putra-emicro",
+      "title": "eMicro: Real-Time Multi-Hop Access Control for Microservices with eBPF",
+      "year": 2026,
+      "venue": "ACM CCS 2026",
+      "venue_group": "security",
+      "status": "accepted",
+      "first_seen": "2026-12-28",
+      "url": "https://doi.org/10.1145/3830454.3832688",
+      "institutions": [
+        "virginia-tech",
+        "king-abdulaziz-university",
+        "ibm-research",
+        "ut-arlington"
+      ],
+      "authors": [
+        "scholar:rizkyramadhanaputra",
+        "scholar:osamabajaber",
+        "scholar:saimonamanueltsegai",
+        "scholar:teryltaylor",
+        "scholar:fredericoaraujo",
+        "scholar:yuedeji",
+        "scholar:penggao"
+      ]
+    },
+    {
+      "id": "sp26-tran-inclusive",
+      "title": "Toward Inclusive Security and Privacy for Deaf and Hard-of-Hearing People: A Community-Based Interview Study",
+      "year": 2026,
+      "venue": "IEEE S&P 2026",
+      "venue_group": "security",
+      "status": "accepted",
+      "first_seen": "2026-12-28",
+      "url": "https://doi.org/10.1109/SP63933.2026.00027",
+      "institutions": [
+        "mpi-security-privacy",
+        "university-california-irvine",
+        "the-george-washington-university"
+      ],
+      "authors": [
+        "scholar:mindytran",
+        "scholar:xinrutang",
+        "scholar:adryanahutchinson",
+        "scholar:adamjaviv",
+        "yixin-zou"
+      ]
+    },
+    {
+      "id": "osdi26-rosenblum-timelock",
+      "title": "Timelock Drive: Isolated Time-Based Defense for Storage Systems",
+      "year": 2026,
+      "venue": "USENIX OSDI 2026",
+      "venue_group": "software",
+      "status": "accepted",
+      "first_seen": "2026-12-28",
+      "url": "https://www.usenix.org/conference/osdi26/presentation/rosenblum",
+      "institutions": [
+        "university-of-michigan"
+      ],
+      "authors": [
+        "scholar:jonahrosenblum",
+        "scholar:juechudong",
+        "scholar:petermchen",
+        "scholar:satishnarayanasamy"
+      ]
+    },
+    {
+      "id": "icml26-overman-oversight",
+      "title": "The Oversight Game: Learning to Cooperatively Balance an AI Agent’s Safety and Autonomy",
+      "year": 2026,
+      "venue": "ICML 2026",
+      "venue_group": "ai",
+      "status": "accepted",
+      "first_seen": "2026-12-28",
+      "url": "https://proceedings.mlr.press/v306/overman26b.html",
+      "institutions": [
+        "stanford-university"
+      ],
+      "authors": [
+        "scholar:williamoverman",
+        "scholar:mohsenbayati"
+      ]
+    },
+    {
+      "id": "iclr26-levy-stweb",
+      "title": "ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents",
+      "year": 2026,
+      "venue": "ICLR 2026",
+      "venue_group": "ai",
+      "status": "accepted",
+      "first_seen": "2026-12-28",
+      "url": "https://iclr.cc/virtual/2026/poster/10009904",
+      "institutions": [
+        "ibm-research"
+      ],
+      "authors": [
+        "scholar:idolevy",
+        "scholar:benwiesel",
+        "scholar:samimarreed",
+        "scholar:alonoved",
+        "scholar:aviyaeli",
+        "scholar:nirmashkif",
+        "scholar:segevshlomov"
+      ]
+    },
+    {
+      "id": "ndss26-cai-xr",
+      "title": "From Perception to Protection: A Developer-Centered Study of Security and Privacy Threats in Extended Reality (XR)",
+      "year": 2026,
+      "venue": "NDSS 2026",
+      "venue_group": "security",
+      "status": "accepted",
+      "first_seen": "2026-12-28",
+      "url": "https://www.ndss-symposium.org/ndss-paper/from-perception-to-protection-a-developer-centered-study-of-security-and-privacy-threats-in-extended-reality-xr/",
+      "institutions": [
+        "ucla",
+        "university-of-virginia",
+        "independent-researcher",
+        "northeastern-university"
+      ],
+      "authors": [
+        "kunlin-cai-ucla",
+        "scholar:jinghuaizhang",
+        "ying-li-ucla",
+        "scholar:zhiyuanwang",
+        "scholar:xunchen",
+        "scholar:tianshili",
+        "yuan-tian-ucla"
+      ]
+    },
+    {
+      "id": "icml26-wen-contextprivacy",
+      "title": "Contextualized Privacy Defense for LLM Agents",
+      "year": 2026,
+      "venue": "ICML 2026",
+      "venue_group": "ai",
+      "status": "accepted",
+      "first_seen": "2026-12-28",
+      "url": "https://proceedings.mlr.press/v306/wen26k.html",
+      "institutions": [
+        "tsinghua-university",
+        "georgia-tech",
+        "stanford-university",
+        "microsoft-corporation"
+      ],
+      "authors": [
+        "scholar:yulewen",
+        "scholar:yanzhezhang",
+        "scholar:jianxunlian",
+        "scholar:xiaoyuanyi",
+        "scholar:xingxie",
+        "scholar:diyiyang"
+      ]
+    },
+    {
+      "id": "usenix-sec26-chen-culpa",
+      "title": "CULPA: Universal Detection of Memory-Safety Bugs in Unsafe Rust Through the Lens of Safety Requirements",
+      "year": 2026,
+      "venue": "USENIX Security 2026",
+      "venue_group": "security",
+      "status": "accepted",
+      "first_seen": "2026-12-28",
+      "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/chen-hung-mao",
+      "institutions": [
+        "george-mason-university",
+        "visa-inc"
+      ],
+      "authors": [
+        "scholar:hungmaochen",
+        "scholar:bolu",
+        "scholar:xuhe",
+        "scholar:xiaokuanzhang",
+        "scholar:kunsun"
+      ]
+    },
+    {
+      "id": "sosp26-tholoniat-bigbird",
+      "title": "Big Bird: Resilient Privacy Budgeting Across Untrusted Web Domains",
+      "year": 2026,
+      "venue": "ACM SOSP 2026",
+      "venue_group": "software",
+      "status": "accepted",
+      "first_seen": "2026-12-28",
+      "url": "https://doi.org/10.1145/3830418.3843897",
+      "institutions": [
+        "columbia-university",
+        "meta-platforms-inc",
+        "university-british-columbia",
+        "mozilla"
+      ],
+      "authors": [
+        "scholar:pierretholoniat",
+        "scholar:alisoncaulfield",
+        "scholar:giorgiocavicchioli",
+        "scholar:markchen",
+        "scholar:benjamincase",
+        "scholar:asafcidon",
+        "scholar:roxanageambasu",
+        "scholar:mathiaslecuyer",
+        "scholar:martinthomson"
+      ]
+    },
+    {
+      "id": "icse26-wang-agentspec",
+      "title": "AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents",
+      "year": 2026,
+      "venue": "ICSE 2026",
+      "venue_group": "software",
+      "status": "accepted",
+      "first_seen": "2026-12-28",
+      "url": "https://doi.org/10.1145/3744916.3764546",
+      "institutions": [
+        "singapore-management-university"
+      ],
+      "authors": [
+        "scholar:haoyu-wang-smu",
+        "scholar:christophermposkitt",
+        "scholar:junsun"
+      ]
+    },
     {
       "id": "sp26-munyendo-advice",
       "title": "“I Wonder if These Warnings are Accurate”: Security and Privacy Advice in Nine Majority World Countries",

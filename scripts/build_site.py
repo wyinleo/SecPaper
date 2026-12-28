@@ -28,6 +28,8 @@ README_PATH = ROOT / "README.md"
 README_DISTRIBUTION_START = "<!-- secpaper-distribution:start -->"
 README_DISTRIBUTION_END = "<!-- secpaper-distribution:end -->"
 
+# Easycatch is authored from the paper during close reading. This field hash only
+# detects when the structured reading notes changed and need a paper-level review.
 EASYCATCH_SOURCE_FIELDS = ("question", "method", "method_example", "evidence", "limitations")
 
 
@@ -40,16 +42,38 @@ def validated_easycatch(paper_id: str, details: dict[str, Any], entries: dict) -
     entry = entries.get(paper_id)
     if not isinstance(entry, dict):
         raise ValueError(f"{paper_id}: missing Easycatch; follow skills/secpaper-easycatch/SKILL.md")
+    version = entry.get("skill_version")
+    if type(version) is not int or not 1 <= version <= 5:
+        raise ValueError(f"{paper_id}: unsupported Easycatch skill_version {version!r}")
     paragraphs = entry.get("paragraphs")
-    if (not isinstance(paragraphs, list) or len(paragraphs) != 2
+    expected = 3 if version == 5 else 2
+    if (not isinstance(paragraphs, list) or len(paragraphs) != expected
             or any(not isinstance(p, str) or not p.strip() for p in paragraphs)):
-        raise ValueError(f"{paper_id}: Easycatch requires two nonempty paragraphs")
+        count = "three" if version == 5 else "two"
+        raise ValueError(f"{paper_id}: Easycatch requires {count} nonempty paragraphs")
+    if version == 5:
+        turns = entry.get("dialogue")
+        speakers = {"主持人", "小林", "研究员"}
+        if not isinstance(turns, list) or not turns:
+            raise ValueError(f"{paper_id}: Easycatch v5 requires dialogue")
+        seen = set()
+        for i, turn in enumerate(turns, start=1):
+            if (not isinstance(turn, dict) or not isinstance(turn.get("speaker"), str)
+                    or turn["speaker"] not in speakers | {"图表"}
+                    or not isinstance(turn.get("text"), str) or not turn["text"].strip()):
+                raise ValueError(f"{paper_id}: invalid Easycatch dialogue turn {i}")
+            seen.add(turn["speaker"])
+        if not speakers <= seen:
+            raise ValueError(f"{paper_id}: incomplete Easycatch dialogue, missing {sorted(speakers - seen)}")
+    elif "dialogue" in entry:
+        raise ValueError(f"{paper_id}: Easycatch dialogue requires skill_version 5")
     if entry.get("source_sha256") != easycatch_source_hash(details):
-        raise ValueError(f"{paper_id}: stale Easycatch; review changed source before updating its hash")
+        raise ValueError(
+            f"{paper_id}: stale Easycatch; return to the paper and review changed reading fields "
+            "before updating its text and hash"
+        )
     if not isinstance(entry.get("revision"), int) or entry["revision"] < 1:
         raise ValueError(f"{paper_id}: Easycatch requires a positive revision")
-    if not isinstance(entry.get("skill_version"), int) or entry["skill_version"] < 1:
-        raise ValueError(f"{paper_id}: Easycatch requires a positive skill_version")
     return paragraphs
 
 FIELD_ALIASES = {
@@ -62,6 +86,8 @@ FIELD_ALIASES = {
     "公开或更新时间": "public_date",
     "标识符": "original_links",
     "原文链接": "original_links",
+    "列表导读": "intro",
+    "证据出处": "evidence_links",
     "核心问题": "question",
     "方法与贡献": "method",
     "方法示例": "method_example",
@@ -226,6 +252,7 @@ def load_index() -> list[dict[str, Any]]:
 def parse_weekly_cache() -> dict[str, dict[str, Any]]:
     cached: dict[str, dict[str, Any]] = {}
     heading = re.compile(r"^###\s+\d+\.\s+(.+?)\s*$", re.MULTILINE)
+    section_boundary = re.compile(r"^ {0,3}#{1,3}(?:[ \t]|$)")
     field_line = re.compile(r"^-\s+\*\*(.+?)\*\*：\s*(.*)$")
     list_item = re.compile(r"^\s{2,}-\s+(.+?)\s*$")
 
@@ -242,6 +269,9 @@ def parse_weekly_cache() -> dict[str, dict[str, Any]]:
             }
             current_key = ""
             for raw_line in block.splitlines():
+                # The last paper can be followed by unnumbered weekly sections.
+                if section_boundary.match(raw_line):
+                    break
                 found = field_line.match(raw_line)
                 if found:
                     label, value = found.groups()
@@ -249,7 +279,7 @@ def parse_weekly_cache() -> dict[str, dict[str, Any]]:
                     if current_key:
                         fields[current_key] = (
                             extract_links(value)
-                            if current_key == "original_links"
+                            if current_key in ("original_links", "evidence_links")
                             else text_only(value)
                         )
                 elif current_key and (item := list_item.match(raw_line)):
@@ -750,9 +780,103 @@ def validate_ccf_selections(papers, catalog=None):
     return eligible_ids
 
 
+def years_before(end, years):
+    try:
+        return end.replace(year=end.year - years)
+    except ValueError:  # February 29 in a non-leap target year.
+        return end.replace(year=end.year - years, day=28)
+
+
+def validate_weekly_selection(week, window, papers, policy, catalog):
+    """Check the actual venues and dates against each group's search record."""
+    if week < policy["effective_week"]:
+        return
+    groups = policy["groups"]
+    by_venue = {venue: name for name, spec in groups.items() for venue in spec["venues"]}
+    search = window.get("group_search")
+    if not isinstance(search, dict) or set(search) != set(groups):
+        raise ValueError(f"{week}: missing or invalid group_search")
+    start, end = (dt.date.fromisoformat(window[key]) for key in ("start", "end"))
+    year1, year2 = years_before(end, 1), years_before(end, 2)
+    actual = {name: [0, 0, 0] for name in groups}
+    seen = set()
+    for paper in papers:
+        if paper["id"] in seen:
+            raise ValueError(f"{week}: duplicate selection {paper['id']}")
+        seen.add(paper["id"])
+        matches = matching_ccf_venues(paper, catalog)
+        if (paper.get("ccf_publication_type") != "full-paper" or len(matches) != 1
+                or matches[0]["kind"] != "conference" or matches[0]["id"] not in by_venue):
+            raise ValueError(f"{week}: {paper['id']} needs one of the 21 weekly conferences")
+        group = by_venue[matches[0]["id"]]
+        selection = paper.get("weekly_selection", {})
+        tier = 0
+        if selection.get("kind") == "supplement":
+            published = selection["published_at"]
+            date = dt.date.fromisoformat(published if len(published) == 10 else published + "-01")
+            if len(published) == 7 and any(
+                boundary.day > 1 and boundary.isoformat()[:7] == published
+                for boundary in (year2, year1, start)
+            ):
+                raise ValueError(f"{week}: {paper['id']} needs an exact date at a search boundary")
+            if not year2 <= date < start:
+                raise ValueError(f"{week}: {paper['id']} outside supplement range")
+            tier = 1 if date >= year1 else 2
+        actual[group][tier] += 1
+
+    for group, spec in groups.items():
+        record = search[group]
+        counts = record.get("eligible") if isinstance(record, dict) else None
+        if (not isinstance(counts, list) or not 1 <= len(counts) <= 3
+                or any(type(n) is not int or n < 0 for n in counts)):
+            raise ValueError(f"{week}: invalid eligible counts for {group}")
+        remaining = spec["quota"]
+        expected = [0, 0, 0]
+        for tier, count in enumerate(counts):
+            if not remaining:
+                raise ValueError(f"{week}: {group} expanded after filling quota")
+            expected[tier] = min(remaining, count)
+            remaining -= expected[tier]
+        if actual[group] != expected:
+            raise ValueError(f"{week}: {group} selected {actual[group]}, expected {expected}")
+        reason = record.get("shortfall", "")
+        if remaining and (len(counts) != 3 or not isinstance(reason, str) or not reason.strip()):
+            raise ValueError(f"{week}: {group} must exhaust both years and explain shortfall")
+        if not remaining and reason:
+            raise ValueError(f"{week}: {group} has no shortfall")
+
+
+READING_FIELDS = ("question", "method", "method_example", "evidence", "limitations",
+                  "practice", "recommendation")
+
+
+def validate_reader_card(paper_id, details, entry):
+    if entry.get("skill_version") != 5:
+        raise ValueError(f"{paper_id}: new weekly paper requires EasyCatch v5")
+    for key in ("intro", *READING_FIELDS):
+        value = details.get(key)
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError(f"{paper_id}: missing card field {key}")
+    if details["intro"] in [details[k] for k in READING_FIELDS] + entry["paragraphs"]:
+        raise ValueError(f"{paper_id}: write a distinct list introduction")
+    if not entry["paragraphs"][1].rstrip().endswith(("？", "?")):
+        raise ValueError(f"{paper_id}: EasyCatch needs a standalone central question")
+    sources = {link["url"].split("#")[0] for link in details.get("original_links", [])}
+    evidence = details.get("evidence_links", [])
+    if not evidence or any(
+        not link.get("label", "").strip()
+        or not re.search(r"#page=[1-9]\d*$", link.get("url", ""))
+        or link["url"].split("#")[0] not in sources
+        for link in evidence
+    ):
+        raise ValueError(f"{paper_id}: link supporting evidence to the verified PDF")
+
+
 def build_payload() -> dict[str, Any]:
     papers = load_index()
-    eligible_ids = validate_ccf_selections(papers)
+    catalog = load_json(ROOT / "papers" / "ccf_a_sources.json")
+    policy = load_json(ROOT / "papers" / "weekly_conferences.json")
+    eligible_ids = validate_ccf_selections(papers, catalog)
     cache = parse_weekly_cache()
     taxonomy = load_json(TAXONOMY_PATH)
     registry = load_json(ENTITY_REGISTRY_PATH)
@@ -799,6 +923,12 @@ def build_payload() -> dict[str, Any]:
         paper["theme_label"] = theme_label
         paper["cached"] = bool(details)
         details["easycatch"] = validated_easycatch(paper["id"], details, easycatch_entries)
+        entry = easycatch_entries[paper["id"]]
+        if (paper["collection"] == "weekly" and paper["id"] in eligible_ids
+                and week >= policy["effective_week"]):
+            validate_reader_card(paper["id"], details, entry)
+        if entry["skill_version"] == 5:
+            details["easycatch_dialogue"] = entry["dialogue"]
         paper["details"] = details
         paper["primary_url"] = (paper.get("urls") or [""])[0]
         paper["card_date"] = card_publication_date(
@@ -819,7 +949,11 @@ def build_payload() -> dict[str, Any]:
     windows_path = ROOT / "papers" / "weekly_windows.json"
     windows = load_json(windows_path) if windows_path.exists() else {}
     for paper in papers:
-        if paper["collection"] != "foundation" and re.fullmatch(r"\d{4}-W\d{2}", paper["week"]) and paper["week"] >= "2026-W45" and paper["week"] not in windows:
+        if paper["collection"] == "foundation":
+            continue
+        if not re.fullmatch(r"\d{4}-W\d{2}", paper["week"]):
+            raise ValueError(f"{paper['id']}: invalid weekly issue {paper['week']}")
+        if paper["week"] >= "2026-W45" and paper["week"] not in windows:
             raise ValueError(f"{paper['id']}: declare {paper['week']} in papers/weekly_windows.json")
     for week, window in windows.items():
         week_counts.setdefault(week, 0)
@@ -832,10 +966,7 @@ def build_payload() -> dict[str, Any]:
                 # formal papers can fill an issue without inventing a new event.
                 published = selection.get("published_at", "")
                 end = dt.date.fromisoformat(window["end"])
-                try:
-                    earliest = end.replace(year=end.year - 2)
-                except ValueError:  # Leap-day window end.
-                    earliest = end.replace(year=end.year - 2, day=28)
+                earliest = years_before(end, 2)
                 try:
                     date = dt.date.fromisoformat(published if len(published) == 10 else published + "-01")
                 except (ValueError, TypeError):
@@ -859,6 +990,9 @@ def build_payload() -> dict[str, Any]:
                     raise ValueError(f"{paper['id']}: substantive update needs a version and concrete change")
                 if event["kind"] in {"accepted", "published"} and "accepted" not in paper.get("status", ""):
                     raise ValueError(f"{paper['id']}: formal event requires verified accepted status")
+        selected = [p for p in papers if p["week"] == week
+                    and p["collection"] != "foundation" and p["id"] in eligible_ids]
+        validate_weekly_selection(week, window, selected, policy, catalog)
     # Validate retained historical evidence above, then export only eligible papers.
     papers = [paper for paper in papers if paper["id"] in eligible_ids]
     weeks = [
@@ -937,7 +1071,7 @@ def write_site_data(payload: dict[str, Any], output: Path) -> dict[str, int]:
         search_weeks.setdefault(paper["week"], {})[paper["id"]] = json.dumps(paper, ensure_ascii=False, separators=(",", ":"))
         catalog["papers"].append({
             **paper,
-            "details": {key: details[key] for key in ("question", "recommendation", "keywords", "venue_status") if key in details},
+            "details": {key: details[key] for key in ("intro", "question", "recommendation", "keywords", "venue_status") if key in details},
             "details_url": asset(details, "paper"),
         })
     for week, text in search_weeks.items():

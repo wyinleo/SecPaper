@@ -381,7 +381,47 @@
     "oblivious-ram": {"label": "不经意存储访问", "facet": "method"},
     "reflection-analysis": {"label": "反射分析", "facet": "method"},
     "program-repair": {"label": "程序修复", "facet": "method"},
-    "differential-privacy": {"label": "差分隐私", "facet": "method"}
+    "differential-privacy": {"label": "差分隐私", "facet": "method"},
+    "microservices": {
+      "label": "微服务",
+      "facet": "object"
+    },
+    "access-control": {
+      "label": "访问控制",
+      "facet": "method"
+    },
+    "ebpf": {
+      "label": "eBPF",
+      "facet": "method"
+    },
+    "accessible-security": {
+      "label": "无障碍安全",
+      "facet": "problem"
+    },
+    "extended-reality": {
+      "label": "扩展现实",
+      "facet": "object"
+    },
+    "privacy-budget": {
+      "label": "隐私预算",
+      "facet": "method"
+    },
+    "policy-compliance": {
+      "label": "策略遵循",
+      "facet": "problem"
+    },
+    "contextual-privacy": {
+      "label": "情境隐私",
+      "facet": "problem"
+    },
+    "reinforcement-learning": {
+      "label": "强化学习",
+      "facet": "method"
+    },
+    "human-oversight": {
+      "label": "人工监督",
+      "facet": "method"
+    }
   },
   "primary_domain_overrides": {
     "tops26-schiele-attack-tree-distance": "software-application-security",
@@ -641,6 +681,16 @@
     "ccs26-hublet-lex": "identity-privacy",
     "osdi26-zhang-policies": "systems-hardware-security",
     "acl26-li-contextlens": "ai-security",
-    "cvpr26-jianglin-tridf": "ai-security"
+    "cvpr26-jianglin-tridf": "ai-security",
+    "ccs26-putra-emicro": "software-application-security",
+    "ndss26-cai-xr": "mobile-iot-security",
+    "sp26-tran-inclusive": "identity-privacy",
+    "usenix-sec26-chen-culpa": "software-application-security",
+    "icse26-wang-agentspec": "ai-security",
+    "sosp26-tholoniat-bigbird": "identity-privacy",
+    "osdi26-rosenblum-timelock": "systems-hardware-security",
+    "iclr26-levy-stweb": "ai-security",
+    "icml26-wen-contextprivacy": "ai-security",
+    "icml26-overman-oversight": "ai-security"
   }
 }

@@ -38,7 +38,7 @@ class WeeklyFreshnessTest(unittest.TestCase):
         foundations = [p for p in payload['papers'] if p.get('collection') == 'foundation']
         self.assertGreaterEqual(len(foundations), 10)
         self.assertNotIn('security-foundations', {w['id'] for w in payload['weeks']})
-        self.assertTrue(all(p['cached'] and len(p['details']['easycatch']) == 2 for p in foundations))
+        self.assertTrue(all(p['cached'] and len(p['details']['easycatch']) in (2, 3) for p in foundations))
 
     def test_missing_window_event_fails_build(self):
         papers = copy.deepcopy(build.load_index())

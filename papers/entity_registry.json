@@ -702,6 +702,32 @@
       "language": "en",
       "source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang-Lin_TriDF_Evaluating_Perception_Detection_and_Hallucination_for_Interpretable_DeepFake_Detection_CVPR_2026_paper.pdf",
       "country_code": "VNM"
+    },
+    "IBM Research": {
+      "id": "ibm-research",
+      "display_name": "IBM Research",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2608.05300v1"
+    },
+    "University of Virginia": {
+      "id": "university-of-virginia",
+      "display_name": "University of Virginia",
+      "language": "en",
+      "source": "https://www.ndss-symposium.org/wp-content/uploads/2026-s807-paper.pdf",
+      "country_code": "USA",
+      "country_source": "https://www.virginia.edu/contact-us/"
+    },
+    "Visa Inc.": {
+      "id": "visa-inc",
+      "display_name": "Visa Inc.",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/usenixsecurity26-chen-hung-mao.pdf"
+    },
+    "Meta Platforms, Inc.": {
+      "id": "meta-platforms-inc",
+      "display_name": "Meta Platforms, Inc.",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2506.05290v4"
     }
   },
   "scholars": {
@@ -3422,6 +3448,363 @@
       "language": "zh",
       "source": "https://www.csie.ntu.edu.tw/~wenhuang/",
       "homepage": "https://www.csie.ntu.edu.tw/~wenhuang/"
+    },
+    "Haoyu Wang [SMU]": {
+      "id": "scholar:haoyu-wang-smu",
+      "publication_name": "Haoyu Wang",
+      "display_name": "Haoyu Wang",
+      "language": "en",
+      "source": "https://cposkitt.github.io/files/publications/agentspec_llm_enforcement_icse26.pdf"
+    },
+    "Rizky Ramadhana Putra": {
+      "id": "scholar:rizkyramadhanaputra",
+      "display_name": "Rizky Ramadhana Putra",
+      "publication_name": "Rizky Ramadhana Putra",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2608.05300v1"
+    },
+    "Osama Bajaber": {
+      "id": "scholar:osamabajaber",
+      "display_name": "Osama Bajaber",
+      "publication_name": "Osama Bajaber",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2608.05300v1"
+    },
+    "Saimon Amanuel Tsegai": {
+      "id": "scholar:saimonamanueltsegai",
+      "display_name": "Saimon Amanuel Tsegai",
+      "publication_name": "Saimon Amanuel Tsegai",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2608.05300v1"
+    },
+    "Teryl Taylor": {
+      "id": "scholar:teryltaylor",
+      "display_name": "Teryl Taylor",
+      "publication_name": "Teryl Taylor",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2608.05300v1"
+    },
+    "Frederico Araujo": {
+      "id": "scholar:fredericoaraujo",
+      "display_name": "Frederico Araujo",
+      "publication_name": "Frederico Araujo",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2608.05300v1"
+    },
+    "Yuede Ji": {
+      "id": "scholar:yuedeji",
+      "display_name": "Yuede Ji",
+      "publication_name": "Yuede Ji",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2608.05300v1"
+    },
+    "Peng Gao": {
+      "id": "scholar:penggao",
+      "display_name": "Peng Gao",
+      "publication_name": "Peng Gao",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2608.05300v1"
+    },
+    "Jinghuai Zhang": {
+      "id": "scholar:jinghuaizhang",
+      "display_name": "Jinghuai Zhang",
+      "publication_name": "Jinghuai Zhang",
+      "language": "en",
+      "source": "https://www.ndss-symposium.org/wp-content/uploads/2026-s807-paper.pdf"
+    },
+    "Zhiyuan Wang": {
+      "id": "scholar:zhiyuanwang",
+      "display_name": "Zhiyuan Wang",
+      "publication_name": "Zhiyuan Wang",
+      "language": "en",
+      "source": "https://www.ndss-symposium.org/wp-content/uploads/2026-s807-paper.pdf"
+    },
+    "Xun Chen": {
+      "id": "scholar:xunchen",
+      "display_name": "Xun Chen",
+      "publication_name": "Xun Chen",
+      "language": "en",
+      "source": "https://www.ndss-symposium.org/wp-content/uploads/2026-s807-paper.pdf"
+    },
+    "Tianshi Li": {
+      "id": "scholar:tianshili",
+      "display_name": "Tianshi Li",
+      "publication_name": "Tianshi Li",
+      "language": "en",
+      "source": "https://www.ndss-symposium.org/wp-content/uploads/2026-s807-paper.pdf"
+    },
+    "Mindy Tran": {
+      "id": "scholar:mindytran",
+      "display_name": "Mindy Tran",
+      "publication_name": "Mindy Tran",
+      "language": "en",
+      "source": "https://xinrutang.github.io/file/SP26-Deaf/SP26-Deaf.pdf"
+    },
+    "Xinru Tang": {
+      "id": "scholar:xinrutang",
+      "display_name": "Xinru Tang",
+      "publication_name": "Xinru Tang",
+      "language": "en",
+      "source": "https://xinrutang.github.io/file/SP26-Deaf/SP26-Deaf.pdf"
+    },
+    "Adryana Hutchinson": {
+      "id": "scholar:adryanahutchinson",
+      "display_name": "Adryana Hutchinson",
+      "publication_name": "Adryana Hutchinson",
+      "language": "en",
+      "source": "https://xinrutang.github.io/file/SP26-Deaf/SP26-Deaf.pdf"
+    },
+    "Adam J. Aviv": {
+      "id": "scholar:adamjaviv",
+      "display_name": "Adam J. Aviv",
+      "publication_name": "Adam J. Aviv",
+      "language": "en",
+      "source": "https://xinrutang.github.io/file/SP26-Deaf/SP26-Deaf.pdf"
+    },
+    "Hung-Mao Chen": {
+      "id": "scholar:hungmaochen",
+      "display_name": "Hung-Mao Chen",
+      "publication_name": "Hung-Mao Chen",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/usenixsecurity26-chen-hung-mao.pdf"
+    },
+    "Bo Lu": {
+      "id": "scholar:bolu",
+      "display_name": "Bo Lu",
+      "publication_name": "Bo Lu",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/usenixsecurity26-chen-hung-mao.pdf"
+    },
+    "Xu He": {
+      "id": "scholar:xuhe",
+      "display_name": "Xu He",
+      "publication_name": "Xu He",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/usenixsecurity26-chen-hung-mao.pdf"
+    },
+    "Xiaokuan Zhang": {
+      "id": "scholar:xiaokuanzhang",
+      "display_name": "Xiaokuan Zhang",
+      "publication_name": "Xiaokuan Zhang",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/usenixsecurity26-chen-hung-mao.pdf"
+    },
+    "Kun Sun": {
+      "id": "scholar:kunsun",
+      "display_name": "Kun Sun",
+      "publication_name": "Kun Sun",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/usenixsecurity26-chen-hung-mao.pdf"
+    },
+    "Christopher M. Poskitt": {
+      "id": "scholar:christophermposkitt",
+      "display_name": "Christopher M. Poskitt",
+      "publication_name": "Christopher M. Poskitt",
+      "language": "en",
+      "source": "https://cposkitt.github.io/files/publications/agentspec_llm_enforcement_icse26.pdf"
+    },
+    "Jun Sun": {
+      "id": "scholar:junsun",
+      "display_name": "Jun Sun",
+      "publication_name": "Jun Sun",
+      "language": "en",
+      "source": "https://cposkitt.github.io/files/publications/agentspec_llm_enforcement_icse26.pdf"
+    },
+    "Pierre Tholoniat": {
+      "id": "scholar:pierretholoniat",
+      "display_name": "Pierre Tholoniat",
+      "publication_name": "Pierre Tholoniat",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2506.05290v4"
+    },
+    "Alison Caulfield": {
+      "id": "scholar:alisoncaulfield",
+      "display_name": "Alison Caulfield",
+      "publication_name": "Alison Caulfield",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2506.05290v4"
+    },
+    "Giorgio Cavicchioli": {
+      "id": "scholar:giorgiocavicchioli",
+      "display_name": "Giorgio Cavicchioli",
+      "publication_name": "Giorgio Cavicchioli",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2506.05290v4"
+    },
+    "Mark Chen": {
+      "id": "scholar:markchen",
+      "display_name": "Mark Chen",
+      "publication_name": "Mark Chen",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2506.05290v4"
+    },
+    "Benjamin Case": {
+      "id": "scholar:benjamincase",
+      "display_name": "Benjamin Case",
+      "publication_name": "Benjamin Case",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2506.05290v4"
+    },
+    "Asaf Cidon": {
+      "id": "scholar:asafcidon",
+      "display_name": "Asaf Cidon",
+      "publication_name": "Asaf Cidon",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2506.05290v4"
+    },
+    "Roxana Geambasu": {
+      "id": "scholar:roxanageambasu",
+      "display_name": "Roxana Geambasu",
+      "publication_name": "Roxana Geambasu",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2506.05290v4"
+    },
+    "Mathias Lécuyer": {
+      "id": "scholar:mathiaslecuyer",
+      "display_name": "Mathias Lécuyer",
+      "publication_name": "Mathias Lécuyer",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2506.05290v4"
+    },
+    "Martin Thomson": {
+      "id": "scholar:martinthomson",
+      "display_name": "Martin Thomson",
+      "publication_name": "Martin Thomson",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2506.05290v4"
+    },
+    "Jonah Rosenblum": {
+      "id": "scholar:jonahrosenblum",
+      "display_name": "Jonah Rosenblum",
+      "publication_name": "Jonah Rosenblum",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/osdi26-rosenblum.pdf"
+    },
+    "Juechu Dong": {
+      "id": "scholar:juechudong",
+      "display_name": "Juechu Dong",
+      "publication_name": "Juechu Dong",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/osdi26-rosenblum.pdf"
+    },
+    "Peter M. Chen": {
+      "id": "scholar:petermchen",
+      "display_name": "Peter M. Chen",
+      "publication_name": "Peter M. Chen",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/osdi26-rosenblum.pdf"
+    },
+    "Satish Narayanasamy": {
+      "id": "scholar:satishnarayanasamy",
+      "display_name": "Satish Narayanasamy",
+      "publication_name": "Satish Narayanasamy",
+      "language": "en",
+      "source": "https://www.usenix.org/system/files/osdi26-rosenblum.pdf"
+    },
+    "Ido Levy": {
+      "id": "scholar:idolevy",
+      "display_name": "Ido Levy",
+      "publication_name": "Ido Levy",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2410.06703"
+    },
+    "Ben Wiesel": {
+      "id": "scholar:benwiesel",
+      "display_name": "Ben Wiesel",
+      "publication_name": "Ben Wiesel",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2410.06703"
+    },
+    "Sami Marreed": {
+      "id": "scholar:samimarreed",
+      "display_name": "Sami Marreed",
+      "publication_name": "Sami Marreed",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2410.06703"
+    },
+    "Alon Oved": {
+      "id": "scholar:alonoved",
+      "display_name": "Alon Oved",
+      "publication_name": "Alon Oved",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2410.06703"
+    },
+    "Avi Yaeli": {
+      "id": "scholar:aviyaeli",
+      "display_name": "Avi Yaeli",
+      "publication_name": "Avi Yaeli",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2410.06703"
+    },
+    "Nir Mashkif": {
+      "id": "scholar:nirmashkif",
+      "display_name": "Nir Mashkif",
+      "publication_name": "Nir Mashkif",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2410.06703"
+    },
+    "Segev Shlomov": {
+      "id": "scholar:segevshlomov",
+      "display_name": "Segev Shlomov",
+      "publication_name": "Segev Shlomov",
+      "language": "en",
+      "source": "https://arxiv.org/pdf/2410.06703"
+    },
+    "Yule Wen": {
+      "id": "scholar:yulewen",
+      "display_name": "Yule Wen",
+      "publication_name": "Yule Wen",
+      "language": "en",
+      "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wen26k/wen26k.pdf"
+    },
+    "Yanzhe Zhang": {
+      "id": "scholar:yanzhezhang",
+      "display_name": "Yanzhe Zhang",
+      "publication_name": "Yanzhe Zhang",
+      "language": "en",
+      "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wen26k/wen26k.pdf"
+    },
+    "Jianxun Lian": {
+      "id": "scholar:jianxunlian",
+      "display_name": "Jianxun Lian",
+      "publication_name": "Jianxun Lian",
+      "language": "en",
+      "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wen26k/wen26k.pdf"
+    },
+    "Xiaoyuan Yi": {
+      "id": "scholar:xiaoyuanyi",
+      "display_name": "Xiaoyuan Yi",
+      "publication_name": "Xiaoyuan Yi",
+      "language": "en",
+      "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wen26k/wen26k.pdf"
+    },
+    "Xing Xie": {
+      "id": "scholar:xingxie",
+      "display_name": "Xing Xie",
+      "publication_name": "Xing Xie",
+      "language": "en",
+      "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wen26k/wen26k.pdf"
+    },
+    "Diyi Yang": {
+      "id": "scholar:diyiyang",
+      "display_name": "Diyi Yang",
+      "publication_name": "Diyi Yang",
+      "language": "en",
+      "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wen26k/wen26k.pdf"
+    },
+    "William Overman": {
+      "id": "scholar:williamoverman",
+      "display_name": "William Overman",
+      "publication_name": "William Overman",
+      "language": "en",
+      "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/overman26b/overman26b.pdf"
+    },
+    "Mohsen Bayati": {
+      "id": "scholar:mohsenbayati",
+      "display_name": "Mohsen Bayati",
+      "publication_name": "Mohsen Bayati",
+      "language": "en",
+      "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/overman26b/overman26b.pdf"
     }
   },
   "paper_scholar_overrides": {
@@ -3434,6 +3817,9 @@
     },
     "acl26-li-contextlens": {
       "Haoran Li": "Haoran Li [ContextLens]"
+    },
+    "icse26-wang-agentspec": {
+      "Haoyu Wang": "Haoyu Wang [SMU]"
     }
   }
 }

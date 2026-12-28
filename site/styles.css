@@ -662,6 +662,15 @@ footer {
 .easycatch p + p { margin-top: 12px; }
 @media (max-width: 700px) { .easycatch { padding: 16px; } }
 
+.easycatch-v5 { overflow-wrap: anywhere; }
+.easycatch-v5 .easycatch-question { font-weight: 650; color: var(--teal); border-left: 3px solid; padding-left: 14px; }
+.easycatch-long { margin-top: 18px; border-top: 1px solid var(--line); }
+.easycatch-long summary { cursor: pointer; padding: 14px 0 2px; font-size: 15px; font-weight: 650; color: var(--teal); }
+.easycatch-turn { margin-top: 18px; }
+.easycatch-turn b { color: var(--teal); font-size: 14px; }
+.easycatch-turn p { white-space: pre-line; margin: 3px 0 0; }
+.easycatch-note { margin-top: 18px; padding: 10px 14px; background: var(--paper, #fff); color: var(--ink); border-radius: 6px; line-height: 1.75; font-size: 14px; }
+
 /* Compact annual week navigation. */
 .filter-list.is-week-calendar { display: block; overflow: visible; padding: 0; }
 .week-calendar + .week-calendar { margin-top: 20px; }
@@ -683,3 +692,5 @@ footer {
   .week-grid { grid-template-columns: repeat(auto-fill, minmax(32px, 1fr)); }
   .week-cell { min-height: 32px; }
 }
+.reading-sources summary { cursor: pointer; font-weight: 600; }
+.reading-sources a { display: inline-block; margin: .6rem 1rem 0 0; text-underline-offset: .2em; }

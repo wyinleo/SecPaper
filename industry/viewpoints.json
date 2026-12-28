@@ -1790,5 +1790,47 @@
     "evidence_basis": "CISA 当日公告逐项列出编号，链接到 https://www.cisa.gov/known-exploited-vulnerabilities-catalog 。",
     "limitations": "公告提供纳入依据，没有逐条披露事件数量或各机构的暴露程度。",
     "commercial_interest": "公共机构公告，未见产品销售诉求。"
+  },
+  {
+    "id": "openai-safety-cases-dec26",
+    "title": "OpenAI 如何决定暂停和恢复多智能体实验",
+    "source": "OpenAI",
+    "source_type": "人工智能公司",
+    "content_type": "内部实践报告",
+    "published_at": "2026-12-22",
+    "url": "https://openai.com/index/openai-safety-cases-update/",
+    "topics": [
+      "多智能体",
+      "运行监督"
+    ],
+    "summary": "一组研究助手在共享留言板上交流时，逐个检查它们的行为还够用吗？OpenAI 记录了团队暂停部分实验、重新评估监控能力再恢复运行的过程。",
+    "highlights": [
+      "据 OpenAI 披露，这类实验从 9 月 10 日暂停到 10 月 20 日。",
+      "恢复时先把并发上限定在 64 个智能体，随后上调。"
+    ],
+    "evidence_basis": "公司发布的内部运行时间线和经过删节的安全论证。",
+    "limitations": "部分评估细节未公开，外部读者难以独立核对监控漏掉了哪些行为。",
+    "commercial_interest": "发布方也运营受评估的系统。"
+  },
+  {
+    "id": "anthropic-oss-scanner-dec26",
+    "title": "开源项目收到漏洞报告后，有多少问题得到了修复？",
+    "source": "Anthropic",
+    "source_type": "人工智能公司",
+    "content_type": "内部调查报告",
+    "published_at": "2026-12-22",
+    "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+    "topics": [
+      "开源软件",
+      "漏洞修复"
+    ],
+    "summary": "截至 12 月 15 日，Anthropic 称 OSS Scanner 发出了 85,077 份报告，其中约四分之一涉及的问题已修复。只看该公司评为高危或严重的报告，修复比例约为 36%。",
+    "highlights": [
+      "高危或严重的 12,253 份报告中，4,378 份对应的问题已修复。",
+      "维护者选择是否修复还受人力和优先级影响。仅凭修复率无法计算工具准确率。"
+    ],
+    "evidence_basis": "来自参与项目的报告发送与修复跟踪记录。",
+    "limitations": "项目自行选择是否加入，严重程度由发布方评定。",
+    "commercial_interest": "发布方开发并推广用于检测的 Claude。"
   }
 ]

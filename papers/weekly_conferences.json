@@ -1,0 +1,17 @@
+{
+  "effective_week": "2026-W53",
+  "groups": {
+    "security": {
+      "quota": 4,
+      "venues": ["IEEE S&P", "USENIX Security", "ACM CCS", "NDSS"]
+    },
+    "software_systems": {
+      "quota": 3,
+      "venues": ["PLDI", "POPL", "FSE", "SOSP", "OOPSLA", "ASE", "ICSE", "ISSTA", "OSDI", "FM"]
+    },
+    "ai": {
+      "quota": 3,
+      "venues": ["AAAI", "NeurIPS", "ACL", "CVPR", "ICCV", "ICML", "ICLR"]
+    }
+  }
+}

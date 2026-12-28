@@ -1,0 +1,4 @@
+interface:
+  display_name: "EasyCatch 论文导读"
+  short_description: "用三段短读突出论文观点，用渐进式对话讲清方法、证据与贡献"
+  default_prompt: "请用 $secpaper-easycatch 根据这篇论文原文写一份短版和一份完整的对话长版。"

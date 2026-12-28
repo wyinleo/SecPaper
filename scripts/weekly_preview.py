@@ -39,8 +39,7 @@ def card(n,p):
     turns = "".join('<div class="turn'+(' learner' if t["speaker"]=="小林" else '')+'"><b>'+
                     esc(t["speaker"])+'</b><p>'+esc(t["text"])+'</p></div>' for t in d["easycatch_dialogue"])
     links = "".join(link(x["url"],x["label"]) for x in d["original_links"] + d["evidence_links"])
-    kind = "补充阅读" if p.get("weekly_selection",{}).get("kind")=="supplement" else "当期入选"
-    return f"""<article id="p{n}"><small>{n:02d}　{esc(p['venues'][0])}　{kind}　{esc(p['card_date']['value'])}</small>
+    return f"""<article id="p{n}"><small>{n:02d}　{esc(p['venues'][0])}　{esc(p['card_date']['value'])}</small>
 <h2>{esc(p['title'])}</h2><p>{esc(d['intro'])}</p>
 <details class="quick"><summary>EasyCatch · 三段速读</summary><div class="short">{short}</div></details>
 <details class="deep"><summary>论文精读 · 七个要点</summary>{fields}<h3>名词解释</h3>{glossary}</details>

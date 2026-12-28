@@ -383,9 +383,7 @@
   }
 
   function readingIssue(paper) {
-    const week = /^\d{4}-W\d{2}$/.test(paper.week) ? paper.week : "论文精读";
-    return paper.details?.intro && paper.weekly_selection?.kind === "supplement"
-      ? week + " · 补充阅读" : week;
+    return /^\d{4}-W\d{2}$/.test(paper.week) ? paper.week : "论文精读";
   }
 
   function paperSummary(paper) {
